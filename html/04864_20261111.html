@@ -11,7 +11,7 @@
   <link href="css/bootstrap.min.css" rel="stylesheet"/>
   <link href="css/application-8b5a79c93669c65fd3c25248879bc4eb50b055b177681c54b3789c39c3959504.css" media="all" rel="stylesheet"/>
   <meta content="authenticity_token" name="csrf-param"/>
-  <meta content="MAznlKa6gVidgbk1iKkwvprxE/EdnL8j+lg/SeL3Oe8ifnIaX7q+y5tnwoRILgEAMKcUtcm3miETUiYBJsIUzA==" name="csrf-token"/>
+  <meta content="BkhpQ10aStMnQ7C38wEQbaUazA5u7AY15jX-GTuq-gQjk0zvL48XBza-bEynj707bwtXIBrGJCa75_RPzYNR7w" name="csrf-token"/>
   <script src="js/jquery.min.js">
   </script>
   <script src="js/jquery-migrate.min.js">
@@ -37,9 +37,17 @@
       <a class="title_text">
        一部魔剣の上方修正のお知らせ（2026年11月）
       </a>
+      <select class="version_select" onchange="if(this.value)bxbSwitchVersion(this.value)" style="margin-left:8px;max-width:200px">
+       <option selected="selected" value="./04864_20261111.html">
+        2026/11/30 16:09:43
+       </option>
+       <option value="./04864_20261111_v20261111160000.html">
+        2026/11/11 16:00:00
+       </option>
+      </select>
      </div>
      <div class="category">
-      <img alt="List important" class="img-responsive" src="assets/list_important-4dadc09debd20f48976ec841d09da1fdaff9a24c3bb34f3d0c85d40f739718e8.png"/>
+      <img class="img-responsive" src="assets/list_important-4dadc09debd20f48976ec841d09da1fdaff9a24c3bb34f3d0c85d40f739718e8.png"/>
      </div>
     </div>
     <div class="news_body">
@@ -1799,5 +1807,19 @@ gtag('config', 'G-C5DZFTSEB3');
     </script>
    </div>
   </section>
+  <script id="version-switcher-js">
+   function bxbSwitchVersion(u){
+  fetch(u).then(function(r){return r.text();}).then(function(t){
+    var d = new DOMParser().parseFromString(t, "text/html");
+    var nb = d.querySelector(".news_body");
+    var cur = document.querySelector(".news_body");
+    if (nb && cur) { cur.replaceWith(document.importNode(nb, true)); }
+    var tm = d.querySelector(".news_heading .time");
+    var ct = document.querySelector(".news_heading .time");
+    if (tm && ct) { ct.replaceWith(document.importNode(tm, true)); }
+    if (window.twttr && twttr.widgets && twttr.widgets.load) { twttr.widgets.load(); }
+  });
+}
+  </script>
  </body>
 </html>

@@ -11,7 +11,7 @@
   <link href="css/bootstrap.min.css" rel="stylesheet"/>
   <link href="css/application-8b5a79c93669c65fd3c25248879bc4eb50b055b177681c54b3789c39c3959504.css" media="all" rel="stylesheet"/>
   <meta content="authenticity_token" name="csrf-param"/>
-  <meta content="D9D+8ABd65qqal54Ke8OT+dUPQaSonuCibFUJjohBJCfAfSReL2iBPE1XrFwlTn4vl+R+q1tlRYs17vbRmQ4uw==" name="csrf-token"/>
+  <meta content="4fXfXkUu_zyFaeFNUQCmCDZppIyekKGRrxvY3zCf-gld4vxmeyiJvplSMBfpS57h_FEchpqXD9N4Yar_I6ur8w" name="csrf-token"/>
   <script src="js/jquery.min.js">
   </script>
   <script src="js/jquery-migrate.min.js">
@@ -37,9 +37,17 @@
       <a class="title_text">
        【予告】イベント《エンドカードじゃ終わらせない》【前編】
       </a>
+      <select class="version_select" onchange="if(this.value)bxbSwitchVersion(this.value)" style="margin-left:8px;max-width:200px">
+       <option selected="selected" value="./04853_20261031.html">
+        2026/11/30 16:09:38
+       </option>
+       <option value="./04853_20261031_v20261031160000.html">
+        2026/10/31 16:00:00
+       </option>
+      </select>
      </div>
      <div class="category">
-      <img alt="List news" class="img-responsive" src="assets/list_news-da0d0f085855b72c1240fe1d67834603168d8a826d1078824cbab09ea0d052c6.png"/>
+      <img class="img-responsive" src="assets/list_news-da0d0f085855b72c1240fe1d67834603168d8a826d1078824cbab09ea0d052c6.png"/>
      </div>
     </div>
     <div class="news_body">
@@ -367,6 +375,20 @@ gtag('config', 'G-C5DZFTSEB3');
     return false;
   });
 });
+  </script>
+  <script id="version-switcher-js">
+   function bxbSwitchVersion(u){
+  fetch(u).then(function(r){return r.text();}).then(function(t){
+    var d = new DOMParser().parseFromString(t, "text/html");
+    var nb = d.querySelector(".news_body");
+    var cur = document.querySelector(".news_body");
+    if (nb && cur) { cur.replaceWith(document.importNode(nb, true)); }
+    var tm = d.querySelector(".news_heading .time");
+    var ct = document.querySelector(".news_heading .time");
+    if (tm && ct) { ct.replaceWith(document.importNode(tm, true)); }
+    if (window.twttr && twttr.widgets && twttr.widgets.load) { twttr.widgets.load(); }
+  });
+}
   </script>
  </body>
 </html>

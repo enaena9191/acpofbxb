@@ -11,7 +11,7 @@
   <link href="css/bootstrap.min.css" rel="stylesheet"/>
   <link href="css/application-8b5a79c93669c65fd3c25248879bc4eb50b055b177681c54b3789c39c3959504.css" media="all" rel="stylesheet"/>
   <meta content="authenticity_token" name="csrf-param"/>
-  <meta content="T2vv7n5VxAMj/ukdoENZU9fkN9MYJ9sKabRpG4Azl9dGMY4URtZetfCfH3aJV8ibsCr6PN1f1APuILb++J8QsQ==" name="csrf-token"/>
+  <meta content="MypP2nyhOekzstn4hOIGTyJ69orcmK-1evxgZ_G5NDoO6Bk0c-R9Vuf8UDJU6RyUvq98RYm-lwi4iCvTYz7hpQ" name="csrf-token"/>
   <script src="js/jquery.min.js">
   </script>
   <script src="js/jquery-migrate.min.js">
@@ -37,9 +37,17 @@
       <a class="title_text">
        【七罪王参戦!!】ギルドバトル開催情報【新ソウル登場!!】
       </a>
+      <select class="version_select" onchange="if(this.value)bxbSwitchVersion(this.value)" style="margin-left:8px;max-width:200px">
+       <option selected="selected" value="./04845_20261023.html">
+        2026/11/30 16:09:34
+       </option>
+       <option value="./04845_20261023_v20261023160000.html">
+        2026/10/23 16:00:00
+       </option>
+      </select>
      </div>
      <div class="category">
-      <img alt="List event" class="img-responsive" src="assets/list_event-1ec3993c68de98ae70efddda6716ff7291da609e65e37acd38ca5629fa96cc19.png"/>
+      <img class="img-responsive" src="assets/list_event-1ec3993c68de98ae70efddda6716ff7291da609e65e37acd38ca5629fa96cc19.png"/>
      </div>
     </div>
     <div class="news_body">
@@ -1246,6 +1254,20 @@ gtag('config', 'G-C5DZFTSEB3');
     return false;
   });
 });
+  </script>
+  <script id="version-switcher-js">
+   function bxbSwitchVersion(u){
+  fetch(u).then(function(r){return r.text();}).then(function(t){
+    var d = new DOMParser().parseFromString(t, "text/html");
+    var nb = d.querySelector(".news_body");
+    var cur = document.querySelector(".news_body");
+    if (nb && cur) { cur.replaceWith(document.importNode(nb, true)); }
+    var tm = d.querySelector(".news_heading .time");
+    var ct = document.querySelector(".news_heading .time");
+    if (tm && ct) { ct.replaceWith(document.importNode(tm, true)); }
+    if (window.twttr && twttr.widgets && twttr.widgets.load) { twttr.widgets.load(); }
+  });
+}
   </script>
  </body>
 </html>
