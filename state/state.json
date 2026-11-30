@@ -1,6 +1,6 @@
 {
-  "latest_id": 4884,
-  "last_change_at": "2026-11-30T07:09:50+00:00",
+  "latest_id": 4885,
+  "last_change_at": "2026-11-30T09:03:01+00:00",
   "rss": {
     "yokoku_MachinaHeartBeating": {
       "pubDate": "Wed, 10 Jun 2026 18:00:00 +0900",
@@ -645,6 +645,10 @@
     "update_v2_5_38": {
       "pubDate": "Mon, 30 Nov 2026 15:36:05 +0900",
       "id": 4884
+    },
+    "event_1287_main": {
+      "pubDate": "Mon, 30 Nov 2026 18:00:00 +0900",
+      "id": 4885
     }
   }
 }
