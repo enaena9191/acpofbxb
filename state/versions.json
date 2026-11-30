@@ -2650,5 +2650,17 @@
         "ts_source": "page_time"
       }
     ]
+  },
+  "4884": {
+    "slug": "update_v2_5_38",
+    "canonical": "04884_20261130.html",
+    "versions": [
+      {
+        "ts": "2026/11/30 13:00:00",
+        "file": "04884_20261130.html",
+        "hash": "fcff340b1baadbabcc63bae8fe554cbeccfa5f214d4453165bf18f92c597242d",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
