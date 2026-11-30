@@ -11,7 +11,7 @@
   <link href="css/bootstrap.min.css" rel="stylesheet"/>
   <link href="css/application-8b5a79c93669c65fd3c25248879bc4eb50b055b177681c54b3789c39c3959504.css" media="all" rel="stylesheet"/>
   <meta content="authenticity_token" name="csrf-param"/>
-  <meta content="TouP8iAiU7z6v9Ip3AXJgvGO3xOtXie67czCdvcpjU4MDzYK6R8j0+Rn5ezPLweI9Jp3mTnkyCv8BIFem6uJ6w==" name="csrf-token"/>
+  <meta content="hkvuvKEUY5z8G_xytyLe03pS2UvjiK4MRLh_UIoQ_jsU92W7AxfloEFzbWR9oWiEH_hD9_pOXCDenBKk_On5YA" name="csrf-token"/>
   <script src="js/jquery.min.js">
   </script>
   <script src="js/jquery-migrate.min.js">
@@ -37,9 +37,17 @@
       <a class="title_text">
        【四コマ劇場】最新話更新 第602話を公開!!【血のつながった兄妹】
       </a>
+      <select class="version_select" onchange="if(this.value)bxbSwitchVersion(this.value)" style="margin-left:8px;max-width:200px">
+       <option selected="selected" value="./04881_20261125.html">
+        2026/11/30 16:02:46
+       </option>
+       <option value="./04881_20261125_v20261125190000.html">
+        2026/11/25 19:00:00
+       </option>
+      </select>
      </div>
      <div class="category">
-      <img alt="List news" class="img-responsive" src="assets/list_news-da0d0f085855b72c1240fe1d67834603168d8a826d1078824cbab09ea0d052c6.png"/>
+      <img class="img-responsive" src="assets/list_news-da0d0f085855b72c1240fe1d67834603168d8a826d1078824cbab09ea0d052c6.png"/>
      </div>
     </div>
     <div class="news_body">
@@ -642,6 +650,20 @@ gtag('config', 'G-C5DZFTSEB3');
     return false;
   });
 });
+  </script>
+  <script id="version-switcher-js">
+   function bxbSwitchVersion(u){
+  fetch(u).then(function(r){return r.text();}).then(function(t){
+    var d = new DOMParser().parseFromString(t, "text/html");
+    var nb = d.querySelector(".news_body");
+    var cur = document.querySelector(".news_body");
+    if (nb && cur) { cur.replaceWith(document.importNode(nb, true)); }
+    var tm = d.querySelector(".news_heading .time");
+    var ct = document.querySelector(".news_heading .time");
+    if (tm && ct) { ct.replaceWith(document.importNode(tm, true)); }
+    if (window.twttr && twttr.widgets && twttr.widgets.load) { twttr.widgets.load(); }
+  });
+}
   </script>
  </body>
 </html>

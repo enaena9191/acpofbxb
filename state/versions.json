@@ -2489,9 +2489,15 @@
     "versions": [
       {
         "ts": "2026/11/16 16:00:00",
-        "file": "04869_20261116.html",
+        "file": "04869_20261116_v20261116160000.html",
         "hash": "3b56d0ced0f0662e434a0e4123762bf1cfdd9e49c66de8d23f4662b3b008546d",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:41",
+        "file": "04869_20261116.html",
+        "hash": "0f8ee915ac79024e7918d705d555faba95a3287a208284a556a5a641312e8725",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2501,9 +2507,15 @@
     "versions": [
       {
         "ts": "2026/11/16 17:00:00",
-        "file": "04870_20261116.html",
+        "file": "04870_20261116_v20261116170000.html",
         "hash": "46dc5677e1573a2c359aba739e03ab502bbde452444e96b72d9b31a82afee020",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:41",
+        "file": "04870_20261116.html",
+        "hash": "a1779d4f91c164088dcbb0dbaa6cc2d1e658973b5b4207ac8934ec503c82cb64",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2513,9 +2525,15 @@
     "versions": [
       {
         "ts": "2026/11/17 16:00:00",
-        "file": "04871_20261117.html",
+        "file": "04871_20261117_v20261117160000.html",
         "hash": "fb0fe6151175bfb0518077396e6bacdda14dc99e8af19c1de8fa161ebc71403a",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:42",
+        "file": "04871_20261117.html",
+        "hash": "2c32f0d1eab2490ec11620499794696a18213c5b2bd8b1896a69d90ee584166d",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2525,9 +2543,15 @@
     "versions": [
       {
         "ts": "2026/11/18 16:00:00",
-        "file": "04872_20261118.html",
+        "file": "04872_20261118_v20261118160000.html",
         "hash": "e89aa8911e76ec4b46832c7dcf7c011b5787ac2b2a64ed7ddfa3e930661cf73b",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:42",
+        "file": "04872_20261118.html",
+        "hash": "16aaff5f5b18e3ba7bb07d31b6e93c59eaa186e8e5e5d12688db15b7767eb1bd",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2537,9 +2561,15 @@
     "versions": [
       {
         "ts": "2026/11/18 19:00:00",
-        "file": "04873_20261118.html",
+        "file": "04873_20261118_v20261118190000.html",
         "hash": "89296f262e0b27014d12dbcf7161410d2b78635695aae5293e030cd1221951db",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:43",
+        "file": "04873_20261118.html",
+        "hash": "c47c8f5dee64c5be0e426525528ee32feea74e0d6a5eff338ce144661eadfd53",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2549,9 +2579,15 @@
     "versions": [
       {
         "ts": "2026/11/18 19:00:00",
-        "file": "04874_20261118.html",
+        "file": "04874_20261118_v20261118190000.html",
         "hash": "a62ed2e82556a2af3da72104cb977f4d71b897398180814eea4ab2a154940982",
         "ts_source": "page_time"
+      },
+      {
+        "ts": "2026/11/30 16:02:43",
+        "file": "04874_20261118.html",
+        "hash": "8bbd7848b62622830614b2b0f5a464b9c10ecf00dc31245db1405b89d46c7f2b",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2561,9 +2597,15 @@
     "versions": [
       {
         "ts": "2026/11/20 16:00:00",
-        "file": "04875_20261120.html",
+        "file": "04875_20261120_v20261120160000.html",
         "hash": "ac6f10c0cbc3b2b8074501b93d1256f5a0a9e3b6b2e7ac230f394a0676d9a236",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:44",
+        "file": "04875_20261120.html",
+        "hash": "68393bb730c4dbee345b750eb5d3bdba386b3800b3572b06197ed788f5c13de9",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2573,9 +2615,15 @@
     "versions": [
       {
         "ts": "2026/11/23 15:00:00",
-        "file": "04878_20261123.html",
+        "file": "04878_20261123_v20261123150000.html",
         "hash": "184658e88b847f4bd8735ba7e25a3f2962867f0cfe933c1b46baaf828cec6a51",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:45",
+        "file": "04878_20261123.html",
+        "hash": "125a522261c21d0d674b516bec469c5efa29c4bdbdedc75808d96b4f90d3f58b",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2585,9 +2633,15 @@
     "versions": [
       {
         "ts": "2026/11/23 16:00:00",
-        "file": "04876_20261123.html",
+        "file": "04876_20261123_v20261123160000.html",
         "hash": "0539dc8a2f9909ef052694fef44cbe94a3941c5a50b521a1bacf9629cc8d6d9e",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:44",
+        "file": "04876_20261123.html",
+        "hash": "13a3073b7e0a72c8da5e23a1b516c13bea4aaf0c2ebbcf2189040a18b8f6068c",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2597,9 +2651,15 @@
     "versions": [
       {
         "ts": "2026/11/23 17:00:00",
-        "file": "04877_20261123.html",
+        "file": "04877_20261123_v20261123170000.html",
         "hash": "b2bdc21c6c52074634509c73d20d1f1d5ddc40579b170da121abb8805cd39a73",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:45",
+        "file": "04877_20261123.html",
+        "hash": "903bca27956055a96db9f4fb4291c451682aa19349c8d7b6767d6b756bd98be8",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2609,9 +2669,15 @@
     "versions": [
       {
         "ts": "2026/11/24 16:00:00",
-        "file": "04879_20261124.html",
+        "file": "04879_20261124_v20261124160000.html",
         "hash": "90a2681a9dedd7c16a220fed5b64ccfa804142c2f2f9afe4e21baec9f87dba32",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:46",
+        "file": "04879_20261124.html",
+        "hash": "ddce1f082ff473cb31ffb6218ce3ea198157480edc0eb677817447d80df44a42",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2621,9 +2687,15 @@
     "versions": [
       {
         "ts": "2026/11/24 16:00:00",
-        "file": "04880_20261124.html",
+        "file": "04880_20261124_v20261124160000.html",
         "hash": "abdcff112d818793ee5fa428dc710a6251236280ae167b5f635556abac30e9fe",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:46",
+        "file": "04880_20261124.html",
+        "hash": "d68c5c11e6de3539e5207393c13b4ff75bce7a1219529bf0966442fe156c33f9",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2633,9 +2705,15 @@
     "versions": [
       {
         "ts": "2026/11/25 19:00:00",
-        "file": "04881_20261125.html",
+        "file": "04881_20261125_v20261125190000.html",
         "hash": "695cadd51e65cd2a9263d793d38f3d183f450a38d530c9a545f35afc2fbff24a",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:02:46",
+        "file": "04881_20261125.html",
+        "hash": "3cd4e9e5b49be2e9452ac9471cde9ccad0f86a6017201ab65d4dc6cab29742d5",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2645,9 +2723,15 @@
     "versions": [
       {
         "ts": "2026/11/25 19:00:00",
-        "file": "04882_20261125.html",
+        "file": "04882_20261125_v20261125190000.html",
         "hash": "bf62ba788d920732ba6a0d30ec26c07de0788d51d0fbfa5092330937e48017fa",
         "ts_source": "page_time"
+      },
+      {
+        "ts": "2026/11/30 16:02:47",
+        "file": "04882_20261125.html",
+        "hash": "ac17aa520fbd412d3c1e2fb129a365603bea0b67fb6ef71620eb2f07d2a37103",
+        "ts_source": "detected"
       }
     ]
   },
@@ -2657,9 +2741,15 @@
     "versions": [
       {
         "ts": "2026/11/30 13:00:00",
-        "file": "04884_20261130.html",
+        "file": "04884_20261130_v20261130130000.html",
         "hash": "fcff340b1baadbabcc63bae8fe554cbeccfa5f214d4453165bf18f92c597242d",
         "ts_source": "rss"
+      },
+      {
+        "ts": "2026/11/30 16:00:00",
+        "file": "04884_20261130.html",
+        "hash": "f7c83c620a98f179725e13f5d130b2af602c136ad881a9369b1966744f952d8f",
+        "ts_source": "tsuiki"
       }
     ]
   }
