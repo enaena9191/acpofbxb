@@ -2914,5 +2914,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4883": {
+    "slug": "loginbonus_202612",
+    "canonical": "04883_20261201.html",
+    "versions": [
+      {
+        "ts": "2026/12/01 00:00:00",
+        "file": "04883_20261201.html",
+        "hash": "7c9510365400ff46fcbdd22f9022dcf26c43be666542481a3263063c911be624",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
