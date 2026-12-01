@@ -1,6 +1,6 @@
 {
-  "latest_id": 4885,
-  "last_change_at": "2026-11-30T15:04:43+00:00",
+  "latest_id": 4888,
+  "last_change_at": "2026-12-01T07:02:04+00:00",
   "rss": {
     "yokoku_MachinaHeartBeating": {
       "pubDate": "Wed, 10 Jun 2026 18:00:00 +0900",
@@ -653,6 +653,18 @@
     "loginbonus_202612": {
       "pubDate": "Tue, 01 Dec 2026 00:00:00 +0900",
       "id": 4883
+    },
+    "advance_diapack_20261201": {
+      "pubDate": "Tue, 01 Dec 2026 16:00:00 +0900",
+      "id": 4886
+    },
+    "g_857": {
+      "pubDate": "Tue, 01 Dec 2026 16:00:00 +0900",
+      "id": 4887
+    },
+    "g_856": {
+      "pubDate": "Tue, 01 Dec 2026 16:00:00 +0900",
+      "id": 4888
     }
   }
 }

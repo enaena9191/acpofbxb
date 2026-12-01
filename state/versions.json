@@ -2926,5 +2926,41 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4886": {
+    "slug": "advance_diapack_20261201",
+    "canonical": "04886_20261201.html",
+    "versions": [
+      {
+        "ts": "2026/12/01 16:00:00",
+        "file": "04886_20261201.html",
+        "hash": "4ba412e86b2f31bf87abcd61b1ed78785b61d317454c8cd2549ba83bf6d5e9cf",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4887": {
+    "slug": "g_857",
+    "canonical": "04887_20261201.html",
+    "versions": [
+      {
+        "ts": "2026/12/01 16:00:00",
+        "file": "04887_20261201.html",
+        "hash": "64bdc29d87b7a6f2badada14b2ebb401be2eeea187db8448a6992e7387c205d5",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4888": {
+    "slug": "g_856",
+    "canonical": "04888_20261201.html",
+    "versions": [
+      {
+        "ts": "2026/12/01 16:00:00",
+        "file": "04888_20261201.html",
+        "hash": "01c0c81ca40c705c4533803e0d8b02ce446ca71759a62a5ac86d671f70971cfd",
+        "ts_source": "rss"
+      }
+    ]
   }
 }

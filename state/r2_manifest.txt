@@ -9139,6 +9139,13 @@ bxb-assets/images/topics/gachas/855/title_855_3.jpg
 bxb-assets/images/topics/gachas/855/title_855_4.jpg
 bxb-assets/images/topics/gachas/855/title_855_5.jpg
 bxb-assets/images/topics/gachas/855/title_855_6.jpg
+bxb-assets/images/topics/gachas/856/title_856_1.jpg
+bxb-assets/images/topics/gachas/856/title_856_2.jpg
+bxb-assets/images/topics/gachas/856/title_856_3.jpg
+bxb-assets/images/topics/gachas/857/title_857_1.jpg
+bxb-assets/images/topics/gachas/857/title_857_2.jpg
+bxb-assets/images/topics/gachas/857/title_857_3.jpg
+bxb-assets/images/topics/gachas/857/title_857_4.jpg
 bxb-assets/images/topics/goods/2021summer_goods/2021summer_goods_title.jpg
 bxb-assets/images/topics/goods/2021summer_goods/image_01.jpg
 bxb-assets/images/topics/goods/2021summer_goods/image_02.jpg
@@ -11411,6 +11418,7 @@ bxb-assets/images/topics/picture/2047_sample.jpg
 bxb-assets/images/topics/picture/2048_sample.jpg
 bxb-assets/images/topics/picture/2049_sample.jpg
 bxb-assets/images/topics/picture/2050_sample.jpg
+bxb-assets/images/topics/picture/2051_sample.jpg
 bxb-assets/images/topics/picture/4009_sample.jpg
 bxb-assets/images/topics/picture/4010_sample.jpg
 bxb-assets/images/topics/picture/4013_sample.jpg
@@ -11486,6 +11494,7 @@ bxb-assets/images/topics/picture/4082_sample.jpg
 bxb-assets/images/topics/picture/4083_sample.jpg
 bxb-assets/images/topics/picture/4084_sample.jpg
 bxb-assets/images/topics/picture/4085_sample.jpg
+bxb-assets/images/topics/picture/4086_sample.jpg
 bxb-assets/images/topics/picture/5014_sample.jpg
 bxb-assets/images/topics/picture/5015_sample.jpg
 bxb-assets/images/topics/picture/5016_sample.jpg
@@ -11961,6 +11970,7 @@ bxb-assets/images/topics/updates/premium/title_510102.jpg
 bxb-assets/images/topics/updates/premium/title_510104.jpg
 bxb-assets/images/topics/updates/premium/title_510105.jpg
 bxb-assets/images/topics/updates/premium/title_510106.jpg
+bxb-assets/images/topics/updates/premium/title_510107.jpg
 bxb-assets/images/topics/updates/premium/title_51027.jpg
 bxb-assets/images/topics/updates/premium/title_51029.jpg
 bxb-assets/images/topics/updates/premium/title_51030.jpg
