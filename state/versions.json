@@ -2962,5 +2962,29 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4889": {
+    "slug": "info_4koma_603",
+    "canonical": "04889_20261202.html",
+    "versions": [
+      {
+        "ts": "2026/12/02 19:00:00",
+        "file": "04889_20261202.html",
+        "hash": "d80a0407f3178df30674c99d2a2ac2f19c4dd2fe1b478e068d5298f9bdada1ca",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4890": {
+    "slug": null,
+    "canonical": "04890_20261202.html",
+    "versions": [
+      {
+        "ts": "2026/12/02 19:00:00",
+        "file": "04890_20261202.html",
+        "hash": "9571f21765de0a398dcad4ac582d50aaadf57edb20c0007115b70b6ded8a7cbe",
+        "ts_source": "page_time"
+      }
+    ]
   }
 }
