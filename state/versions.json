@@ -2909,8 +2909,14 @@
     "versions": [
       {
         "ts": "2026/11/30 18:00:00",
-        "file": "04885_20261130.html",
+        "file": "04885_20261130_v20261130180000.html",
         "hash": "e4e105cfd79dbf5bcce3a358cd8d4e2e3cc533b50e810ca8a5b4d416bd3de2e0",
+        "ts_source": "rss"
+      },
+      {
+        "ts": "2026/12/03 16:00:00",
+        "file": "04885_20261130.html",
+        "hash": "cfc7f3ce354c3205e6782a4743624e579e179687e639e3df17e62243620b683e",
         "ts_source": "rss"
       }
     ]
