@@ -2401,6 +2401,13 @@ bxb-assets/images/topics/campaign/1284/title_1284_09.jpg
 bxb-assets/images/topics/campaign/1284/title_1284_10.jpg
 bxb-assets/images/topics/campaign/1284/title_1284_10_2.jpg
 bxb-assets/images/topics/campaign/1284/title_1284_11.jpg
+bxb-assets/images/topics/campaign/1288/title_1288.jpg
+bxb-assets/images/topics/campaign/1288/title_1288_01.jpg
+bxb-assets/images/topics/campaign/1288/title_1288_02.jpg
+bxb-assets/images/topics/campaign/1288/title_1288_03.jpg
+bxb-assets/images/topics/campaign/1288/title_1288_04.jpg
+bxb-assets/images/topics/campaign/1288/title_1288_05.jpg
+bxb-assets/images/topics/campaign/1288/title_1288_06.jpg
 bxb-assets/images/topics/campaign/20200214_info/title_v_01.jpg
 bxb-assets/images/topics/campaign/20200214_info/title_v_02.jpg
 bxb-assets/images/topics/campaign/20200214_info/title_v_03.jpg
@@ -10866,6 +10873,7 @@ bxb-assets/images/topics/materials/56040015/large.png
 bxb-assets/images/topics/materials/56040016/large.png
 bxb-assets/images/topics/materials/56040017/large.png
 bxb-assets/images/topics/materials/56040018/large.png
+bxb-assets/images/topics/materials/56040019/large.png
 bxb-assets/images/topics/materials/56050008/large.png
 bxb-assets/images/topics/materials/56050012/large.png
 bxb-assets/images/topics/materials/56050013/large.png

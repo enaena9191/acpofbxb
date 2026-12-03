@@ -2992,5 +2992,17 @@
         "ts_source": "page_time"
       }
     ]
+  },
+  "4891": {
+    "slug": "c_christmas_2026",
+    "canonical": "04891_20261203.html",
+    "versions": [
+      {
+        "ts": "2026/12/03 18:00:00",
+        "file": "04891_20261203.html",
+        "hash": "80baef6b4b80d6ddf537d64a155878852afc8b11476c3c5450f54e31dbde66a2",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
