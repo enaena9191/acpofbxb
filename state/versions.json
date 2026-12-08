@@ -3004,5 +3004,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4893": {
+    "slug": "g_858",
+    "canonical": "04893_20261208.html",
+    "versions": [
+      {
+        "ts": "2026/12/08 16:00:00",
+        "file": "04893_20261208.html",
+        "hash": "641ddef80cff52d5b0e7f8e268548bf308445ce67e672e736019d1cdae11a1ec",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
