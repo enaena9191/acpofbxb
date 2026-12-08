@@ -3016,5 +3016,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4892": {
+    "slug": "ridy_room_085",
+    "canonical": "04892_20261208.html",
+    "versions": [
+      {
+        "ts": "2026/12/08 19:00:00",
+        "file": "04892_20261208.html",
+        "hash": "d094aa380455f821d29a587645f20b755a723534540b69a7804a8077fccde811",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
