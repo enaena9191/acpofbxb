@@ -1,0 +1,207 @@
+# master_data changelog: 2026_12_08_16_00_00 → 2026_12_09_16_00_00
+
+## 总览
+
+| 表 | 新增 | 删除 | 调整 |
+|---|---:|---:|---:|
+| weapons | 0 | 0 | 14 |
+
+## weapons
+
+### 调整 (14)
+
+- [`117901`](weapons.json#L71509) ぎんいろ
+  - base_name: ぎんいろ (costume: 魔装)
+  - element=光(4) / type=拳闘(10) / rarity=S(3) / cv=山下七海
+  - max stats: HP=7777 / ATK=6700 / DEF=7500 / SPD=31 / BREAK=3700
+  - hit_counts=[2, 4, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=299
+  - three_size=70/57/72 / **initial_slot=2 → 3**
+  - BD: 無名…しいて言えば､殲滅 (arts_id=179)
+    - description: 敵全体に超強力な41連ダメージ＆数秒だけスピード暴走
+    - cost=7 / hit_count=41 / value=3.5 / additional_value=0.0
+  - innate skills (1):
+    - **新增: Speed Multiply ×1.5 — 全属性の魔剣の行動速度が大幅にアップ**
+    - **删除: Speed Multiply ×1.25 — 全属性の魔剣の行動速度がかなりアップ**
+- [`117902`](weapons.json#L71647) ぎんいろ【極】
+  - base_name: ぎんいろ (costume: 極魔装)
+  - element=光(4) / type=拳闘(10) / rarity=S(3) / cv=山下七海
+  - max stats: HP=10120 / ATK=8710 / DEF=9750 / SPD=31 / BREAK=4810
+  - hit_counts=[3, 2, 9] (3段)  motion_speed=[4.0/4.0/1.0]  mp=299
+  - three_size=70/57/72 / **initial_slot=3 → 4**
+  - BD: 無名…しいて言えば､殲滅 (arts_id=179)
+    - description: 敵全体に超強力な41連ダメージ＆数秒だけスピード暴走
+    - cost=7 / hit_count=41 / value=3.5 / additional_value=0.0
+  - innate skills (3):
+    - **新增: Speed Multiply ×1.75 — 全属性の魔剣の行動速度が絶大にアップ**
+    - **新增: Attack Multiply ×1.75 — 自身の攻撃力が絶大にアップ**
+    - **新增: DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ**
+    - **删除: Speed Multiply ×1.5 — 全属性の魔剣の行動速度が大幅にアップ**
+- [`117903`](weapons.json#L71823) ぎんいろ【極弐】
+  - base_name: ぎんいろ (costume: 極弐魔装)
+  - element=光(4) / type=拳闘(10) / rarity=S(3) / cv=山下七海
+  - max stats: HP=13300 / ATK=10020 / DEF=11680 / SPD=33 / BREAK=5300
+  - hit_counts=[4, 5, 10] (3段)  motion_speed=[3.0/2.0/1.5]  mp=312
+  - three_size=70/57/72 / **initial_slot=4 → 5**
+  - BD: 無名…あるいは貴方のための殲滅 (arts_id=10179)
+    - description: 敵全体に超強力な46連ダメージ＆数秒だけスピード暴走
+    - cost=7 / hit_count=46 / value=3.0 / additional_value=0.0
+  - innate skills (3):
+    - **新增: Speed Multiply ×1.75 — 全属性の魔剣の行動速度が絶大にアップ【熟度UPにつれてさらに効果値UP】**
+    - **新增: Attack Multiply ×1.75 — 自身の攻撃力が絶大にアップ**
+    - **新增: DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ**
+    - **删除: Speed Multiply ×1.75 — 全属性の魔剣の行動速度が絶大にアップ**
+- [`123502`](weapons.json#L96171) フロッティ【極】
+  - base_name: フロッティ (costume: 極魔装)
+  - element=水(2) / type=長剣(1) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=10920 / ATK=4810 / DEF=8060 / SPD=28 / BREAK=5590
+  - hit_counts=[5, 6, 7] (3段)  motion_speed=[3.0/3.0/1.0]  mp=210
+  - three_size=71/55/77 / initial_slot=3
+  - BD: 凍て突き穿て氷刃の一閃 (arts_id=235)
+    - description: 敵全体に超強力な32連ダメージ＆数秒だけ敵が凍える
+    - cost=3 / hit_count=32 / value=1.74375 / additional_value=0.0
+  - innate skills (3):
+    - GuardBreak Multiply ×1.5 — 水属性の魔剣が大幅にガードブレイクしやすく
+    - Attack Multiply ×1.5 — 水属性の魔剣の攻撃力が大幅にアップ
+    - **新增: Enemy_BreakAttack Multiply ×3.0 — ブレイク時に水属性の魔剣の攻撃力が3倍**
+- [`123503`](weapons.json#L96347) フロッティ【極弐】
+  - base_name: フロッティ (costume: 極弐魔装)
+  - element=水(2) / type=長剣(1) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=14200 / ATK=6260 / DEF=10480 / SPD=33 / BREAK=7270
+  - hit_counts=[6, 7, 7] (3段)  motion_speed=[3.0/3.0/1.2]  mp=220
+  - three_size=71/55/77 / initial_slot=4
+  - BD: 一刺散華の冽氷剣 (arts_id=10235)
+    - description: 敵全体に超強力な32連ダメージ＆数秒だけ敵が凍える
+    - cost=3 / hit_count=32 / value=1.74375 / additional_value=0.0
+  - innate skills (3):
+    - **新增: GuardBreak Multiply ×1.75 — 水属性の魔剣のブレイク力が絶大にアップ【熟度UPにつれてさらに効果値UP】**
+    - Attack Multiply ×1.75 — 水属性の魔剣の攻撃力が絶大にアップ
+    - **新增: Enemy_BreakAttack Multiply ×3.0 — ブレイク時に水属性の魔剣の攻撃力が3倍**
+    - **删除: GuardBreak Multiply ×1.75 — 水属性の魔剣が絶大にガードブレイクしやすく**
+- [`136001`](weapons.json#L148353) 偽剣グラム×サンタ
+  - base_name: 偽剣グラム×サンタ (costume: 魔装)
+  - element=光(4) / type=大剣(2) / rarity=S(3) / cv=日高里菜
+  - max stats: HP=8300 / ATK=6700 / DEF=4200 / SPD=45 / BREAK=1600
+  - hit_counts=[1, 3, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=230
+  - three_size=86/57/76 / **initial_slot=1 → 2**
+  - BD: 未完世界ホーリーランド (arts_id=360)
+    - description: 敵全体に超絶強力な26連ダメージ＆スピード30%UP
+    - cost=3 / hit_count=26 / value=3.3 / additional_value=0.0
+  - innate skills (3):
+    - BlazeAbsorb Repel_Percent ×50.0 — 勇気分解の発生を確率で回避する
+    - GuardBreak Multiply ×1.25 — 光属性の魔剣がかなりガードブレイクしやすく
+    - HP Multiply ×1.1 — 光属性の魔剣のHPがアップ
+- [`136002`](weapons.json#L148529) 偽剣グラム×サンタ【極】
+  - base_name: 偽剣グラム×サンタ (costume: 極魔装)
+  - element=光(4) / type=大剣(2) / rarity=S(3) / cv=日高里菜
+  - max stats: HP=10790 / ATK=8710 / DEF=5460 / SPD=45 / BREAK=2080
+  - hit_counts=[2, 3, 9] (3段)  motion_speed=[4.0/4.0/1.0]  mp=230
+  - three_size=86/57/76 / **initial_slot=2 → 3**
+  - BD: 未完世界ホーリーランド (arts_id=360)
+    - description: 敵全体に超絶強力な26連ダメージ＆スピード30%UP
+    - cost=3 / hit_count=26 / value=3.3 / additional_value=0.0
+  - innate skills (5):
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - GuardBreak Multiply ×1.5 — 光属性の魔剣が大幅にガードブレイクしやすく
+    - HP Multiply ×1.25 — 光属性の魔剣のHPがかなりアップ
+    - **新增: Enemy_BreakAttack Multiply ×3.0 — ブレイク時に自身の攻撃力が3倍にアップ**
+    - **新增: DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ**
+- [`141701`](weapons.json#L169443) フロッティ×ラビ
+  - base_name: フロッティ×ラビ (costume: 魔装)
+  - element=水(2) / type=戦斧(7) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=8800 / ATK=3780 / DEF=5700 / SPD=35 / BREAK=1060
+  - hit_counts=[6, 8, 12] (3段)  motion_speed=[3.0/3.0/1.0]  mp=190
+  - three_size=72/55/77 / **initial_slot=2 → 3**
+  - BD: 凍月刳れ氷刃の斬咬 (arts_id=417)
+    - description: 敵全体に超絶強力な46連ダメージ＆20秒ブレイク力2倍
+    - cost=4 / hit_count=46 / value=15.7 / additional_value=0.0
+  - innate skills (2):
+    - BlazeAttack Multiply ×2.0 — 水属性の魔剣のB.D.攻撃力がかなりアップ
+    - JustGuard_Sapphire Multiply ×3.0 — ジャストガード時のサファイア量が少し増加
+- [`141702`](weapons.json#L169600) フロッティ×ラビ【極】
+  - base_name: フロッティ×ラビ (costume: 極魔装)
+  - element=水(2) / type=戦斧(7) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=11440 / ATK=4920 / DEF=7410 / SPD=35 / BREAK=1380
+  - hit_counts=[7, 8, 15] (3段)  motion_speed=[3.0/3.0/1.0]  mp=190
+  - three_size=72/55/77 / **initial_slot=3 → 4**
+  - BD: 凍月刳れ氷刃の斬咬 (arts_id=417)
+    - description: 敵全体に超絶強力な46連ダメージ＆20秒ブレイク力2倍
+    - cost=4 / hit_count=46 / value=15.7 / additional_value=0.0
+  - innate skills (3):
+    - BlazeAttack Multiply ×2.5 — 水属性の魔剣のB.D.攻撃力が大幅にアップ
+    - JustGuard_Sapphire Multiply ×4.0 — ジャストガード時のサファイアの量がかなり増加
+    - **新增: DamageLimitBreak Addition +1600000000.0 — 自身のダメージ上限が16億アップ**
+- [`143001`](weapons.json#L175113) サイレントナイト
+  - base_name: サイレントナイト (costume: 魔装)
+  - element=火(1) / type=弓矢(5) / rarity=S(3) / cv=加隈亜衣
+  - max stats: HP=9650 / ATK=3100 / DEF=5700 / SPD=33 / BREAK=900
+  - hit_counts=[8, 9, 12] (3段)  motion_speed=[4.0/4.0/1.0]  mp=220
+  - three_size=80/58/85 / initial_slot=1
+  - BD: エバーラストサイレントナイト (arts_id=430)
+    - description: 敵全体に超絶強力な71連ダメージ＆数秒間敵が静かになる
+    - cost=8 / hit_count=71 / value=3.5 / additional_value=0.0
+  - innate skills (4):
+    - BlazeAttack Multiply ×2.0 — 火属性の魔剣のB.D.攻撃力がかなりアップ
+    - Defense Multiply ×1.1 — 火属性の魔剣の防御力がアップ
+    - HP Multiply ×1.1 — 火属性の魔剣のHPがアップ
+    - Speed Multiply ×1.1 — 火属性の魔剣の行動速度がアップ
+- [`143002`](weapons.json#L175308) サイレントナイト【極】
+  - base_name: サイレントナイト (costume: 極魔装)
+  - element=火(1) / type=弓矢(5) / rarity=S(3) / cv=加隈亜衣
+  - max stats: HP=12550 / ATK=4030 / DEF=7410 / SPD=33 / BREAK=1170
+  - hit_counts=[9, 9, 15] (3段)  motion_speed=[4.0/4.0/1.0]  mp=220
+  - three_size=80/58/85 / initial_slot=2
+  - BD: エバーラストサイレントナイト (arts_id=430)
+    - description: 敵全体に超絶強力な71連ダメージ＆数秒間敵が静かになる
+    - cost=8 / hit_count=71 / value=3.5 / additional_value=0.0
+  - innate skills (5):
+    - BlazeAttack Multiply ×2.5 — 火属性の魔剣のB.D.攻撃力が大幅にアップ
+    - Defense Multiply ×1.25 — 火属性の魔剣の防御力がかなりアップ
+    - HP Multiply ×1.25 — 火属性の魔剣のHPがかなりアップ
+    - Speed Multiply ×1.25 — 火属性の魔剣の行動速度がかなりアップ
+    - **新增: WeaponArtsHitCount Addition +25.0 — 火属性の魔剣のB.D.ヒット数を+25する**
+- [`143003`](weapons.json#L175522) サイレントナイト【極弐】
+  - base_name: サイレントナイト (costume: 極弐魔装)
+  - element=火(1) / type=弓矢(5) / rarity=S(3) / cv=加隈亜衣
+  - max stats: HP=16320 / ATK=5240 / DEF=9640 / SPD=35 / BREAK=1530
+  - hit_counts=[10, 10, 15] (3段)  motion_speed=[2.0/2.0/1.2]  mp=240
+  - three_size=83/58/86 / initial_slot=3
+  - BD: エコーリングリンガディンドン (arts_id=10430)
+    - description: 敵全体に超絶強力な71連ダメージ＆数秒間敵が静かになる
+    - cost=8 / hit_count=71 / value=3.5 / additional_value=0.0
+  - innate skills (5):
+    - BlazeAttack Multiply ×3.0 — 火属性の魔剣のB.D.攻撃力が絶大にアップ
+    - Defense Multiply ×1.5 — 火属性の魔剣の防御力が大幅にアップ
+    - HP Multiply ×1.5 — 火属性の魔剣のHPが大幅にアップ
+    - Speed Multiply ×1.5 — 火属性の魔剣の行動速度が大幅にアップ
+    - **新增: WeaponArtsHitCount Addition +25.0 — 火属性の魔剣のB.D.ヒット数を+25する**
+- [`154401`](weapons.json#L221732) 刻鳴鐘ユノ
+  - base_name: 刻鳴鐘ユノ (costume: 魔装)
+  - element=光(4) / type=連弩(6) / rarity=S(3) / cv=秋奈
+  - max stats: HP=6100 / ATK=4000 / DEF=6000 / SPD=28 / BREAK=2000
+  - hit_counts=[3, 3, 8] (3段)  motion_speed=[1.7/1.5/1.0]  mp=250
+  - three_size=72/55/74 / **initial_slot=2 → 3**
+  - BD: この世の果てで愛を刻む鐘 (arts_id=544)
+    - description: 敵全体に超強力な32連ダメージ＆一瞬だけスピード狂化
+    - cost=7 / hit_count=32 / value=4.0 / additional_value=0.0
+  - innate skills (2):
+    - Vitality_Attack Multiply ×1.3 — 残HPが多いほど攻撃力がかなりアップ
+    - SapphireDrop Multiply ×1.5 — 自分の獲得するサファイア量が少し増加
+- [`154402`](weapons.json#L221889) 刻鳴鐘ユノ【極】
+  - base_name: 刻鳴鐘ユノ (costume: 極魔装)
+  - element=光(4) / type=連弩(6) / rarity=S(3) / cv=秋奈
+  - max stats: HP=7930 / ATK=5200 / DEF=7800 / SPD=28 / BREAK=2600
+  - hit_counts=[4, 3, 11] (3段)  motion_speed=[1.7/1.5/1.0]  mp=250
+  - three_size=72/55/74 / **initial_slot=3 → 4**
+  - BD: この世の果てで愛を刻む鐘 (arts_id=544)
+    - description: 敵全体に超強力な32連ダメージ＆一瞬だけスピード狂化
+    - cost=7 / hit_count=32 / value=4.0 / additional_value=0.0
+  - innate skills (3):
+    - Vitality_Attack Multiply ×1.8 — 残HPが多いほど攻撃力が大幅にアップ
+    - SapphireDrop Multiply ×2.0 — 自分の獲得するサファイアの量がかなり増加
+    - **新增: DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ**
+
+---
+
+★ 跳过的 derived 表(非 local-master.dat 产物,需 server response 聚合):
+- `memory_slot_skills.json`
+- `npc_motions.json`
