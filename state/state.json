@@ -1,6 +1,6 @@
 {
-  "latest_id": 4894,
-  "last_change_at": "2026-12-09T07:02:06+00:00",
+  "latest_id": 4896,
+  "last_change_at": "2026-12-09T10:02:09+00:00",
   "rss": {
     "yokoku_MachinaHeartBeating": {
       "pubDate": "Wed, 10 Jun 2026 18:00:00 +0900",
@@ -643,7 +643,7 @@
       "id": 4881
     },
     "update_v2_5_38": {
-      "pubDate": "Mon, 30 Nov 2026 15:36:05 +0900",
+      "pubDate": "Wed, 09 Dec 2026 18:08:21 +0900",
       "id": 4884
     },
     "event_1287_main": {
@@ -685,6 +685,10 @@
     "balance_202612": {
       "pubDate": "Wed, 09 Dec 2026 16:00:00 +0900",
       "id": 4894
+    },
+    "info_4koma_604": {
+      "pubDate": "Wed, 09 Dec 2026 19:00:00 +0900",
+      "id": 4895
     }
   }
 }

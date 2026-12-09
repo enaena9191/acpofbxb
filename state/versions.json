@@ -2909,8 +2909,14 @@
       },
       {
         "ts": "2026/11/30 16:00:00",
-        "file": "04884_20261130.html",
+        "file": "04884_20261130_v20261130160000.html",
         "hash": "f7c83c620a98f179725e13f5d130b2af602c136ad881a9369b1966744f952d8f",
+        "ts_source": "tsuiki"
+      },
+      {
+        "ts": "2026/12/09 18:05:00",
+        "file": "04884_20261130.html",
+        "hash": "22e158da790dc268115fd597ef27b22d0d1b3b83e6931ec3a18ff534fb7bc6d0",
         "ts_source": "tsuiki"
       }
     ]
@@ -3050,6 +3056,30 @@
         "file": "04894_20261209.html",
         "hash": "61cc5d42289387d5a6cb01db5cf40dc57f3972d16af0932956953b9cd9df9441",
         "ts_source": "rss"
+      }
+    ]
+  },
+  "4895": {
+    "slug": "info_4koma_604",
+    "canonical": "04895_20261209.html",
+    "versions": [
+      {
+        "ts": "2026/12/09 19:00:00",
+        "file": "04895_20261209.html",
+        "hash": "327ab84de318a61ea7653b77f4375745ca611c8283a27a52c8e055886b0af579",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4896": {
+    "slug": null,
+    "canonical": "04896_20261209.html",
+    "versions": [
+      {
+        "ts": "2026/12/09 19:00:00",
+        "file": "04896_20261209.html",
+        "hash": "84965fad06004d45ad5cb379083428cd00c564ac02d25c05937fc7ae15ed546e",
+        "ts_source": "page_time"
       }
     ]
   }

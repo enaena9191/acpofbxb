@@ -1931,6 +1931,8 @@ bxb-assets/images/topics/4koma/comic_602_fheaegaeit.png
 bxb-assets/images/topics/4koma/comic_602_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_603_sflsrhgatl.png
 bxb-assets/images/topics/4koma/comic_603_tn_280_open.png
+bxb-assets/images/topics/4koma/comic_604_sfnlkdetge.png
+bxb-assets/images/topics/4koma/comic_604_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_60_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_61_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_62_tn_280_open.png
