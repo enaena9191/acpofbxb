@@ -2861,9 +2861,15 @@
       },
       {
         "ts": "2026/11/30 16:02:46",
-        "file": "04881_20261125.html",
+        "file": "04881_20261125_v20261130160246.html",
         "hash": "3cd4e9e5b49be2e9452ac9471cde9ccad0f86a6017201ab65d4dc6cab29742d5",
         "ts_source": "detected"
+      },
+      {
+        "ts": "2026/11/25 19:00:00",
+        "file": "04881_20261125.html",
+        "hash": "a70a7a86b2af2ecf72ed84e31a0d4b18a3fb42dd16eef11f73e9c6dcaaf72f5a",
+        "ts_source": "rss"
       }
     ]
   },
@@ -2879,8 +2885,14 @@
       },
       {
         "ts": "2026/11/30 16:02:47",
-        "file": "04882_20261125.html",
+        "file": "04882_20261125_v20261130160247.html",
         "hash": "ac17aa520fbd412d3c1e2fb129a365603bea0b67fb6ef71620eb2f07d2a37103",
+        "ts_source": "detected"
+      },
+      {
+        "ts": "2026/12/09 16:02:00",
+        "file": "04882_20261125.html",
+        "hash": "c5fa845baf4fa680843afaee8e1fa79e900b52ad8b77510d2a62058f52ae720a",
         "ts_source": "detected"
       }
     ]
@@ -3025,6 +3037,18 @@
         "ts": "2026/12/08 19:00:00",
         "file": "04892_20261208.html",
         "hash": "d094aa380455f821d29a587645f20b755a723534540b69a7804a8077fccde811",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4894": {
+    "slug": "balance_202612",
+    "canonical": "04894_20261209.html",
+    "versions": [
+      {
+        "ts": "2026/12/09 16:00:00",
+        "file": "04894_20261209.html",
+        "hash": "61cc5d42289387d5a6cb01db5cf40dc57f3972d16af0932956953b9cd9df9441",
         "ts_source": "rss"
       }
     ]
