@@ -3082,5 +3082,17 @@
         "ts_source": "page_time"
       }
     ]
+  },
+  "4897": {
+    "slug": "c_summergoods3_2026",
+    "canonical": "04897_20261209.html",
+    "versions": [
+      {
+        "ts": "2026/12/09 19:30:00",
+        "file": "04897_20261209.html",
+        "hash": "a90856fd5638389cada8f2997b5ef5a0c51d565666843b08e5c7cd0be3254d3e",
+        "ts_source": "rss"
+      }
+    ]
   }
 }

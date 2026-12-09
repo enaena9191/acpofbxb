@@ -2390,6 +2390,7 @@ bxb-assets/images/topics/campaign/1280/title_1280.jpg
 bxb-assets/images/topics/campaign/1280/title_1280_01.jpg
 bxb-assets/images/topics/campaign/1280/title_1280_02.jpg
 bxb-assets/images/topics/campaign/1280/title_1280_03.jpg
+bxb-assets/images/topics/campaign/1280/title_1280_04.jpg
 bxb-assets/images/topics/campaign/1284/title_1284.jpg
 bxb-assets/images/topics/campaign/1284/title_1284_01.jpg
 bxb-assets/images/topics/campaign/1284/title_1284_02.jpg
