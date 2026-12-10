@@ -3094,5 +3094,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4898": {
+    "slug": "event_1286_main",
+    "canonical": "04898_20261210.html",
+    "versions": [
+      {
+        "ts": "2026/12/10 16:00:00",
+        "file": "04898_20261210.html",
+        "hash": "86649fd4c1bee990c1a8bc1c7c187094f302d6a063565456edc9e09c54622e2c",
+        "ts_source": "rss"
+      }
+    ]
   }
 }

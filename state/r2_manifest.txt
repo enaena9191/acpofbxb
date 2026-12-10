@@ -4906,6 +4906,14 @@ bxb-assets/images/topics/events/1283/leaflet_11283_8.jpg
 bxb-assets/images/topics/events/1283/leaflet_11283_9.jpg
 bxb-assets/images/topics/events/1283/title.jpg
 bxb-assets/images/topics/events/1283/yokoku_AkunoHimitsusoshiki2.jpg
+bxb-assets/images/topics/events/1286/leaflet_11286_1.jpg
+bxb-assets/images/topics/events/1286/leaflet_11286_2.jpg
+bxb-assets/images/topics/events/1286/leaflet_11286_3.jpg
+bxb-assets/images/topics/events/1286/leaflet_11286_4.jpg
+bxb-assets/images/topics/events/1286/leaflet_11286_5.jpg
+bxb-assets/images/topics/events/1286/leaflet_11286_6.jpg
+bxb-assets/images/topics/events/1286/leaflet_11286_7.jpg
+bxb-assets/images/topics/events/1286/title.jpg
 bxb-assets/images/topics/events/1287/leaflet_11287_1.jpg
 bxb-assets/images/topics/events/1287/leaflet_11287_2.jpg
 bxb-assets/images/topics/events/1287/leaflet_11287_3.jpg
@@ -10667,6 +10675,7 @@ bxb-assets/images/topics/materials/53010220/large.png
 bxb-assets/images/topics/materials/53010221/large.png
 bxb-assets/images/topics/materials/53010223/large.png
 bxb-assets/images/topics/materials/53010228/large.png
+bxb-assets/images/topics/materials/53010229/large.png
 bxb-assets/images/topics/materials/53010230/large.png
 bxb-assets/images/topics/materials/530109/large.png
 bxb-assets/images/topics/materials/53020053/large.png

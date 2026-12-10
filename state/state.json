@@ -1,6 +1,6 @@
 {
-  "latest_id": 4897,
-  "last_change_at": "2026-12-09T11:02:15+00:00",
+  "latest_id": 4898,
+  "last_change_at": "2026-12-10T07:02:28+00:00",
   "rss": {
     "yokoku_MachinaHeartBeating": {
       "pubDate": "Wed, 10 Jun 2026 18:00:00 +0900",
@@ -693,6 +693,10 @@
     "c_summergoods3_2026": {
       "pubDate": "Wed, 09 Dec 2026 19:30:00 +0900",
       "id": 4897
+    },
+    "event_1286_main": {
+      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0900",
+      "id": 4898
     }
   }
 }
