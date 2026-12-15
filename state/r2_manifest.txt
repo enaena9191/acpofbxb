@@ -9172,6 +9172,15 @@ bxb-assets/images/topics/gachas/858/title_858_3.jpg
 bxb-assets/images/topics/gachas/858/title_858_4.jpg
 bxb-assets/images/topics/gachas/858/title_858_5.jpg
 bxb-assets/images/topics/gachas/858/title_858_6.jpg
+bxb-assets/images/topics/gachas/859/title_859_1.jpg
+bxb-assets/images/topics/gachas/859/title_859_2.jpg
+bxb-assets/images/topics/gachas/859/title_859_3.jpg
+bxb-assets/images/topics/gachas/859/title_859_4.jpg
+bxb-assets/images/topics/gachas/859/title_859_5.jpg
+bxb-assets/images/topics/gachas/861/title_861_1.jpg
+bxb-assets/images/topics/gachas/861/title_861_2.jpg
+bxb-assets/images/topics/gachas/861/title_861_3.jpg
+bxb-assets/images/topics/gachas/861/title_861_4.jpg
 bxb-assets/images/topics/goods/2021summer_goods/2021summer_goods_title.jpg
 bxb-assets/images/topics/goods/2021summer_goods/image_01.jpg
 bxb-assets/images/topics/goods/2021summer_goods/image_02.jpg
@@ -11526,6 +11535,7 @@ bxb-assets/images/topics/picture/4083_sample.jpg
 bxb-assets/images/topics/picture/4084_sample.jpg
 bxb-assets/images/topics/picture/4085_sample.jpg
 bxb-assets/images/topics/picture/4086_sample.jpg
+bxb-assets/images/topics/picture/4088_sample.jpg
 bxb-assets/images/topics/picture/5014_sample.jpg
 bxb-assets/images/topics/picture/5015_sample.jpg
 bxb-assets/images/topics/picture/5016_sample.jpg
@@ -14178,6 +14188,7 @@ bxb-assets/images/topics/weapons/111601.jpg
 bxb-assets/images/topics/weapons/111602.jpg
 bxb-assets/images/topics/weapons/111701.jpg
 bxb-assets/images/topics/weapons/1117013.jpg
+bxb-assets/images/topics/weapons/111702.jpg
 bxb-assets/images/topics/weapons/111703.jpg
 bxb-assets/images/topics/weapons/1118003.jpg
 bxb-assets/images/topics/weapons/111801.jpg

@@ -3106,5 +3106,29 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4899": {
+    "slug": "g_861",
+    "canonical": "04899_20261215.html",
+    "versions": [
+      {
+        "ts": "2026/12/15 16:00:00",
+        "file": "04899_20261215.html",
+        "hash": "4d0655f7a92f559c42b3f1cdb3955976b519953ea22866646192b02636a1d3bc",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4900": {
+    "slug": "g_859",
+    "canonical": "04900_20261215.html",
+    "versions": [
+      {
+        "ts": "2026/12/15 16:00:00",
+        "file": "04900_20261215.html",
+        "hash": "71541d31d99b717cbbfef7b8f5577850ba4ca87a5d14b23db52fb47557d31aff",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
