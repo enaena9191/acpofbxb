@@ -375,6 +375,10 @@
     "2026_12_11_16_00_00": {
       "path": "master-data-changelog-2026-12-10-16-00-00--2026-12-11-16-00-00-12-11",
       "url": "https://telegra.ph/master-data-changelog-2026-12-10-16-00-00--2026-12-11-16-00-00-12-11"
+    },
+    "2026_12_15_16_00_00": {
+      "path": "master-data-changelog-2026-12-11-16-00-00--2026-12-15-16-00-00-12-15",
+      "url": "https://telegra.ph/master-data-changelog-2026-12-11-16-00-00--2026-12-15-16-00-00-12-15"
     }
   },
   "asset_version": {
@@ -601,6 +605,10 @@
     "12916": {
       "path": "asset-version-12916-新增调整-12-10",
       "url": "https://telegra.ph/asset-version-12916-新增调整-12-10"
+    },
+    "12924": {
+      "path": "asset-version-12924-新增调整-12-15",
+      "url": "https://telegra.ph/asset-version-12924-新增调整-12-15"
     }
   }
 }
