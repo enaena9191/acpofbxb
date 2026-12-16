@@ -3130,5 +3130,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4901": {
+    "slug": "info_kaini_202612",
+    "canonical": "04901_20261216.html",
+    "versions": [
+      {
+        "ts": "2026/12/16 16:00:00",
+        "file": "04901_20261216.html",
+        "hash": "5edc629deac4429d03554f004752912218f639956c3af8dd6f190402485b2c7f",
+        "ts_source": "rss"
+      }
+    ]
   }
 }

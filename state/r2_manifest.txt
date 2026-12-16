@@ -10138,6 +10138,7 @@ bxb-assets/images/topics/kaini/202608/title_header.jpg
 bxb-assets/images/topics/kaini/202609/title_header.jpg
 bxb-assets/images/topics/kaini/202610/title_header.jpg
 bxb-assets/images/topics/kaini/202611/title_header.jpg
+bxb-assets/images/topics/kaini/202612/title_header.jpg
 bxb-assets/images/topics/loginbonus/32801/sheet_loginbonus.png
 bxb-assets/images/topics/loginbonus/32802/sheet_loginbonus.png
 bxb-assets/images/topics/loginbonus/32803/sheet_loginbonus.png
@@ -15198,6 +15199,7 @@ bxb-assets/images/topics/weapons/147102.jpg
 bxb-assets/images/topics/weapons/147201.jpg
 bxb-assets/images/topics/weapons/147202.jpg
 bxb-assets/images/topics/weapons/1472029.jpg
+bxb-assets/images/topics/weapons/147203.jpg
 bxb-assets/images/topics/weapons/1473003.jpg
 bxb-assets/images/topics/weapons/1473005.jpg
 bxb-assets/images/topics/weapons/1473009.jpg
@@ -15596,6 +15598,7 @@ bxb-assets/images/topics/weapons/1584043.jpg
 bxb-assets/images/topics/weapons/1585001.jpg
 bxb-assets/images/topics/weapons/158501.jpg
 bxb-assets/images/topics/weapons/158502.jpg
+bxb-assets/images/topics/weapons/158503.jpg
 bxb-assets/images/topics/weapons/1587001.jpg
 bxb-assets/images/topics/weapons/158701.jpg
 bxb-assets/images/topics/weapons/158702.jpg
