@@ -1,6 +1,6 @@
 {
-  "latest_id": 4903,
-  "last_change_at": "2026-12-16T10:02:56+00:00",
+  "latest_id": 4904,
+  "last_change_at": "2026-12-17T07:03:03+00:00",
   "rss": {
     "yokoku_MachinaHeartBeating": {
       "pubDate": "Wed, 10 Jun 2026 18:00:00 +0900",
@@ -713,6 +713,10 @@
     "info_4koma_605": {
       "pubDate": "Wed, 16 Dec 2026 19:00:00 +0900",
       "id": 4902
+    },
+    "event_1291_main": {
+      "pubDate": "Thu, 17 Dec 2026 16:00:00 +0900",
+      "id": 4904
     }
   }
 }

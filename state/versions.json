@@ -3166,5 +3166,17 @@
         "ts_source": "page_time"
       }
     ]
+  },
+  "4904": {
+    "slug": "event_1291_main",
+    "canonical": "04904_20261217.html",
+    "versions": [
+      {
+        "ts": "2026/12/17 16:00:00",
+        "file": "04904_20261217.html",
+        "hash": "1f00fd7da817882631c4126c6b40925cca88bf2f6d31730e5dd1f618ef7af24f",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
