@@ -3178,5 +3178,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4905": {
+    "slug": "guildbattle_261218",
+    "canonical": "04905_20261218.html",
+    "versions": [
+      {
+        "ts": "2026/12/18 16:00:00",
+        "file": "04905_20261218.html",
+        "hash": "3ee441af652d61d20affcc052b1db4142e7bd7a7d137be7fa1a4f6dac5fd0dc8",
+        "ts_source": "rss"
+      }
+    ]
   }
 }

@@ -11931,6 +11931,7 @@ bxb-assets/images/topics/souls/1576/stand_ll.png
 bxb-assets/images/topics/souls/1577/stand_ll.png
 bxb-assets/images/topics/souls/1578/stand_ll.png
 bxb-assets/images/topics/souls/1579/stand_ll.png
+bxb-assets/images/topics/souls/1580/stand_ll.png
 bxb-assets/images/topics/tape_04.jpg
 bxb-assets/images/topics/tape_04_soul.jpg
 bxb-assets/images/topics/title/info_header_gr_questionnaire.jpg
