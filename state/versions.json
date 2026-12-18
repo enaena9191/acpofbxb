@@ -3190,5 +3190,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4906": {
+    "slug": "nama_vol_12",
+    "canonical": "04906_20261218.html",
+    "versions": [
+      {
+        "ts": "2026/12/18 19:00:00",
+        "file": "04906_20261218.html",
+        "hash": "9e917d068a480436eaa9219667bfe1a0d8f05ca321b318d2a951654d54a6016f",
+        "ts_source": "rss"
+      }
+    ]
   }
 }

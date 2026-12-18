@@ -1,6 +1,6 @@
 {
-  "latest_id": 4905,
-  "last_change_at": "2026-12-18T07:02:51+00:00",
+  "latest_id": 4906,
+  "last_change_at": "2026-12-18T10:03:00+00:00",
   "rss": {
     "yokoku_MachinaHeartBeating": {
       "pubDate": "Wed, 10 Jun 2026 18:00:00 +0900",
@@ -721,6 +721,10 @@
     "guildbattle_261218": {
       "pubDate": "Fri, 18 Dec 2026 16:00:00 +0900",
       "id": 4905
+    },
+    "nama_vol_12": {
+      "pubDate": "Fri, 18 Dec 2026 19:00:00 +0900",
+      "id": 4906
     }
   }
 }
