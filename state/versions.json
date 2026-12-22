@@ -3214,5 +3214,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4908": {
+    "slug": "g_860",
+    "canonical": "04908_20261222.html",
+    "versions": [
+      {
+        "ts": "2026/12/22 16:00:00",
+        "file": "04908_20261222.html",
+        "hash": "1ff601edde708599702971ae390c8c62480068b8854312f35e1a72fabb92f3d6",
+        "ts_source": "rss"
+      }
+    ]
   }
 }

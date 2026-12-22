@@ -9183,6 +9183,12 @@ bxb-assets/images/topics/gachas/859/title_859_2.jpg
 bxb-assets/images/topics/gachas/859/title_859_3.jpg
 bxb-assets/images/topics/gachas/859/title_859_4.jpg
 bxb-assets/images/topics/gachas/859/title_859_5.jpg
+bxb-assets/images/topics/gachas/860/title_860_1.jpg
+bxb-assets/images/topics/gachas/860/title_860_2.jpg
+bxb-assets/images/topics/gachas/860/title_860_3.jpg
+bxb-assets/images/topics/gachas/860/title_860_4.jpg
+bxb-assets/images/topics/gachas/860/title_860_5.jpg
+bxb-assets/images/topics/gachas/860/title_860_6.jpg
 bxb-assets/images/topics/gachas/861/title_861_1.jpg
 bxb-assets/images/topics/gachas/861/title_861_2.jpg
 bxb-assets/images/topics/gachas/861/title_861_3.jpg
@@ -11544,6 +11550,7 @@ bxb-assets/images/topics/picture/4083_sample.jpg
 bxb-assets/images/topics/picture/4084_sample.jpg
 bxb-assets/images/topics/picture/4085_sample.jpg
 bxb-assets/images/topics/picture/4086_sample.jpg
+bxb-assets/images/topics/picture/4087_sample.jpg
 bxb-assets/images/topics/picture/4088_sample.jpg
 bxb-assets/images/topics/picture/5014_sample.jpg
 bxb-assets/images/topics/picture/5015_sample.jpg
