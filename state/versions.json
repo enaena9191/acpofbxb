@@ -3250,5 +3250,17 @@
         "ts_source": "page_time"
       }
     ]
+  },
+  "4911": {
+    "slug": "medal_202612",
+    "canonical": "04911_20261224.html",
+    "versions": [
+      {
+        "ts": "2026/12/24 16:00:00",
+        "file": "04911_20261224.html",
+        "hash": "7f8d1e7e6fb3eafa4b12bded9b9fc7b4c56cb4c67b17e19c4f557d28e22c1dea",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
