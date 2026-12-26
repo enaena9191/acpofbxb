@@ -1,6 +1,6 @@
 {
-  "latest_id": 4911,
-  "last_change_at": "2026-12-24T07:03:21+00:00",
+  "latest_id": 4912,
+  "last_change_at": "2026-12-26T15:02:30+00:00",
   "rss": {
     "yokoku_MachinaHeartBeating": {
       "pubDate": "Wed, 10 Jun 2026 18:00:00 +0900",
@@ -741,6 +741,10 @@
     "medal_202612": {
       "pubDate": "Thu, 24 Dec 2026 16:00:00 +0900",
       "id": 4911
+    },
+    "event_1289_main": {
+      "pubDate": "Sun, 27 Dec 2026 00:00:00 +0900",
+      "id": 4912
     }
   }
 }
