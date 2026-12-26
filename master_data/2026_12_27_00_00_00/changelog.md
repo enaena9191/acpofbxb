@@ -1,0 +1,4365 @@
+# master_data changelog: 2026_12_25_16_00_00 → 2026_12_27_00_00_00
+
+## 总览
+
+| 表 | 新增 | 删除 | 调整 |
+|---|---:|---:|---:|
+| weapons | 0 | 0 | 321 |
+| materials | 3 | 0 | 0 |
+| items | 2 | 0 | 0 |
+| jobs | 1 | 0 | 0 |
+| pictures | 1 | 0 | 0 |
+| scenarios | 8 | 0 | 0 |
+
+## weapons
+
+### 调整 (314)
+
+- [`100501`](weapons.json#L1787) マビノギオン
+  - base_name: マビノギオン (costume: 魔装)
+  - element=水(2) / type=魔典(11) / rarity=S(3) / cv=荒川美穂
+  - max stats: HP=7500 / ATK=4300 / DEF=9000 / SPD=38 / BREAK=1200
+  - hit_counts=[2, 2, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=92
+  - three_size=93/58/86 / initial_slot=1
+  - BD: オールオブマジック (arts_id=5)
+    - description: 敵全体に超強力な22連ダメージ＆防御力10%UP
+    - cost=2 / hit_count=22 / value=1.67727 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.25 — 水属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`100502`](weapons.json#L1944) マビノギオン【極】
+  - base_name: マビノギオン (costume: 極魔装)
+  - element=水(2) / type=魔典(11) / rarity=S(3) / cv=荒川美穂
+  - max stats: HP=9750 / ATK=6630 / DEF=11700 / SPD=38 / BREAK=1600
+  - hit_counts=[3, 2, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=92
+  - three_size=93/58/86 / initial_slot=2
+  - BD: オールオブマジック (arts_id=5)
+    - description: 敵全体に超強力な22連ダメージ＆防御力10%UP
+    - cost=2 / hit_count=22 / value=1.67727 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.5 — 水属性の魔剣の攻撃力が大幅にアップ
+    - DamageLimitBreak Addition +700000000.0 — 水属性の魔剣のダメージ上限が7億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`100503`](weapons.json#L2120) マビノギオン【極弐】
+  - base_name: マビノギオン (costume: 極弐魔装)
+  - element=水(2) / type=魔典(11) / rarity=S(3) / cv=荒川美穂
+  - max stats: HP=12680 / ATK=8620 / DEF=15210 / SPD=42 / BREAK=2080
+  - hit_counts=[4, 3, 6] (3段)  motion_speed=[3.0/3.0/1.3]  mp=102
+  - three_size=93/58/86 / initial_slot=3
+  - BD: ビブリオテック･グリモワール (arts_id=10005)
+    - description: 敵全体に超強力な22連ダメージ＆防御力10%UP
+    - cost=2 / hit_count=22 / value=1.67727 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.75 — 水属性の魔剣の攻撃力が絶大にアップ
+    - DamageLimitBreak Addition +700000000.0 — 水属性の魔剣のダメージ上限が7億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`100901`](weapons.json#L3486) ヴァルプルギス
+  - base_name: ヴァルプルギス (costume: 魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=村川梨衣
+  - max stats: HP=8325 / ATK=6300 / DEF=8000 / SPD=17 / BREAK=4000
+  - hit_counts=[1, 1, 2] (3段)  motion_speed=[4.0/4.0/1.0]  mp=96
+  - three_size=89/55/84 / initial_slot=5
+  - BD: インフィニティアレイド (arts_id=9)
+    - description: 敵全体に超強力な16連ダメージ＆wave中、防御力UP
+    - cost=3 / hit_count=16 / value=3.4875 / additional_value=0.0
+  - innate skills (2):
+    - HP Multiply ×1.25 — 光属性の魔剣のHPがかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`100902`](weapons.json#L3643) ヴァルプルギス【極】
+  - base_name: ヴァルプルギス (costume: 極魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=村川梨衣
+  - max stats: HP=10822 / ATK=8190 / DEF=10400 / SPD=17 / BREAK=5200
+  - hit_counts=[2, 1, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=96
+  - three_size=89/55/84 / initial_slot=6
+  - BD: インフィニティアレイド (arts_id=9)
+    - description: 敵全体に超強力な16連ダメージ＆wave中、防御力UP
+    - cost=3 / hit_count=16 / value=3.4875 / additional_value=0.0
+  - innate skills (3):
+    - HP Multiply ×1.5 — 光属性の魔剣のHPが大幅にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`100903`](weapons.json#L3819) ヴァルプルギス【極弐】
+  - base_name: ヴァルプルギス (costume: 極弐魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=村川梨衣
+  - max stats: HP=14070 / ATK=10650 / DEF=13520 / SPD=20 / BREAK=6760
+  - hit_counts=[3, 2, 5] (3段)  motion_speed=[2.4/2.4/1.4]  mp=104
+  - three_size=93/55/85 / initial_slot=7
+  - BD: 永劫終着と魔女の断罪 (arts_id=10009)
+    - description: 敵全体に超強力な16連ダメージ＆wave中、防御力UP
+    - cost=3 / hit_count=16 / value=3.4875 / additional_value=0.0
+  - innate skills (3):
+    - HP Multiply ×1.75 — 光属性の魔剣のHPが絶大にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`102501`](weapons.json#L9774) 魔法全書
+  - base_name: 魔法全書 (costume: 魔装)
+  - element=水(2) / type=魔典(11) / rarity=AA(2) / cv=水野マリコ
+  - max stats: HP=4500 / ATK=1400 / DEF=3500 / SPD=32 / BREAK=1650
+  - hit_counts=[2, 2, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=90
+  - three_size=75/55/77 / initial_slot=2
+  - BD: 超絶大魔法(物理) (arts_id=25)
+    - description: 敵全体に強力な13連ダメージ
+    - cost=2 / hit_count=13 / value=2.36538 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 水属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`102502`](weapons.json#L9918) 魔法全書【極】
+  - base_name: 魔法全書 (costume: 極魔装)
+  - element=水(2) / type=魔典(11) / rarity=AA(2) / cv=水野マリコ
+  - max stats: HP=5850 / ATK=1820 / DEF=4550 / SPD=32 / BREAK=2150
+  - hit_counts=[3, 2, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=90
+  - three_size=75/55/77 / initial_slot=2
+  - BD: 超絶大魔法(物理) (arts_id=25)
+    - description: 敵全体に強力な13連ダメージ
+    - cost=2 / hit_count=13 / value=2.36538 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 水属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`102503`](weapons.json#L10062) 魔法全書【極弐】
+  - base_name: 魔法全書 (costume: 極弐魔装)
+  - element=水(2) / type=魔典(11) / rarity=AA(2) / cv=水野マリコ
+  - max stats: HP=6400 / ATK=3370 / DEF=8300 / SPD=34 / BREAK=3400
+  - hit_counts=[4, 3, 6] (3段)  motion_speed=[3.5/2.0/1.3]  mp=98
+  - three_size=75/55/77 / initial_slot=3
+  - BD: 熾烈極大魔法(物理) (arts_id=10025)
+    - description: 敵全体に強力な13連ダメージ＆敵を強制ブレイク
+    - cost=2 / hit_count=13 / value=2.36538 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.25 — 水属性の魔剣の行動速度がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`103001`](weapons.json#L11771) セスタス
+  - base_name: セスタス (costume: 魔装)
+  - element=風(3) / type=拳闘(10) / rarity=AA(2) / cv=長縄まりあ
+  - max stats: HP=4200 / ATK=200 / DEF=3500 / SPD=56 / BREAK=400
+  - hit_counts=[7, 11, 14] (3段)  motion_speed=[4.0/4.0/1.0]  mp=76
+  - three_size=64/54/68 / initial_slot=3
+  - BD: クイーンオブナックル (arts_id=30)
+    - description: 敵全体に強力な14連ダメージ
+    - cost=2 / hit_count=14 / value=2.19643 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.1 — 風属性の魔剣の防御力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`103002`](weapons.json#L11915) セスタス【極】
+  - base_name: セスタス (costume: 極魔装)
+  - element=風(3) / type=拳闘(10) / rarity=AA(2) / cv=長縄まりあ
+  - max stats: HP=5460 / ATK=260 / DEF=4550 / SPD=56 / BREAK=520
+  - hit_counts=[8, 11, 17] (3段)  motion_speed=[4.0/4.0/1.0]  mp=76
+  - three_size=64/54/68 / initial_slot=3
+  - BD: クイーンオブナックル (arts_id=30)
+    - description: 敵全体に強力な14連ダメージ
+    - cost=2 / hit_count=14 / value=2.19643 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.1 — 風属性の魔剣の防御力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`103003`](weapons.json#L12059) セスタス【極弐】
+  - base_name: セスタス (costume: 極弐魔装)
+  - element=風(3) / type=拳闘(10) / rarity=AA(2) / cv=長縄まりあ
+  - max stats: HP=6800 / ATK=300 / DEF=7000 / SPD=65 / BREAK=600
+  - hit_counts=[11, 14, 19] (3段)  motion_speed=[2.5/2.5/1.2]  mp=88
+  - three_size=64/54/68 / initial_slot=4
+  - BD: プリンシパル･ブロウ (arts_id=10030)
+    - description: 敵全体に強力な14連ダメージ＆敵を強制ブレイク
+    - cost=2 / hit_count=14 / value=2.19643 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.25 — 風属性の魔剣の防御力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`103301`](weapons.json#L13018) 風魔手裏剣
+  - base_name: 風魔手裏剣 (costume: 魔装)
+  - element=風(3) / type=投擲(9) / rarity=AA(2) / cv=小澤亜李
+  - max stats: HP=4200 / ATK=450 / DEF=4000 / SPD=58 / BREAK=500
+  - hit_counts=[5, 7, 10] (3段)  motion_speed=[4.0/4.0/1.0]  mp=49
+  - three_size=74/55/72 / initial_slot=2
+  - BD: アンコールいくよー★ (arts_id=33)
+    - description: 敵全体に強力な20連ダメージ
+    - cost=2 / hit_count=20 / value=1.5375 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 風属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`103302`](weapons.json#L13162) 風魔手裏剣【極】
+  - base_name: 風魔手裏剣 (costume: 極魔装)
+  - element=風(3) / type=投擲(9) / rarity=AA(2) / cv=小澤亜李
+  - max stats: HP=5460 / ATK=580 / DEF=5200 / SPD=58 / BREAK=650
+  - hit_counts=[6, 7, 13] (3段)  motion_speed=[4.0/4.0/1.0]  mp=49
+  - three_size=74/55/72 / initial_slot=2
+  - BD: アンコールいくよー★ (arts_id=33)
+    - description: 敵全体に強力な20連ダメージ
+    - cost=2 / hit_count=20 / value=1.5375 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 風属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`103303`](weapons.json#L13306) 風魔手裏剣【極弐】
+  - base_name: 風魔手裏剣 (costume: 極弐魔装)
+  - element=風(3) / type=投擲(9) / rarity=AA(2) / cv=小澤亜李
+  - max stats: HP=7100 / ATK=760 / DEF=6760 / SPD=60 / BREAK=850
+  - hit_counts=[7, 8, 13] (3段)  motion_speed=[4.0/4.0/1.0]  mp=52
+  - three_size=76/55/72 / initial_slot=3
+  - BD: 恋のブレイズドライブRemix (arts_id=10033)
+    - description: 敵全体に超強力な20連ダメージ＆スピード10%UP
+    - cost=2 / hit_count=20 / value=1.8 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.25 — 風属性の魔剣の行動速度がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`104801`](weapons.json#L19068) デスサイズ
+  - base_name: デスサイズ (costume: 魔装)
+  - element=闇(5) / type=大鎌(12) / rarity=AA(2) / cv=山川琴美
+  - max stats: HP=4500 / ATK=2200 / DEF=3500 / SPD=16 / BREAK=1700
+  - hit_counts=[2, 2, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=117
+  - three_size=89/57/87 / initial_slot=3
+  - BD: ニアデスサーヴァント (arts_id=48)
+    - description: 敵全体に強力な15連ダメージ
+    - cost=2 / hit_count=15 / value=2.05 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 闇属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`104802`](weapons.json#L19212) デスサイズ【極】
+  - base_name: デスサイズ (costume: 極魔装)
+  - element=闇(5) / type=大鎌(12) / rarity=AA(2) / cv=山川琴美
+  - max stats: HP=5850 / ATK=2860 / DEF=4550 / SPD=16 / BREAK=2210
+  - hit_counts=[3, 2, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=117
+  - three_size=89/57/87 / initial_slot=3
+  - BD: ニアデスサーヴァント (arts_id=48)
+    - description: 敵全体に強力な15連ダメージ
+    - cost=2 / hit_count=15 / value=2.05 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 闇属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`104803`](weapons.json#L19356) デスサイズ【極弐】
+  - base_name: デスサイズ (costume: 極弐魔装)
+  - element=闇(5) / type=大鎌(12) / rarity=AA(2) / cv=山川琴美
+  - max stats: HP=7610 / ATK=4010 / DEF=5920 / SPD=19 / BREAK=3100
+  - hit_counts=[4, 3, 6] (3段)  motion_speed=[3.0/3.0/1.0]  mp=120
+  - three_size=89/57/87 / initial_slot=4
+  - BD: ニアデススーサイドサーヴ (arts_id=10048)
+    - description: 敵全体に強力な15連ダメージ＆攻撃力10%UP
+    - cost=2 / hit_count=15 / value=2.05 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.25 — 闇属性の魔剣の行動速度がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105001`](weapons.json#L19901) ハンターシャフト
+  - base_name: ハンターシャフト (costume: 魔装)
+  - element=闇(5) / type=連弩(6) / rarity=AA(2) / cv=佐藤利奈
+  - max stats: HP=4200 / ATK=2200 / DEF=4000 / SPD=11 / BREAK=1620
+  - hit_counts=[3, 4, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=199
+  - three_size=84/57/83 / initial_slot=3
+  - BD: サイレントショット (arts_id=50)
+    - description: 敵全体に強力な18連ダメージ
+    - cost=1 / hit_count=18 / value=0.833333 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.05 — 闇属性の魔剣の攻撃力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105002`](weapons.json#L20045) ハンターシャフト【極】
+  - base_name: ハンターシャフト (costume: 極魔装)
+  - element=闇(5) / type=連弩(6) / rarity=AA(2) / cv=佐藤利奈
+  - max stats: HP=5460 / ATK=2860 / DEF=5200 / SPD=11 / BREAK=2106
+  - hit_counts=[4, 4, 8] (3段)  motion_speed=[4.0/4.0/1.0]  mp=199
+  - three_size=84/57/83 / initial_slot=3
+  - BD: サイレントショット (arts_id=50)
+    - description: 敵全体に強力な18連ダメージ
+    - cost=1 / hit_count=18 / value=0.833333 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.05 — 闇属性の魔剣の攻撃力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105003`](weapons.json#L20189) ハンターシャフト【極弐】
+  - base_name: ハンターシャフト (costume: 極弐魔装)
+  - element=闇(5) / type=連弩(6) / rarity=AA(2) / cv=佐藤利奈
+  - max stats: HP=7100 / ATK=3720 / DEF=6760 / SPD=15 / BREAK=2740
+  - hit_counts=[5, 5, 8] (3段)  motion_speed=[4.0/4.0/1.0]  mp=205
+  - three_size=86/57/83 / initial_slot=4
+  - BD: サウンドレスモアサイレンス (arts_id=10050)
+    - description: 敵全体に超強力な18連ダメージ＆自分モーション加速
+    - cost=1 / hit_count=18 / value=1.0 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.1 — 闇属性の魔剣の攻撃力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105501`](weapons.json#L22019) 虎徹
+  - base_name: 虎徹 (costume: 魔装)
+  - element=火(1) / type=太刀(3) / rarity=A(1) / cv=浜崎奈々
+  - max stats: HP=3000 / ATK=922 / DEF=800 / SPD=20 / BREAK=800
+  - hit_counts=[2, 2, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=127
+  - three_size=80/57/83 / initial_slot=1
+  - BD: 虎吼斬 (arts_id=55)
+    - description: 敵全体に5連ダメージ
+    - cost=1 / hit_count=5 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - HP Multiply ×1.05 — 火属性の魔剣のHPが少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105502`](weapons.json#L22163) 虎徹【極】
+  - base_name: 虎徹 (costume: 極魔装)
+  - element=火(1) / type=太刀(3) / rarity=A(1) / cv=浜崎奈々
+  - max stats: HP=3900 / ATK=1198 / DEF=1040 / SPD=20 / BREAK=1040
+  - hit_counts=[3, 2, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=127
+  - three_size=80/57/83 / initial_slot=1
+  - BD: 虎吼斬 (arts_id=55)
+    - description: 敵全体に5連ダメージ
+    - cost=1 / hit_count=5 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - HP Multiply ×1.05 — 火属性の魔剣のHPが少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105503`](weapons.json#L22307) 虎徹【極弐】
+  - base_name: 虎徹 (costume: 極弐魔装)
+  - element=火(1) / type=太刀(3) / rarity=A(1) / cv=浜崎奈々
+  - max stats: HP=5070 / ATK=2830 / DEF=2720 / SPD=24 / BREAK=2270
+  - hit_counts=[4, 3, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=132
+  - three_size=80/57/83 / initial_slot=3
+  - BD: 虎吼爆焔斬 (arts_id=10055)
+    - description: 敵全体に強力な5連ダメージ＆ブレイク30%UP
+    - cost=1 / hit_count=5 / value=3.0 / additional_value=0.0
+  - innate skills (2):
+    - HP Multiply ×1.1 — 火属性の魔剣のHPがアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105601`](weapons.json#L22464) パルチザン
+  - base_name: パルチザン (costume: 魔装)
+  - element=火(1) / type=騎槍(8) / rarity=A(1) / cv=石川綾乃
+  - max stats: HP=3200 / ATK=1600 / DEF=700 / SPD=11 / BREAK=1400
+  - hit_counts=[1, 2, 2] (3段)  motion_speed=[4.0/4.0/1.0]  mp=112
+  - three_size=77/57/78 / initial_slot=1
+  - BD: ブーストチェイン (arts_id=56)
+    - description: 敵全体に8連ダメージ
+    - cost=2 / hit_count=8 / value=2.5625 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.05 — 火属性の魔剣の防御力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105602`](weapons.json#L22608) パルチザン【極】
+  - base_name: パルチザン (costume: 極魔装)
+  - element=火(1) / type=騎槍(8) / rarity=A(1) / cv=石川綾乃
+  - max stats: HP=4160 / ATK=2080 / DEF=910 / SPD=11 / BREAK=1820
+  - hit_counts=[2, 2, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=112
+  - three_size=77/57/78 / initial_slot=1
+  - BD: ブーストチェイン (arts_id=56)
+    - description: 敵全体に8連ダメージ
+    - cost=2 / hit_count=8 / value=2.5625 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.05 — 火属性の魔剣の防御力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`105603`](weapons.json#L22752) パルチザン【極弐】
+  - base_name: パルチザン (costume: 極弐魔装)
+  - element=火(1) / type=騎槍(8) / rarity=A(1) / cv=石川綾乃
+  - max stats: HP=5410 / ATK=3150 / DEF=2190 / SPD=14 / BREAK=2220
+  - hit_counts=[3, 3, 8] (3段)  motion_speed=[4.0/4.0/1.0]  mp=138
+  - three_size=76/57/78 / initial_slot=3
+  - BD: ブーストチェインクロス (arts_id=10056)
+    - description: 敵全体に強力な8連ダメージ＆攻撃力10%UP
+    - cost=2 / hit_count=8 / value=4.0 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.1 — 火属性の魔剣の防御力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`106401`](weapons.json#L25625) ナイトランス
+  - base_name: ナイトランス (costume: 魔装)
+  - element=水(2) / type=騎槍(8) / rarity=A(1) / cv=田澤茉純
+  - max stats: HP=3200 / ATK=1600 / DEF=900 / SPD=11 / BREAK=1400
+  - hit_counts=[1, 2, 2] (3段)  motion_speed=[4.0/4.0/1.0]  mp=118
+  - three_size=86/58/78 / initial_slot=1
+  - BD: セイブブレイド (arts_id=64)
+    - description: 敵全体に5連ダメージ
+    - cost=1 / hit_count=5 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.05 — 水属性の魔剣の防御力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`106402`](weapons.json#L25769) ナイトランス【極】
+  - base_name: ナイトランス (costume: 極魔装)
+  - element=水(2) / type=騎槍(8) / rarity=A(1) / cv=田澤茉純
+  - max stats: HP=4160 / ATK=2080 / DEF=1170 / SPD=11 / BREAK=1820
+  - hit_counts=[2, 2, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=118
+  - three_size=86/58/78 / initial_slot=1
+  - BD: セイブブレイド (arts_id=64)
+    - description: 敵全体に5連ダメージ
+    - cost=1 / hit_count=5 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.05 — 水属性の魔剣の防御力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`106403`](weapons.json#L25913) ナイトランス【極弐】
+  - base_name: ナイトランス (costume: 極弐魔装)
+  - element=水(2) / type=騎槍(8) / rarity=A(1) / cv=田澤茉純
+  - max stats: HP=5410 / ATK=2150 / DEF=1930 / SPD=14 / BREAK=1880
+  - hit_counts=[3, 3, 10] (3段)  motion_speed=[2.0/2.0/1.0]  mp=123
+  - three_size=89/59/80 / initial_slot=3
+  - BD: セイブペネトレイト (arts_id=10064)
+    - description: 敵全体に強力な5連ダメージ＆ブレイク30%UP
+    - cost=1 / hit_count=5 / value=3.4 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.1 — 水属性の魔剣の防御力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`107101`](weapons.json#L28398) 小太刀
+  - base_name: 小太刀 (costume: 魔装)
+  - element=風(3) / type=太刀(3) / rarity=A(1) / cv=鈴木絵理
+  - max stats: HP=2800 / ATK=400 / DEF=700 / SPD=27 / BREAK=400
+  - hit_counts=[2, 3, 4] (3段)  motion_speed=[4.0/4.0/1.0]  mp=129
+  - three_size=73/53/75 / initial_slot=1
+  - BD: 旋風閃 (arts_id=71)
+    - description: 敵全体に5連ダメージ
+    - cost=1 / hit_count=5 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.05 — 風属性の魔剣が少しガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`107102`](weapons.json#L28542) 小太刀【極】
+  - base_name: 小太刀 (costume: 極魔装)
+  - element=風(3) / type=太刀(3) / rarity=A(1) / cv=鈴木絵理
+  - max stats: HP=3640 / ATK=520 / DEF=910 / SPD=27 / BREAK=520
+  - hit_counts=[3, 3, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=129
+  - three_size=73/53/75 / initial_slot=1
+  - BD: 旋風閃 (arts_id=71)
+    - description: 敵全体に5連ダメージ
+    - cost=1 / hit_count=5 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.05 — 風属性の魔剣が少しガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`107103`](weapons.json#L28686) 小太刀【極弐】
+  - base_name: 小太刀 (costume: 極弐魔装)
+  - element=風(3) / type=太刀(3) / rarity=A(1) / cv=鈴木絵理
+  - max stats: HP=4900 / ATK=3260 / DEF=2200 / SPD=36 / BREAK=1220
+  - hit_counts=[4, 4, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=139
+  - three_size=75/53/75 / initial_slot=3
+  - BD: 煉獄旋風閃 (arts_id=10071)
+    - description: 敵全体に強力な5連ダメージ＆攻撃力10%UP
+    - cost=1 / hit_count=5 / value=3.0 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.1 — 風属性の魔剣がガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`108401`](weapons.json#L33908) ヘラクレス
+  - base_name: ヘラクレス (costume: 魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=野引香里
+  - max stats: HP=3900 / ATK=1400 / DEF=3000 / SPD=12 / BREAK=1900
+  - hit_counts=[1, 2, 4] (3段)  motion_speed=[4.0/4.0/1.0]  mp=120
+  - three_size=82/59/86 / initial_slot=1
+  - BD: 犯人はあなたです!! (arts_id=84)
+    - description: 敵全体に強力な12連ダメージ＆防御力10%UP
+    - cost=3 / hit_count=12 / value=3.875 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.1 — 火属性の魔剣がガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`108402`](weapons.json#L34065) ヘラクレス【極】
+  - base_name: ヘラクレス (costume: 極魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=野引香里
+  - max stats: HP=5000 / ATK=1900 / DEF=3900 / SPD=12 / BREAK=2400
+  - hit_counts=[2, 2, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=120
+  - three_size=82/59/86 / initial_slot=2
+  - BD: 犯人はあなたです!! (arts_id=84)
+    - description: 敵全体に強力な12連ダメージ＆防御力10%UP
+    - cost=3 / hit_count=12 / value=3.875 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.1 — 火属性の魔剣がガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`108403`](weapons.json#L34222) ヘラクレス【極弐】
+  - base_name: ヘラクレス (costume: 極弐魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=野引香里
+  - max stats: HP=6500 / ATK=2470 / DEF=5070 / SPD=14 / BREAK=3120
+  - hit_counts=[3, 3, 7] (3段)  motion_speed=[4.0/4.0/2.0]  mp=135
+  - three_size=83/59/87 / initial_slot=3
+  - BD: 僕の目はごまかせない!! (arts_id=10084)
+    - description: 敵全体に強力な12連ダメージ＆防御力15%UP
+    - cost=3 / hit_count=12 / value=3.875 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.25 — 火属性の魔剣がかなりガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`108801`](weapons.json#L35595) デジャヴ
+  - base_name: デジャヴ (costume: 魔装)
+  - element=風(3) / type=長剣(1) / rarity=AA(2) / cv=清和祐子
+  - max stats: HP=3600 / ATK=1600 / DEF=3200 / SPD=44 / BREAK=440
+  - hit_counts=[6, 4, 2] (3段)  motion_speed=[4.0/4.0/1.0]  mp=32
+  - three_size=64/53/66 / initial_slot=1
+  - BD: デジャヴワールド (arts_id=88)
+    - description: 敵全体に強力な23連ダメージ＆攻撃力10%UP
+    - cost=2 / hit_count=23 / value=1.33696 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 風属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`108802`](weapons.json#L35752) デジャヴ【極】
+  - base_name: デジャヴ (costume: 極魔装)
+  - element=風(3) / type=長剣(1) / rarity=AA(2) / cv=清和祐子
+  - max stats: HP=4800 / ATK=2200 / DEF=4200 / SPD=44 / BREAK=570
+  - hit_counts=[7, 4, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=32
+  - three_size=64/53/66 / initial_slot=2
+  - BD: デジャヴワールド (arts_id=88)
+    - description: 敵全体に強力な23連ダメージ＆攻撃力10%UP
+    - cost=2 / hit_count=23 / value=1.33696 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.25 — 風属性の魔剣の行動速度がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`108803`](weapons.json#L35909) デジャヴ【極弐】
+  - base_name: デジャヴ (costume: 極弐魔装)
+  - element=風(3) / type=長剣(1) / rarity=AA(2) / cv=清和祐子
+  - max stats: HP=6240 / ATK=2860 / DEF=5460 / SPD=46 / BREAK=750
+  - hit_counts=[8, 5, 5] (3段)  motion_speed=[3.0/3.0/1.4]  mp=35
+  - three_size=66/55/68 / initial_slot=3
+  - BD: リンカネートディメンション (arts_id=10088)
+    - description: 敵全体に強力な23連ダメージ＆攻撃力10%UP
+    - cost=2 / hit_count=23 / value=1.33696 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.5 — 風属性の魔剣の行動速度が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`109401`](weapons.json#L38032) ロイヤルクラウン
+  - base_name: ロイヤルクラウン (costume: 魔装)
+  - element=光(4) / type=長剣(1) / rarity=AA(2) / cv=和氣あず未
+  - max stats: HP=4600 / ATK=620 / DEF=3600 / SPD=52 / BREAK=1080
+  - hit_counts=[4, 5, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=49
+  - three_size=66/54/68 / initial_slot=4
+  - BD: リトルレイジープレイヤー (arts_id=94)
+    - description: 敵全体に強力な13連ダメージ
+    - cost=1 / hit_count=13 / value=1.15385 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.05 — 全属性の魔剣の攻撃力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`109402`](weapons.json#L38176) ロイヤルクラウン【極】
+  - base_name: ロイヤルクラウン (costume: 極魔装)
+  - element=光(4) / type=長剣(1) / rarity=AA(2) / cv=和氣あず未
+  - max stats: HP=5980 / ATK=806 / DEF=4680 / SPD=52 / BREAK=1400
+  - hit_counts=[5, 5, 8] (3段)  motion_speed=[4.0/4.0/1.0]  mp=49
+  - three_size=66/54/68 / initial_slot=4
+  - BD: リトルレイジープレイヤー (arts_id=94)
+    - description: 敵全体に強力な13連ダメージ
+    - cost=1 / hit_count=13 / value=1.15385 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.1 — 全属性の魔剣の攻撃力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`109403`](weapons.json#L38320) ロイヤルクラウン【極弐】
+  - base_name: ロイヤルクラウン (costume: 極弐魔装)
+  - element=光(4) / type=長剣(1) / rarity=AA(2) / cv=和氣あず未
+  - max stats: HP=9500 / ATK=900 / DEF=7200 / SPD=60 / BREAK=1900
+  - hit_counts=[7, 8, 10] (3段)  motion_speed=[3.0/2.0/1.0]  mp=60
+  - three_size=67/53/68 / initial_slot=5
+  - BD: リトルレイジープリンセス (arts_id=10094)
+    - description: 敵全体に強力な13連ダメージ＆攻撃力10%UP
+    - cost=1 / hit_count=13 / value=1.15385 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.25 — 全属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`109501`](weapons.json#L38477) キルゼムオール
+  - base_name: キルゼムオール (costume: 魔装)
+  - element=光(4) / type=大鎌(12) / rarity=AA(2) / cv=桜木可奈子
+  - max stats: HP=4700 / ATK=1650 / DEF=4600 / SPD=16 / BREAK=2100
+  - hit_counts=[3, 3, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=116
+  - three_size=89/57/87 / initial_slot=1
+  - BD: ゼノサイドフィールド (arts_id=95)
+    - description: 敵全体に強力な6連ダメージ＆攻撃力10%UP
+    - cost=3 / hit_count=6 / value=7.75 / additional_value=0.0
+  - innate skills (2):
+    - GuardDefense Multiply ×0.95 — 光属性の魔剣のガード時の防御力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`109502`](weapons.json#L38634) キルゼムオール【極】
+  - base_name: キルゼムオール (costume: 極魔装)
+  - element=光(4) / type=大鎌(12) / rarity=AA(2) / cv=桜木可奈子
+  - max stats: HP=6110 / ATK=1980 / DEF=5980 / SPD=16 / BREAK=2790
+  - hit_counts=[4, 3, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=116
+  - three_size=89/57/87 / initial_slot=2
+  - BD: ゼノサイドフィールド (arts_id=95)
+    - description: 敵全体に強力な6連ダメージ＆攻撃力10%UP
+    - cost=3 / hit_count=6 / value=7.75 / additional_value=0.0
+  - innate skills (2):
+    - GuardDefense Multiply ×0.95 — 光属性の魔剣のガード時の防御力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`109503`](weapons.json#L38791) キルゼムオール【極弐】
+  - base_name: キルゼムオール (costume: 極弐魔装)
+  - element=光(4) / type=大鎌(12) / rarity=AA(2) / cv=桜木可奈子
+  - max stats: HP=7950 / ATK=2380 / DEF=7780 / SPD=20 / BREAK=3350
+  - hit_counts=[5, 4, 6] (3段)  motion_speed=[3.5/3.5/1.2]  mp=126
+  - three_size=91/57/88 / initial_slot=3
+  - BD: ゼノサイドアセンション (arts_id=10095)
+    - description: 敵全体に強力な6連ダメージ＆攻撃力10%UP
+    - cost=3 / hit_count=6 / value=7.75 / additional_value=0.0
+  - innate skills (2):
+    - GuardDefense Multiply ×0.875 — 光属性の魔剣のガード時の防御力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`111001`](weapons.json#L44458) ウィングスタッフ
+  - base_name: ウィングスタッフ (costume: 魔装)
+  - element=風(3) / type=杖棒(4) / rarity=AA(2) / cv=稲川英里
+  - max stats: HP=1000 / ATK=860 / DEF=3000 / SPD=34 / BREAK=660
+  - hit_counts=[2, 3, 4] (3段)  motion_speed=[4.0/4.0/1.0]  mp=62
+  - three_size=79/57/74 / initial_slot=1
+  - BD: カマイタチスライス (arts_id=110)
+    - description: 敵全体に強力な14連ダメージ＆スピード10%UP
+    - cost=3 / hit_count=14 / value=3.32143 / additional_value=0.0
+  - innate skills (2):
+    - GuardDefense Multiply ×0.95 — 風属性の魔剣のガード時の防御力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`111002`](weapons.json#L44615) ウィングスタッフ【極】
+  - base_name: ウィングスタッフ (costume: 極魔装)
+  - element=風(3) / type=杖棒(4) / rarity=AA(2) / cv=稲川英里
+  - max stats: HP=1300 / ATK=1120 / DEF=3900 / SPD=34 / BREAK=860
+  - hit_counts=[3, 3, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=62
+  - three_size=79/57/74 / initial_slot=2
+  - BD: カマイタチスライス (arts_id=110)
+    - description: 敵全体に強力な14連ダメージ＆スピード10%UP
+    - cost=3 / hit_count=14 / value=3.32143 / additional_value=0.0
+  - innate skills (2):
+    - GuardDefense Multiply ×0.95 — 風属性の魔剣のガード時の防御力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`111003`](weapons.json#L44772) ウィングスタッフ【極弐】
+  - base_name: ウィングスタッフ (costume: 極弐魔装)
+  - element=風(3) / type=杖棒(4) / rarity=AA(2) / cv=稲川英里
+  - max stats: HP=4700 / ATK=2220 / DEF=7070 / SPD=38 / BREAK=2000
+  - hit_counts=[4, 4, 7] (3段)  motion_speed=[2.0/2.0/1.2]  mp=70
+  - three_size=80/57/75 / initial_slot=3
+  - BD: ウィンドフェザーレイヴ (arts_id=10110)
+    - description: 敵全体に超強力な14連ダメージ＆スピード10%UP
+    - cost=3 / hit_count=14 / value=4.0 / additional_value=0.0
+  - innate skills (2):
+    - GuardDefense Multiply ×0.875 — 風属性の魔剣のガード時の防御力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`112801`](weapons.json#L51778) ガラスの靴
+  - base_name: ガラスの靴 (costume: 魔装)
+  - element=光(4) / type=長剣(1) / rarity=S(3) / cv=高木美佑
+  - max stats: HP=10260 / ATK=3580 / DEF=4800 / SPD=39 / BREAK=300
+  - hit_counts=[6, 9, 12] (3段)  motion_speed=[3.0/3.0/2.0]  mp=240
+  - three_size=愛があれば気にならないでしょ！ / initial_slot=2
+  - BD: 熱愛シンデレラマジック (arts_id=128)
+    - description: 敵全体に超強力な24連ダメージ＆1waveヒット数が+6
+    - cost=4 / hit_count=24 / value=3.225 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.25 — 光属性の魔剣の攻撃力がかなりアップ
+    - Attack Multiply ×1.25 — 闇属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`112802`](weapons.json#L51954) ガラスの靴【極】
+  - base_name: ガラスの靴 (costume: 極魔装)
+  - element=光(4) / type=長剣(1) / rarity=S(3) / cv=高木美佑
+  - max stats: HP=13340 / ATK=4660 / DEF=6240 / SPD=39 / BREAK=390
+  - hit_counts=[7, 9, 15] (3段)  motion_speed=[3.0/3.0/2.0]  mp=240
+  - three_size=愛があれば気にならないでしょ！ / initial_slot=3
+  - BD: 熱愛シンデレラマジック (arts_id=128)
+    - description: 敵全体に超強力な24連ダメージ＆1waveヒット数が+6
+    - cost=4 / hit_count=24 / value=3.225 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.5 — 光属性の魔剣の攻撃力が大幅にアップ
+    - Attack Multiply ×1.5 — 闇属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`112803`](weapons.json#L52130) ガラスの靴【極弐】
+  - base_name: ガラスの靴 (costume: 極弐魔装)
+  - element=光(4) / type=長剣(1) / rarity=S(3) / cv=高木美佑
+  - max stats: HP=17350 / ATK=6760 / DEF=8120 / SPD=42 / BREAK=510
+  - hit_counts=[8, 10, 15] (3段)  motion_speed=[3.0/3.0/2.0]  mp=262
+  - three_size=愛があれば気にならないでしょ！ / initial_slot=4
+  - BD: 永愛シンデレラエンディング (arts_id=10128)
+    - description: 敵全体に超強力な24連ダメージ＆1waveヒット数が+6
+    - cost=4 / hit_count=24 / value=3.225 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.75 — 光属性の魔剣の攻撃力が絶大にアップ
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`112901`](weapons.json#L52306) ダインスレイフ
+  - base_name: ダインスレイフ (costume: 魔装)
+  - element=闇(5) / type=長剣(1) / rarity=S(3) / cv=山村響
+  - max stats: HP=9600 / ATK=10000 / DEF=7200 / SPD=30 / BREAK=3000
+  - hit_counts=[2, 1, 2] (3段)  motion_speed=[4.0/4.0/1.0]  mp=200
+  - three_size=82/54/79 / initial_slot=4
+  - BD: ブラッディ†パーティ (arts_id=129)
+    - description: 敵全体に超強力な22連ダメージ＆一瞬だけスピード狂化
+    - cost=3 / hit_count=22 / value=3.0 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 闇属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`112902`](weapons.json#L52463) ダインスレイフ【極】
+  - base_name: ダインスレイフ (costume: 極魔装)
+  - element=闇(5) / type=長剣(1) / rarity=S(3) / cv=山村響
+  - max stats: HP=12400 / ATK=13000 / DEF=9300 / SPD=30 / BREAK=3900
+  - hit_counts=[3, 1, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=200
+  - three_size=82/54/79 / initial_slot=5
+  - BD: ブラッディ†パーティ (arts_id=129)
+    - description: 敵全体に超強力な22連ダメージ＆一瞬だけスピード狂化
+    - cost=3 / hit_count=22 / value=3.0 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.4969 — 闇属性の魔剣の攻撃力が大幅にアップ【熟度UPにつれてさらに効果値UP】
+    - MotionSpeed Multiply ×2.0 — 自身の攻撃モーションが2倍に加速
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`112903`](weapons.json#L52658) ダインスレイフ【極弐】
+  - base_name: ダインスレイフ (costume: 極弐魔装)
+  - element=闇(5) / type=長剣(1) / rarity=S(3) / cv=山村響
+  - max stats: HP=16120 / ATK=16900 / DEF=12090 / SPD=38 / BREAK=5070
+  - hit_counts=[4, 2, 5] (3段)  motion_speed=[3.0/3.0/1.0]  mp=240
+  - three_size=82/54/79 / initial_slot=6
+  - BD: ブラッディ†ドミネーション (arts_id=10129)
+    - description: 敵全体に超強力な22連ダメージ＆一瞬だけスピード狂化
+    - cost=3 / hit_count=22 / value=3.0 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.74232 — 闇属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - MotionSpeed Multiply ×2.0 — 自身の攻撃モーションが2倍に加速
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`113201`](weapons.json#L53807) オーガニクス
+  - base_name: オーガニクス (costume: 魔装)
+  - element=闇(5) / type=戦斧(7) / rarity=S(3) / cv=種﨑敦美
+  - max stats: HP=6000 / ATK=3800 / DEF=8900 / SPD=11 / BREAK=1100
+  - hit_counts=[2, 2, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=145
+  - three_size=69/57/72 / initial_slot=1
+  - BD: ザ・最終実験 (arts_id=132)
+    - description: 敵全体に超強力な5連ダメージ＆敵を数秒だけ麻痺
+    - cost=5 / hit_count=5 / value=19.8 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 闇属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`113202`](weapons.json#L53964) オーガニクス【極】
+  - base_name: オーガニクス (costume: 極魔装)
+  - element=闇(5) / type=戦斧(7) / rarity=S(3) / cv=種﨑敦美
+  - max stats: HP=7800 / ATK=4940 / DEF=11500 / SPD=11 / BREAK=1430
+  - hit_counts=[3, 2, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=145
+  - three_size=69/57/72 / initial_slot=2
+  - BD: ザ・最終実験 (arts_id=132)
+    - description: 敵全体に超強力な5連ダメージ＆敵を数秒だけ麻痺
+    - cost=5 / hit_count=5 / value=19.8 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.25 — 闇属性の魔剣の行動速度がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`113203`](weapons.json#L54121) オーガニクス【極弐】
+  - base_name: オーガニクス (costume: 極弐魔装)
+  - element=闇(5) / type=戦斧(7) / rarity=S(3) / cv=種﨑敦美
+  - max stats: HP=10920 / ATK=8900 / DEF=14950 / SPD=16 / BREAK=1860
+  - hit_counts=[4, 3, 6] (3段)  motion_speed=[4.5/4.5/1.7]  mp=151
+  - three_size=70/57/72 / initial_slot=3
+  - BD: ザ・究極大実験 (arts_id=10132)
+    - description: 敵全体に超強力な5連ダメージ＆敵を数秒だけ麻痺
+    - cost=5 / hit_count=5 / value=19.8 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.5 — 闇属性の魔剣の行動速度が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`115401`](weapons.json#L62804) 戦杖ベローナ
+  - base_name: 戦杖ベローナ (costume: 魔装)
+  - element=風(3) / type=杖棒(4) / rarity=S(3) / cv=赤﨑千夏
+  - max stats: HP=9820 / ATK=4500 / DEF=6200 / SPD=42 / BREAK=3200
+  - hit_counts=[2, 3, 5] (3段)  motion_speed=[2.0/2.0/1.0]  mp=204
+  - three_size=72/55/70 / initial_slot=2
+  - BD: 恋のブレイズドライブRemix (arts_id=154)
+    - description: 敵全体に超強力な17連ダメージ＆数秒だけ時を止める
+    - cost=5 / hit_count=17 / value=6.0 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.5 — 風属性の魔剣の行動速度が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`115402`](weapons.json#L62961) 戦杖ベローナ【極】
+  - base_name: 戦杖ベローナ (costume: 極魔装)
+  - element=風(3) / type=杖棒(4) / rarity=S(3) / cv=赤﨑千夏
+  - max stats: HP=12770 / ATK=5850 / DEF=8060 / SPD=42 / BREAK=4160
+  - hit_counts=[3, 3, 8] (3段)  motion_speed=[2.0/2.0/1.0]  mp=204
+  - three_size=72/55/70 / initial_slot=3
+  - BD: 恋のブレイズドライブRemix (arts_id=154)
+    - description: 敵全体に超強力な17連ダメージ＆数秒だけ時を止める
+    - cost=5 / hit_count=17 / value=6.0 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.5 — 風属性の魔剣の行動速度が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`115901`](weapons.json#L64812) セイブザクイーン
+  - base_name: セイブザクイーン (costume: 魔装)
+  - element=風(3) / type=大剣(2) / rarity=S(3) / cv=高森奈津美
+  - max stats: HP=8800 / ATK=5000 / DEF=11000 / SPD=19 / BREAK=4500
+  - hit_counts=[3, 3, 5] (3段)  motion_speed=[2.0/2.0/1.0]  mp=150
+  - three_size=79/56/82 / initial_slot=2
+  - BD: 慈悲深き女王陛下に栄光を (arts_id=159)
+    - description: 敵全体に超強力な26連ダメージ＆数秒間ダメージ激減
+    - cost=6 / hit_count=26 / value=5.0 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.25 — 全属性の魔剣の防御力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`115902`](weapons.json#L64969) セイブザクイーン【極】
+  - base_name: セイブザクイーン (costume: 極魔装)
+  - element=風(3) / type=大剣(2) / rarity=S(3) / cv=高森奈津美
+  - max stats: HP=11500 / ATK=6500 / DEF=14300 / SPD=19 / BREAK=5850
+  - hit_counts=[4, 3, 8] (3段)  motion_speed=[2.0/2.0/1.0]  mp=150
+  - three_size=79/56/82 / initial_slot=3
+  - BD: 慈悲深き女王陛下に栄光を (arts_id=159)
+    - description: 敵全体に超強力な26連ダメージ＆数秒間ダメージ激減
+    - cost=6 / hit_count=26 / value=5.0 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.25 — 全属性の魔剣の防御力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`116701`](weapons.json#L67560) ドウロヒョウシキ
+  - base_name: ドウロヒョウシキ (costume: 魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=吉田有里
+  - max stats: HP=6100 / ATK=3400 / DEF=6300 / SPD=25 / BREAK=440
+  - hit_counts=[5, 5, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=80
+  - three_size=63/53/64 / initial_slot=2
+  - BD: レッドシグナルパニッシャー (arts_id=167)
+    - description: 敵全体に強力な40連ダメージ＆一時停止の標識を見せる
+    - cost=4 / hit_count=40 / value=1.61 / additional_value=0.0
+  - innate skills (3):
+    - Stun Repel_Percent ×10.0 — スタンの発生を低確率で回避する
+    - Mez Repel_Percent ×10.0 — 麻痺の発生を低確率で回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`116702`](weapons.json#L67736) ドウロヒョウシキ【極】
+  - base_name: ドウロヒョウシキ (costume: 極魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=吉田有里
+  - max stats: HP=7930 / ATK=4420 / DEF=8190 / SPD=25 / BREAK=580
+  - hit_counts=[6, 5, 8] (3段)  motion_speed=[4.0/4.0/1.0]  mp=80
+  - three_size=63/53/64 / initial_slot=3
+  - BD: レッドシグナルパニッシャー (arts_id=167)
+    - description: 敵全体に強力な40連ダメージ＆一時停止の標識を見せる
+    - cost=4 / hit_count=40 / value=1.61 / additional_value=0.0
+  - innate skills (3):
+    - Stun Repel_Percent ×50.0 — スタンの発生を確率で回避する
+    - Mez Repel_Percent ×50.0 — 麻痺の発生を確率で回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`116703`](weapons.json#L67912) ドウロヒョウシキ【極弐】
+  - base_name: ドウロヒョウシキ (costume: 極弐魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=吉田有里
+  - max stats: HP=9500 / ATK=5000 / DEF=9800 / SPD=35 / BREAK=750
+  - hit_counts=[9, 8, 10] (3段)  motion_speed=[3.0/3.0/1.2]  mp=95
+  - three_size=63/53/64 / initial_slot=4
+  - BD: クリムゾン･ロウ (arts_id=10167)
+    - description: 敵全体に強力な40連ダメージ＆一時停止の標識を見せる
+    - cost=4 / hit_count=40 / value=1.61 / additional_value=0.0
+  - innate skills (3):
+    - Stun Repel_Percent ×100.0 — スタンの発生を完全回避する
+    - Mez Repel_Percent ×100.0 — 麻痺の発生を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`117201`](weapons.json#L70023) 神刀フツノミタマ=カグツチ
+  - base_name: 神刀フツノミタマ=カグツチ (costume: 魔装)
+  - element=火(1) / type=太刀(3) / rarity=SS(4) / cv=石上静香
+  - max stats: HP=13300 / ATK=6400 / DEF=12000 / SPD=13 / BREAK=840
+  - hit_counts=[3, 3, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=287
+  - three_size=89/58/79 / initial_slot=3
+  - BD: 紅霊絶式｢焔神軻遇突智｣ (arts_id=172)
+    - description: 敵全体に超絶強力な23連ダメージ＆自分HP回復＆1waveの間自身のダメージ上限10億上昇
+    - cost=5 / hit_count=23 / value=6.0 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.74232 — 火属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Wave_BlazeUP Addition +200.0 — Wave経過ごとにブレイズゲージがかなり回復する
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`117202`](weapons.json#L70249) 神刀フツノミタマ=カグツチ【極】
+  - base_name: 神刀フツノミタマ=カグツチ (costume: 極魔装)
+  - element=火(1) / type=太刀(3) / rarity=SS(4) / cv=石上静香
+  - max stats: HP=17290 / ATK=8320 / DEF=15600 / SPD=13 / BREAK=1092
+  - hit_counts=[4, 3, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=287
+  - three_size=89/58/79 / initial_slot=4
+  - BD: 紅霊絶式｢焔神軻遇突智｣ (arts_id=172)
+    - description: 敵全体に超絶強力な23連ダメージ＆自分HP回復＆1waveの間自身のダメージ上限10億上昇
+    - cost=5 / hit_count=23 / value=6.0 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×2.0 — 火属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - Wave_BlazeUP Addition +350.0 — Wave経過ごとにブレイズゲージが大幅に回復する
+    - Vitality_Attack Multiply ×2.55 — 残HPが多いほど攻撃力が超絶大にアップ
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`117601`](weapons.json#L71574) 神皇天叢雲=アマテラス
+  - base_name: 神皇天叢雲=アマテラス (costume: 魔装)
+  - element=火(1) / type=長剣(1) / rarity=SS(4) / cv=山崎はるか
+  - max stats: HP=16900 / ATK=12016 / DEF=12200 / SPD=13 / BREAK=5300
+  - hit_counts=[2, 4, 2] (3段)  motion_speed=[4.0/4.0/2.0]  mp=399
+  - three_size=そんなことより宴じゃ / initial_slot=2
+  - BD: 陽劔御神楽・天照皇神戯 (arts_id=176)
+    - description: 敵全体に超絶強力な28連ダメージ＆数秒だけ攻撃力2倍
+    - cost=9 / hit_count=28 / value=9.75 / additional_value=0.0
+  - innate skills (7):
+    - Speed Multiply ×1.5 — 全属性の魔剣の行動速度が大幅にアップ
+    - Attack Multiply ×1.74232 — 全属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - GuardBreak Multiply ×1.5 — 全属性の魔剣が大幅にガードブレイクしやすく
+    - Defense Multiply ×1.5 — 全属性の魔剣の防御力が大幅にアップ
+    - HP Multiply ×1.5 — 全属性の魔剣のHPが大幅にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 全属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`117602`](weapons.json#L71826) 神皇天叢雲=アマテラス【極】
+  - base_name: 神皇天叢雲=アマテラス (costume: 極魔装)
+  - element=火(1) / type=長剣(1) / rarity=SS(4) / cv=山崎はるか
+  - max stats: HP=21970 / ATK=15630 / DEF=15860 / SPD=13 / BREAK=6890
+  - hit_counts=[3, 4, 5] (3段)  motion_speed=[4.0/4.0/2.0]  mp=399
+  - three_size=そんなことより宴じゃ / initial_slot=3
+  - BD: 陽劔御神楽・天照皇神戯 (arts_id=176)
+    - description: 敵全体に超絶強力な28連ダメージ＆数秒だけ攻撃力2倍
+    - cost=9 / hit_count=28 / value=9.75 / additional_value=0.0
+  - innate skills (7):
+    - Speed Multiply ×1.75 — 全属性の魔剣の行動速度が絶大にアップ
+    - Attack Multiply ×2.0 — 全属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - GuardBreak Multiply ×1.75 — 全属性の魔剣が絶大にガードブレイクしやすく
+    - Defense Multiply ×1.75 — 全属性の魔剣の防御力が絶大にアップ
+    - HP Multiply ×1.75 — 全属性の魔剣のHPが絶大にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 全属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`119601`](weapons.json#L80912) ラグランジュ
+  - base_name: ラグランジュ (costume: 魔装)
+  - element=光(4) / type=連弩(6) / rarity=S(3) / cv=種﨑敦美
+  - max stats: HP=15730 / ATK=5730 / DEF=5730 / SPD=52 / BREAK=260
+  - hit_counts=[3, 2, 10] (3段)  motion_speed=[3.0/3.0/1.0]  mp=152
+  - three_size=74/55/73 / initial_slot=2
+  - BD: よく見てたたかえ (arts_id=196)
+    - description: 敵全体に超強力な27連ダメージ＆20秒だけ攻撃全体化
+    - cost=4 / hit_count=27 / value=3.0 / additional_value=0.0
+  - innate skills (3):
+    - FellDown_Attack Multiply ×2.5 — 同セットの魔剣が倒されると自攻撃力がかなりアップ
+    - HP Multiply ×1.25 — 光属性の魔剣のHPがかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`119602`](weapons.json#L81088) ラグランジュ【極】
+  - base_name: ラグランジュ (costume: 極魔装)
+  - element=光(4) / type=連弩(6) / rarity=S(3) / cv=種﨑敦美
+  - max stats: HP=20450 / ATK=7450 / DEF=7450 / SPD=52 / BREAK=340
+  - hit_counts=[4, 2, 13] (3段)  motion_speed=[3.0/3.0/1.0]  mp=152
+  - three_size=74/55/73 / initial_slot=3
+  - BD: よく見てたたかえ (arts_id=196)
+    - description: 敵全体に超強力な27連ダメージ＆20秒だけ攻撃全体化
+    - cost=4 / hit_count=27 / value=3.0 / additional_value=0.0
+  - innate skills (3):
+    - FellDown_Attack Multiply ×3.3 — 同セットの魔剣が倒されると自攻撃力が大幅にアップ
+    - HP Multiply ×1.5 — 光属性の魔剣のHPが大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`119603`](weapons.json#L81264) ラグランジュ【極弐】
+  - base_name: ラグランジュ (costume: 極弐魔装)
+  - element=光(4) / type=連弩(6) / rarity=S(3) / cv=種﨑敦美
+  - max stats: HP=26590 / ATK=9690 / DEF=11180 / SPD=56 / BREAK=450
+  - hit_counts=[5, 3, 13] (3段)  motion_speed=[1.6/2.0/1.2]  mp=169
+  - three_size=74/55/73 / initial_slot=4
+  - BD: キメワザしょうぶ！ (arts_id=10196)
+    - description: 敵全体に超強力な27連ダメージ＆20秒だけ攻撃全体化
+    - cost=4 / hit_count=27 / value=3.0 / additional_value=0.0
+  - innate skills (3):
+    - FellDown_Attack Multiply ×5.0 — 同セットの魔剣が倒されると自攻撃力が絶大にアップ
+    - HP Multiply ×1.75 — 光属性の魔剣のHPが絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`120301`](weapons.json#L83943) 猿王如意棒
+  - base_name: 猿王如意棒 (costume: 魔装)
+  - element=風(3) / type=杖棒(4) / rarity=S(3) / cv=山崎はるか
+  - max stats: HP=6800 / ATK=3000 / DEF=10600 / SPD=51 / BREAK=2900
+  - hit_counts=[2, 6, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=149
+  - three_size=67/55/73 / initial_slot=2
+  - BD: オーバーザゴッドハンド (arts_id=203)
+    - description: 敵全体に超強力な21連ダメージ＆5waveだけスピードUP
+    - cost=5 / hit_count=21 / value=4.71429 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.5 — 風属性の魔剣の行動速度が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`120302`](weapons.json#L84100) 猿王如意棒【極】
+  - base_name: 猿王如意棒 (costume: 極魔装)
+  - element=風(3) / type=杖棒(4) / rarity=S(3) / cv=山崎はるか
+  - max stats: HP=8840 / ATK=3900 / DEF=13780 / SPD=51 / BREAK=3770
+  - hit_counts=[3, 6, 9] (3段)  motion_speed=[4.0/4.0/1.0]  mp=149
+  - three_size=67/55/73 / initial_slot=3
+  - BD: オーバーザゴッドハンド (arts_id=203)
+    - description: 敵全体に超強力な21連ダメージ＆5waveだけスピードUP
+    - cost=5 / hit_count=21 / value=4.71429 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.75 — 風属性の魔剣の行動速度が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`120401`](weapons.json#L84257) ガラティーン
+  - base_name: ガラティーン (costume: 魔装)
+  - element=火(1) / type=長剣(1) / rarity=S(3) / cv=長縄まりあ
+  - max stats: HP=9600 / ATK=5400 / DEF=7200 / SPD=22 / BREAK=450
+  - hit_counts=[3, 5, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=124
+  - three_size=87/60/77 / initial_slot=3
+  - BD: 覆される聖約の焔 (arts_id=204)
+    - description: 敵全体に超強力な12連ダメージ＆2wave攻撃力17%UP
+    - cost=3 / hit_count=12 / value=4.65 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 火属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`120402`](weapons.json#L84414) ガラティーン【極】
+  - base_name: ガラティーン (costume: 極魔装)
+  - element=火(1) / type=長剣(1) / rarity=S(3) / cv=長縄まりあ
+  - max stats: HP=12500 / ATK=7020 / DEF=9400 / SPD=22 / BREAK=590
+  - hit_counts=[4, 5, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=124
+  - three_size=87/60/77 / initial_slot=4
+  - BD: 覆される聖約の焔 (arts_id=204)
+    - description: 敵全体に超強力な12連ダメージ＆2wave攻撃力17%UP
+    - cost=3 / hit_count=12 / value=4.65 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 火属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`120403`](weapons.json#L84571) ガラティーン【極弐】
+  - base_name: ガラティーン (costume: 極弐魔装)
+  - element=火(1) / type=長剣(1) / rarity=S(3) / cv=長縄まりあ
+  - max stats: HP=16250 / ATK=9130 / DEF=12220 / SPD=24 / BREAK=770
+  - hit_counts=[5, 6, 6] (3段)  motion_speed=[2.0/2.0/1.2]  mp=136
+  - three_size=89/60/77 / initial_slot=5
+  - BD: 聖天照らす日輪の剣 (arts_id=10204)
+    - description: 敵全体に超強力な12連ダメージ＆2wave攻撃力17%UP
+    - cost=3 / hit_count=12 / value=4.65 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.75 — 火属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`121601`](weapons.json#L89731) オンスロート
+  - base_name: オンスロート (costume: 魔装)
+  - element=闇(5) / type=投擲(9) / rarity=AA(2) / cv=徳井青空
+  - max stats: HP=6500 / ATK=1800 / DEF=4200 / SPD=54 / BREAK=500
+  - hit_counts=[9, 9, 11] (3段)  motion_speed=[3.0/3.0/2.0]  mp=87
+  - three_size=71/49/65 / initial_slot=3
+  - BD: 攻撃性ブラックシザース (arts_id=216)
+    - description: 敵全体に超強力な60連ダメージ＆一瞬だけスピード狂化
+    - cost=4 / hit_count=60 / value=1.2 / additional_value=0.0
+  - innate skills (2):
+    - RemHP_Attack Multiply ×1.3 — 残HPが少ないほど攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`121602`](weapons.json#L89888) オンスロート【極】
+  - base_name: オンスロート (costume: 極魔装)
+  - element=闇(5) / type=投擲(9) / rarity=AA(2) / cv=徳井青空
+  - max stats: HP=8450 / ATK=2340 / DEF=5460 / SPD=54 / BREAK=650
+  - hit_counts=[10, 9, 14] (3段)  motion_speed=[3.0/3.0/2.0]  mp=87
+  - three_size=71/49/65 / initial_slot=4
+  - BD: 攻撃性ブラックシザース (arts_id=216)
+    - description: 敵全体に超強力な60連ダメージ＆一瞬だけスピード狂化
+    - cost=4 / hit_count=60 / value=1.2 / additional_value=0.0
+  - innate skills (2):
+    - RemHP_Attack Multiply ×1.8 — 残HPが少ないほど攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`121603`](weapons.json#L90045) オンスロート【極弐】
+  - base_name: オンスロート (costume: 極弐魔装)
+  - element=闇(5) / type=投擲(9) / rarity=AA(2) / cv=徳井青空
+  - max stats: HP=10990 / ATK=2950 / DEF=7100 / SPD=57 / BREAK=720
+  - hit_counts=[11, 10, 14] (3段)  motion_speed=[3.0/3.0/2.0]  mp=92
+  - three_size=72/49/65 / initial_slot=5
+  - BD: 猛攻ダークシザース (arts_id=10216)
+    - description: 敵全体に超強力な60連ダメージ＆一瞬だけスピード狂化
+    - cost=4 / hit_count=60 / value=1.2 / additional_value=0.0
+  - innate skills (2):
+    - RemHP_Attack Multiply ×2.25 — 残HPが少ないほど攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`122301`](weapons.json#L92386) 魔眼バロール
+  - base_name: 魔眼バロール (costume: 魔装)
+  - element=闇(5) / type=弓矢(5) / rarity=S(3) / cv=黒沢ともよ
+  - max stats: HP=10100 / ATK=3900 / DEF=5000 / SPD=28 / BREAK=540
+  - hit_counts=[3, 3, 6] (3段)  motion_speed=[2.0/2.0/2.0]  mp=98
+  - three_size=79/57/83 / initial_slot=1
+  - BD: サードアイレイディアンス (arts_id=223)
+    - description: 敵全体に超強力な40連ダメージ＆wave中、攻撃力30%UP
+    - cost=4 / hit_count=40 / value=2.3 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.25 — 闇属性の魔剣の防御力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`122302`](weapons.json#L92543) 魔眼バロール【極】
+  - base_name: 魔眼バロール (costume: 極魔装)
+  - element=闇(5) / type=弓矢(5) / rarity=S(3) / cv=黒沢ともよ
+  - max stats: HP=13130 / ATK=5070 / DEF=6500 / SPD=28 / BREAK=710
+  - hit_counts=[4, 3, 9] (3段)  motion_speed=[2.0/2.0/2.0]  mp=98
+  - three_size=79/57/83 / initial_slot=2
+  - BD: サードアイレイディアンス (arts_id=223)
+    - description: 敵全体に超強力な40連ダメージ＆wave中、攻撃力30%UP
+    - cost=4 / hit_count=40 / value=2.3 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.5 — 闇属性の魔剣の防御力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`122303`](weapons.json#L92700) 魔眼バロール【極弐】
+  - base_name: 魔眼バロール (costume: 極弐魔装)
+  - element=闇(5) / type=弓矢(5) / rarity=S(3) / cv=黒沢ともよ
+  - max stats: HP=19040 / ATK=6600 / DEF=11050 / SPD=31 / BREAK=930
+  - hit_counts=[5, 4, 9] (3段)  motion_speed=[3.0/3.0/1.4]  mp=106
+  - three_size=80/57/84 / initial_slot=3
+  - BD: デスアイズパーセプション (arts_id=10223)
+    - description: 敵全体に超強力な40連ダメージ＆wave中、攻撃力30%UP
+    - cost=4 / hit_count=40 / value=2.3 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.75 — 闇属性の魔剣の防御力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123201`](weapons.json#L96183) アクケルテ
+  - base_name: アクケルテ (costume: 魔装)
+  - element=風(3) / type=連弩(6) / rarity=S(3) / cv=久保田梨沙
+  - max stats: HP=8600 / ATK=3980 / DEF=7200 / SPD=25 / BREAK=2300
+  - hit_counts=[5, 5, 7] (3段)  motion_speed=[3.0/3.0/3.0]  mp=250
+  - three_size=63/54/64 / initial_slot=2
+  - BD: イッツノンオブユアビジネス (arts_id=232)
+    - description: 敵全体に超強力な36連ダメージ＆数秒だけスピード狂化
+    - cost=6 / hit_count=36 / value=3.1 / additional_value=0.0
+  - innate skills (4):
+    - JustGuard_Sapphire Multiply ×4.0 — ジャストガード時のサファイアの量がかなり増加
+    - MotionSpeed Multiply ×1.5 — 風属性の魔剣の攻撃モーションがかなり加速
+    - Speed Multiply ×1.1 — 風属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123202`](weapons.json#L96378) アクケルテ【極】
+  - base_name: アクケルテ (costume: 極魔装)
+  - element=風(3) / type=連弩(6) / rarity=S(3) / cv=久保田梨沙
+  - max stats: HP=11180 / ATK=5180 / DEF=9360 / SPD=25 / BREAK=2990
+  - hit_counts=[6, 5, 10] (3段)  motion_speed=[3.0/3.0/3.0]  mp=250
+  - three_size=63/54/64 / initial_slot=3
+  - BD: イッツノンオブユアビジネス (arts_id=232)
+    - description: 敵全体に超強力な36連ダメージ＆数秒だけスピード狂化
+    - cost=6 / hit_count=36 / value=3.1 / additional_value=0.0
+  - innate skills (5):
+    - JustGuard_Sapphire Multiply ×6.0 — ジャストガード時のサファイアの量が大幅に増加
+    - MotionSpeed Multiply ×2.0 — 風属性の魔剣の攻撃モーションが大幅に加速
+    - Speed Multiply ×1.25 — 風属性の魔剣の行動速度がかなりアップ
+    - HitCount Addition +1.0 — 風属性の魔剣の1撃目2撃目3撃目のヒット数を+1する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123203`](weapons.json#L96592) アクケルテ【極弐】
+  - base_name: アクケルテ (costume: 極弐魔装)
+  - element=風(3) / type=連弩(6) / rarity=S(3) / cv=久保田梨沙
+  - max stats: HP=14540 / ATK=6740 / DEF=12170 / SPD=29 / BREAK=3890
+  - hit_counts=[7, 6, 10] (3段)  motion_speed=[3.0/3.0/3.0]  mp=260
+  - three_size=63/54/64 / initial_slot=4
+  - BD: ドライヴサイビジネス (arts_id=10232)
+    - description: 敵全体に超強力な36連ダメージ＆数秒だけスピード狂化
+    - cost=6 / hit_count=36 / value=3.1 / additional_value=0.0
+  - innate skills (5):
+    - JustGuard_Sapphire Multiply ×6.0 — ジャストガード時のサファイアの量が大幅に増加
+    - MotionSpeed Multiply ×2.33 — 風属性の魔剣の攻撃モーションが絶大に加速
+    - Speed Multiply ×1.5 — 風属性の魔剣の行動速度が大幅にアップ
+    - HitCount Addition +2.0 — 風属性の魔剣の1撃目2撃目3撃目のヒット数を+2する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123601`](weapons.json#L98138) フラベルム
+  - base_name: フラベルム (costume: 魔装)
+  - element=風(3) / type=投擲(9) / rarity=S(3) / cv=伊達朱里紗
+  - max stats: HP=7000 / ATK=7650 / DEF=6800 / SPD=37 / BREAK=1350
+  - hit_counts=[4, 5, 7] (3段)  motion_speed=[3.0/3.0/2.0]  mp=110
+  - three_size=74/52/72 / initial_slot=1
+  - BD: 熾天を撫でよ大気の唇 (arts_id=236)
+    - description: 敵全体に超強力な33連ダメージ＆一瞬だけスピード狂化
+    - cost=6 / hit_count=33 / value=3.5 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.5 — 風属性の魔剣の攻撃モーションがかなり加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123602`](weapons.json#L98295) フラベルム【極】
+  - base_name: フラベルム (costume: 極魔装)
+  - element=風(3) / type=投擲(9) / rarity=S(3) / cv=伊達朱里紗
+  - max stats: HP=9100 / ATK=9950 / DEF=8840 / SPD=37 / BREAK=1760
+  - hit_counts=[5, 5, 10] (3段)  motion_speed=[3.0/3.0/2.0]  mp=110
+  - three_size=74/52/72 / initial_slot=2
+  - BD: 熾天を撫でよ大気の唇 (arts_id=236)
+    - description: 敵全体に超強力な33連ダメージ＆一瞬だけスピード狂化
+    - cost=6 / hit_count=33 / value=3.5 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×2.0 — 風属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123603`](weapons.json#L98452) フラベルム【極弐】
+  - base_name: フラベルム (costume: 極弐魔装)
+  - element=風(3) / type=投擲(9) / rarity=S(3) / cv=伊達朱里紗
+  - max stats: HP=9560 / ATK=10450 / DEF=9290 / SPD=42 / BREAK=1850
+  - hit_counts=[6, 6, 10] (3段)  motion_speed=[3.2/3.2/1.2]  mp=120
+  - three_size=74/52/72 / initial_slot=3
+  - BD: 熾天に捧ぐ風伯の口吻 (arts_id=10236)
+    - description: 敵全体に超強力な33連ダメージ＆一瞬だけスピード狂化
+    - cost=6 / hit_count=33 / value=3.5 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×2.33 — 風属性の魔剣の攻撃モーションが絶大に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123901`](weapons.json#L99779) ドラグヴァンディル
+  - base_name: ドラグヴァンディル (costume: 魔装)
+  - element=水(2) / type=長剣(1) / rarity=AA(2) / cv=吉田有里
+  - max stats: HP=3500 / ATK=3800 / DEF=4200 / SPD=40 / BREAK=500
+  - hit_counts=[2, 3, 5] (3段)  motion_speed=[3.0/3.0/1.0]  mp=70
+  - three_size=96/69/88 / initial_slot=2
+  - BD: パーフェクトヴァイキング (arts_id=239)
+    - description: 敵全体に強力な26連ダメージ＆防御力10%UP
+    - cost=4 / hit_count=26 / value=2.5 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.1 — 水属性の魔剣の攻撃力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123902`](weapons.json#L99936) ドラグヴァンディル【極】
+  - base_name: ドラグヴァンディル (costume: 極魔装)
+  - element=水(2) / type=長剣(1) / rarity=AA(2) / cv=吉田有里
+  - max stats: HP=4550 / ATK=4940 / DEF=5460 / SPD=40 / BREAK=650
+  - hit_counts=[3, 3, 8] (3段)  motion_speed=[3.0/3.0/1.0]  mp=70
+  - three_size=96/69/88 / initial_slot=2
+  - BD: パーフェクトヴァイキング (arts_id=239)
+    - description: 敵全体に強力な26連ダメージ＆防御力10%UP
+    - cost=4 / hit_count=26 / value=2.5 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.25 — 水属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`123903`](weapons.json#L100093) ドラグヴァンディル【極弐】
+  - base_name: ドラグヴァンディル (costume: 極弐魔装)
+  - element=水(2) / type=長剣(1) / rarity=AA(2) / cv=吉田有里
+  - max stats: HP=7280 / ATK=7910 / DEF=8740 / SPD=46 / BREAK=850
+  - hit_counts=[4, 4, 8] (3段)  motion_speed=[4.0/4.0/1.5]  mp=79
+  - three_size=107/69/99 / initial_slot=3
+  - BD: 七ツ海征す海賊女皇 (arts_id=10239)
+    - description: 敵全体に強力な26連ダメージ＆防御力10%UP
+    - cost=4 / hit_count=26 / value=2.5 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 水属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124001`](weapons.json#L100250) ジョワイユーズ
+  - base_name: ジョワイユーズ (costume: 魔装)
+  - element=水(2) / type=長剣(1) / rarity=S(3) / cv=ましろ妃菜
+  - max stats: HP=6800 / ATK=7200 / DEF=4500 / SPD=28 / BREAK=2000
+  - hit_counts=[3, 3, 4] (3段)  motion_speed=[3.0/3.0/3.0]  mp=220
+  - three_size=90/58/83 / initial_slot=1
+  - BD: 断罪歓喜のシャルルマーニュ (arts_id=240)
+    - description: 敵全体に超強力な35連ダメージ＆数秒だけブレイク2倍
+    - cost=4 / hit_count=35 / value=2.21143 / additional_value=0.0
+  - innate skills (2):
+    - Random_Attack Multiply ×1.5 — 一定の割合で大ダメージが発動
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124002`](weapons.json#L100407) ジョワイユーズ【極】
+  - base_name: ジョワイユーズ (costume: 極魔装)
+  - element=水(2) / type=長剣(1) / rarity=S(3) / cv=ましろ妃菜
+  - max stats: HP=8840 / ATK=9360 / DEF=5850 / SPD=28 / BREAK=2600
+  - hit_counts=[4, 3, 7] (3段)  motion_speed=[3.0/3.0/3.0]  mp=220
+  - three_size=90/58/83 / initial_slot=2
+  - BD: 断罪歓喜のシャルルマーニュ (arts_id=240)
+    - description: 敵全体に超強力な35連ダメージ＆数秒だけブレイク2倍
+    - cost=4 / hit_count=35 / value=2.21143 / additional_value=0.0
+  - innate skills (2):
+    - Random_Attack Multiply ×1.5 — かなりの割合で大ダメージが発動
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124003`](weapons.json#L100564) ジョワイユーズ【極弐】
+  - base_name: ジョワイユーズ (costume: 極弐魔装)
+  - element=水(2) / type=長剣(1) / rarity=S(3) / cv=ましろ妃菜
+  - max stats: HP=11500 / ATK=13580 / DEF=7610 / SPD=31 / BREAK=3380
+  - hit_counts=[5, 4, 7] (3段)  motion_speed=[3.0/2.6/2.8]  mp=240
+  - three_size=95/58/84 / initial_slot=3
+  - BD: 真・断罪新世のシャルルマーニュ (arts_id=10240)
+    - description: 敵全体に超強力な35連ダメージ＆数秒だけブレイク2倍
+    - cost=4 / hit_count=35 / value=2.21143 / additional_value=0.0
+  - innate skills (3):
+    - Random_Attack Multiply ×1.5 — かなりの割合で大ダメージが発動
+    - InstantDeath Repel_Percent ×100.0 — 即死特性の攻撃を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124101`](weapons.json#L100740) ミュルグレス
+  - base_name: ミュルグレス (costume: 魔装)
+  - element=闇(5) / type=長剣(1) / rarity=S(3) / cv=西明日香
+  - max stats: HP=9600 / ATK=7200 / DEF=2300 / SPD=37 / BREAK=540
+  - hit_counts=[3, 5, 5] (3段)  motion_speed=[3.0/3.0/2.0]  mp=210
+  - three_size=88/54/80 / initial_slot=2
+  - BD: レヴァナントカーバンクル (arts_id=241)
+    - description: 敵全体に超強力な32連ダメージ＆wave中、攻撃力UP
+    - cost=4 / hit_count=32 / value=2.42 / additional_value=0.0
+  - innate skills (3):
+    - FellDown_Attack Multiply ×2.5 — 同セットの魔剣が倒されると自攻撃力がかなりアップ
+    - BlazeAbsorb Repel_Percent ×50.0 — 勇気分解の発生を確率で回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124102`](weapons.json#L100916) ミュルグレス【極】
+  - base_name: ミュルグレス (costume: 極魔装)
+  - element=闇(5) / type=長剣(1) / rarity=S(3) / cv=西明日香
+  - max stats: HP=12480 / ATK=9360 / DEF=2990 / SPD=37 / BREAK=710
+  - hit_counts=[4, 5, 8] (3段)  motion_speed=[3.0/3.0/2.0]  mp=210
+  - three_size=88/54/80 / initial_slot=3
+  - BD: レヴァナントカーバンクル (arts_id=241)
+    - description: 敵全体に超強力な32連ダメージ＆wave中、攻撃力UP
+    - cost=4 / hit_count=32 / value=2.42 / additional_value=0.0
+  - innate skills (3):
+    - FellDown_Attack Multiply ×3.3 — 同セットの魔剣が倒されると自攻撃力が大幅にアップ
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124103`](weapons.json#L101092) ミュルグレス【極弐】
+  - base_name: ミュルグレス (costume: 極弐魔装)
+  - element=闇(5) / type=長剣(1) / rarity=S(3) / cv=西明日香
+  - max stats: HP=16230 / ATK=12170 / DEF=3890 / SPD=40 / BREAK=930
+  - hit_counts=[5, 6, 8] (3段)  motion_speed=[2.0/2.0/1.6]  mp=230
+  - three_size=90/54/80 / initial_slot=4
+  - BD: エターナルブライトネス (arts_id=10241)
+    - description: 敵全体に超強力な32連ダメージ＆wave中、攻撃力UP
+    - cost=4 / hit_count=32 / value=2.42 / additional_value=0.0
+  - innate skills (3):
+    - FellDown_Attack Multiply ×5.0 — 同セットの魔剣が倒されると自攻撃力が絶大にアップ
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124301`](weapons.json#L101268) 戦斧マルス
+  - base_name: 戦斧マルス (costume: 魔装)
+  - element=火(1) / type=戦斧(7) / rarity=S(3) / cv=山本希望
+  - max stats: HP=9140 / ATK=7990 / DEF=4720 / SPD=37 / BREAK=2870
+  - hit_counts=[3, 3, 6] (3段)  motion_speed=[2.0/2.0/2.0]  mp=120
+  - three_size=70/53/75 / initial_slot=2
+  - BD: アレスザグラディウス (arts_id=243)
+    - description: 敵全体に超絶強力な15連ダメージ＆数秒だけ全敵が跪く
+    - cost=5 / hit_count=15 / value=8.67 / additional_value=0.0
+  - innate skills (3):
+    - GuardBreak Multiply ×1.25 — 火属性の魔剣がかなりガードブレイクしやすく
+    - Break_Attack Multiply ×2.0 — 自身が破損状態になると攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124302`](weapons.json#L101444) 戦斧マルス【極】
+  - base_name: 戦斧マルス (costume: 極魔装)
+  - element=火(1) / type=戦斧(7) / rarity=S(3) / cv=山本希望
+  - max stats: HP=11890 / ATK=10390 / DEF=6140 / SPD=37 / BREAK=3740
+  - hit_counts=[4, 3, 9] (3段)  motion_speed=[2.0/2.0/2.0]  mp=120
+  - three_size=70/53/75 / initial_slot=3
+  - BD: アレスザグラディウス (arts_id=243)
+    - description: 敵全体に超絶強力な15連ダメージ＆数秒だけ全敵が跪く
+    - cost=5 / hit_count=15 / value=8.67 / additional_value=0.0
+  - innate skills (3):
+    - GuardBreak Multiply ×1.5 — 火属性の魔剣が大幅にガードブレイクしやすく
+    - Break_Attack Multiply ×2.5 — 自身が破損状態になると攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`124303`](weapons.json#L101620) 戦斧マルス【極弐】
+  - base_name: 戦斧マルス (costume: 極弐魔装)
+  - element=火(1) / type=戦斧(7) / rarity=S(3) / cv=山本希望
+  - max stats: HP=15460 / ATK=13510 / DEF=7990 / SPD=39 / BREAK=4870
+  - hit_counts=[5, 4, 9] (3段)  motion_speed=[2.0/1.8/1.2]  mp=133
+  - three_size=71/53/75 / initial_slot=4
+  - BD: 進軍せしマーウォルス (arts_id=10243)
+    - description: 敵全体に超絶強力な15連ダメージ＆数秒だけ全敵が跪く
+    - cost=5 / hit_count=15 / value=8.67 / additional_value=0.0
+  - innate skills (3):
+    - GuardBreak Multiply ×1.75 — 火属性の魔剣が絶大にガードブレイクしやすく
+    - Break_Attack Multiply ×3.3 — 自身が破損状態になると攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`125901`](weapons.json#L108794) グランギニョル
+  - base_name: グランギニョル (costume: 魔装)
+  - element=火(1) / type=拳闘(10) / rarity=S(3) / cv=日高里菜
+  - max stats: HP=10500 / ATK=1400 / DEF=3500 / SPD=32 / BREAK=1020
+  - hit_counts=[9, 9, 9] (3段)  motion_speed=[2.0/2.0/1.0]  mp=99
+  - three_size=78/58/77 / initial_slot=1
+  - BD: 阿鼻叫喚の絶望喝采 (arts_id=259)
+    - description: 敵全体に超強力な39連ダメージ＆敵を数秒だけ失神
+    - cost=3 / hit_count=39 / value=1.43077 / additional_value=0.0
+  - innate skills (3):
+    - Speed Multiply ×1.25 — 火属性の魔剣の行動速度がかなりアップ
+    - MotionSpeed Multiply ×1.3 — 火属性の魔剣の攻撃モーションが加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`125902`](weapons.json#L108970) グランギニョル【極】
+  - base_name: グランギニョル (costume: 極魔装)
+  - element=火(1) / type=拳闘(10) / rarity=S(3) / cv=日高里菜
+  - max stats: HP=13650 / ATK=1820 / DEF=4550 / SPD=32 / BREAK=1330
+  - hit_counts=[10, 9, 12] (3段)  motion_speed=[2.0/2.0/1.0]  mp=99
+  - three_size=78/58/77 / initial_slot=2
+  - BD: 阿鼻叫喚の絶望喝采 (arts_id=259)
+    - description: 敵全体に超強力な39連ダメージ＆敵を数秒だけ失神
+    - cost=3 / hit_count=39 / value=1.43077 / additional_value=0.0
+  - innate skills (4):
+    - Speed Multiply ×1.5 — 火属性の魔剣の行動速度が大幅にアップ
+    - MotionSpeed Multiply ×1.5 — 火属性の魔剣の攻撃モーションがかなり加速
+    - HitCount Addition +1.0 — 火属性の魔剣の1撃目2撃目3撃目のヒット数を+1する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`125903`](weapons.json#L109165) グランギニョル【極弐】
+  - base_name: グランギニョル (costume: 極弐魔装)
+  - element=火(1) / type=拳闘(10) / rarity=S(3) / cv=日高里菜
+  - max stats: HP=17750 / ATK=2920 / DEF=5920 / SPD=35 / BREAK=1730
+  - hit_counts=[11, 10, 12] (3段)  motion_speed=[1.8/1.6/1.1]  mp=109
+  - three_size=78/58/77 / initial_slot=3
+  - BD: 血沸き肉躍る惨劇をあなたに (arts_id=10259)
+    - description: 敵全体に超強力な39連ダメージ＆敵を数秒だけ失神
+    - cost=3 / hit_count=39 / value=1.43077 / additional_value=0.0
+  - innate skills (4):
+    - Speed Multiply ×1.75 — 火属性の魔剣の行動速度が絶大にアップ
+    - MotionSpeed Multiply ×2.0 — 火属性の魔剣の攻撃モーションが大幅に加速
+    - HitCount Addition +2.0 — 火属性の魔剣の1撃目2撃目3撃目のヒット数を+2する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126001`](weapons.json#L109360) デスゲイズ
+  - base_name: デスゲイズ (costume: 魔装)
+  - element=闇(5) / type=大鎌(12) / rarity=AA(2) / cv=石見舞菜香
+  - max stats: HP=4200 / ATK=4530 / DEF=3900 / SPD=20 / BREAK=350
+  - hit_counts=[3, 5, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=68
+  - three_size=69/55/71 / initial_slot=2
+  - BD: フォーカスミーディープリー (arts_id=260)
+    - description: 敵全体に強力な27連ダメージ＆敵を強制ブレイク
+    - cost=4 / hit_count=27 / value=2.38889 / additional_value=0.0
+  - innate skills (2):
+    - InstantDeath Repel_Percent ×10.0 — 即死特性の攻撃を低確率で回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126002`](weapons.json#L109517) デスゲイズ【極】
+  - base_name: デスゲイズ (costume: 極魔装)
+  - element=闇(5) / type=大鎌(12) / rarity=AA(2) / cv=石見舞菜香
+  - max stats: HP=5460 / ATK=5890 / DEF=5070 / SPD=20 / BREAK=460
+  - hit_counts=[4, 5, 8] (3段)  motion_speed=[4.0/4.0/1.0]  mp=68
+  - three_size=69/55/71 / initial_slot=2
+  - BD: フォーカスミーディープリー (arts_id=260)
+    - description: 敵全体に強力な27連ダメージ＆敵を強制ブレイク
+    - cost=4 / hit_count=27 / value=2.38889 / additional_value=0.0
+  - innate skills (2):
+    - InstantDeath Repel_Percent ×50.0 — 即死特性の攻撃を確率で回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126003`](weapons.json#L109674) デスゲイズ【極弐】
+  - base_name: デスゲイズ (costume: 極弐魔装)
+  - element=闇(5) / type=大鎌(12) / rarity=AA(2) / cv=石見舞菜香
+  - max stats: HP=6250 / ATK=6300 / DEF=5870 / SPD=25 / BREAK=600
+  - hit_counts=[5, 6, 10] (3段)  motion_speed=[3.0/2.0/1.2]  mp=85
+  - three_size=69/56/72 / initial_slot=3
+  - BD: フォーカスミーエターナリー (arts_id=10260)
+    - description: 敵全体に強力な27連ダメージ＆敵を強制ブレイク
+    - cost=4 / hit_count=27 / value=2.38889 / additional_value=0.0
+  - innate skills (2):
+    - InstantDeath Repel_Percent ×100.0 — 即死特性の攻撃を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126701`](weapons.json#L112688) ムーンサレナ
+  - base_name: ムーンサレナ (costume: 魔装)
+  - element=闇(5) / type=杖棒(4) / rarity=S(3) / cv=永野愛理
+  - max stats: HP=11500 / ATK=3800 / DEF=3500 / SPD=38 / BREAK=150
+  - hit_counts=[8, 7, 10] (3段)  motion_speed=[2.0/2.0/1.0]  mp=180
+  - three_size=62/54/66 / initial_slot=2
+  - BD: 虚世の狂気と純潔の愛 (arts_id=267)
+    - description: 敵全体に超強力な20連ダメージ＆スピード50%UP
+    - cost=5 / hit_count=20 / value=4.95 / additional_value=0.0
+  - innate skills (4):
+    - AllTarget Multiply ×0.6 — 攻撃力は下がるが自分の攻撃範囲が敵全体になる
+    - SapphireDrop Multiply ×2.0 — 自分の獲得するサファイアの量がかなり増加
+    - Attack Multiply ×1.1 — 全属性の魔剣の攻撃力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126702`](weapons.json#L112883) ムーンサレナ【極】
+  - base_name: ムーンサレナ (costume: 極魔装)
+  - element=闇(5) / type=杖棒(4) / rarity=S(3) / cv=永野愛理
+  - max stats: HP=14950 / ATK=4940 / DEF=4550 / SPD=38 / BREAK=200
+  - hit_counts=[9, 7, 13] (3段)  motion_speed=[2.0/2.0/1.0]  mp=180
+  - three_size=62/54/66 / initial_slot=3
+  - BD: 虚世の狂気と純潔の愛 (arts_id=267)
+    - description: 敵全体に超強力な20連ダメージ＆スピード50%UP
+    - cost=5 / hit_count=20 / value=4.95 / additional_value=0.0
+  - innate skills (6):
+    - AllTarget Multiply ×0.8 — 攻撃力はやや下がるが自分の攻撃範囲が敵全体になる
+    - SapphireDrop Multiply ×3.0 — 自分の獲得するサファイアの量が大幅に増加
+    - Attack Multiply ×1.25 — 全属性の魔剣の攻撃力がかなりアップ
+    - HitCount Addition +1.0 — 杖棒の魔剣の1撃目2撃目3撃目のヒット数を+1する
+    - DamageLimitBreak Addition +600000000.0 — 杖棒の魔剣のダメージ上限が6億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126703`](weapons.json#L113116) ムーンサレナ【極弐】
+  - base_name: ムーンサレナ (costume: 極弐魔装)
+  - element=闇(5) / type=杖棒(4) / rarity=S(3) / cv=永野愛理
+  - max stats: HP=19440 / ATK=6430 / DEF=5920 / SPD=44 / BREAK=260
+  - hit_counts=[10, 8, 13] (3段)  motion_speed=[3.0/3.0/1.3]  mp=185
+  - three_size=62/54/66 / initial_slot=4
+  - BD: 純愛結ぶは狂月煌華 (arts_id=10267)
+    - description: 敵全体に超強力な20連ダメージ＆スピード50%UP
+    - cost=5 / hit_count=20 / value=4.95 / additional_value=0.0
+  - innate skills (6):
+    - AllTarget Multiply ×1.0 — 攻撃力を下げずに自分の攻撃範囲が敵全体になる
+    - SapphireDrop Multiply ×3.0 — 自分の獲得するサファイアの量が大幅に増加
+    - Attack Multiply ×1.5 — 全属性の魔剣の攻撃力が大幅にアップ
+    - HitCount Addition +1.0 — 杖棒の魔剣の1撃目2撃目3撃目のヒット数を+1する
+    - DamageLimitBreak Addition +600000000.0 — 杖棒の魔剣のダメージ上限が6億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126801`](weapons.json#L113349) アヴァロン
+  - base_name: アヴァロン (costume: 魔装)
+  - element=風(3) / type=大剣(2) / rarity=S(3) / cv=田村奈央
+  - max stats: HP=11200 / ATK=6500 / DEF=3200 / SPD=29 / BREAK=1960
+  - hit_counts=[3, 3, 9] (3段)  motion_speed=[2.0/2.0/1.0]  mp=256
+  - three_size=89/54/80 / initial_slot=2
+  - BD: 神壊烈風アヴァロンエッジ (arts_id=268)
+    - description: 敵全体に超強力な42連ダメージ＆2wave中、攻撃力18%UP
+    - cost=4 / hit_count=42 / value=2.27143 / additional_value=0.0
+  - innate skills (3):
+    - MotionSpeed Multiply ×1.3 — 風属性の魔剣の攻撃モーションが加速
+    - Speed Multiply ×1.5 — 風属性の魔剣の行動速度が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126802`](weapons.json#L113525) アヴァロン【極】
+  - base_name: アヴァロン (costume: 極魔装)
+  - element=風(3) / type=大剣(2) / rarity=S(3) / cv=田村奈央
+  - max stats: HP=14560 / ATK=8450 / DEF=4160 / SPD=29 / BREAK=2550
+  - hit_counts=[4, 3, 12] (3段)  motion_speed=[2.0/2.0/1.0]  mp=256
+  - three_size=89/54/80 / initial_slot=3
+  - BD: 神壊烈風アヴァロンエッジ (arts_id=268)
+    - description: 敵全体に超強力な42連ダメージ＆2wave中、攻撃力18%UP
+    - cost=4 / hit_count=42 / value=2.27143 / additional_value=0.0
+  - innate skills (3):
+    - MotionSpeed Multiply ×1.5 — 風属性の魔剣の攻撃モーションがかなり加速
+    - Speed Multiply ×1.75 — 風属性の魔剣の行動速度が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`126803`](weapons.json#L113701) アヴァロン【極弐】
+  - base_name: アヴァロン (costume: 極弐魔装)
+  - element=風(3) / type=大剣(2) / rarity=S(3) / cv=田村奈央
+  - max stats: HP=18930 / ATK=13100 / DEF=5410 / SPD=31 / BREAK=2940
+  - hit_counts=[5, 4, 12] (3段)  motion_speed=[2.0/2.0/1.2]  mp=281
+  - three_size=93/55/81 / initial_slot=4
+  - BD: 神滅暴竜アヴァロンバニッシュ (arts_id=10268)
+    - description: 敵全体に超強力な42連ダメージ＆2wave中、攻撃力18%UP
+    - cost=4 / hit_count=42 / value=2.27143 / additional_value=0.0
+  - innate skills (3):
+    - MotionSpeed Multiply ×2.0 — 風属性の魔剣の攻撃モーションが大幅に加速
+    - Speed Multiply ×1.75 — 風属性の魔剣の行動速度が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`127201`](weapons.json#L115326) ベルフェネス
+  - base_name: ベルフェネス (costume: 魔装)
+  - element=闇(5) / type=魔典(11) / rarity=AA(2) / cv=朝日奈丸佳
+  - max stats: HP=6060 / ATK=1850 / DEF=3600 / SPD=59 / BREAK=300
+  - hit_counts=[6, 7, 10] (3段)  motion_speed=[3.0/3.0/3.0]  mp=25
+  - three_size=72/56/73 / initial_slot=2
+  - BD: 闇夜幻想式ヤミネコ (arts_id=272)
+    - description: 敵全体に強力な22連ダメージ＆攻撃力25%UP
+    - cost=2 / hit_count=22 / value=1.39773 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.25 — 闇属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`127202`](weapons.json#L115483) ベルフェネス【極】
+  - base_name: ベルフェネス (costume: 極魔装)
+  - element=闇(5) / type=魔典(11) / rarity=AA(2) / cv=朝日奈丸佳
+  - max stats: HP=7880 / ATK=2410 / DEF=4680 / SPD=59 / BREAK=390
+  - hit_counts=[7, 7, 13] (3段)  motion_speed=[3.0/3.0/3.0]  mp=25
+  - three_size=72/56/73 / initial_slot=3
+  - BD: 闇夜幻想式ヤミネコ (arts_id=272)
+    - description: 敵全体に強力な22連ダメージ＆攻撃力25%UP
+    - cost=2 / hit_count=22 / value=1.39773 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 闇属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`127203`](weapons.json#L115640) ベルフェネス【極弐】
+  - base_name: ベルフェネス (costume: 極弐魔装)
+  - element=闇(5) / type=魔典(11) / rarity=AA(2) / cv=朝日奈丸佳
+  - max stats: HP=10320 / ATK=4030 / DEF=6020 / SPD=63 / BREAK=510
+  - hit_counts=[8, 8, 13] (3段)  motion_speed=[1.35/1.7/1.0]  mp=27
+  - three_size=72/56/73 / initial_slot=4
+  - BD: 冥夜永黒幻想ヤミネコ (arts_id=10272)
+    - description: 敵全体に超強力な22連ダメージ＆攻撃力25%UP
+    - cost=2 / hit_count=22 / value=1.9 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`127801`](weapons.json#L117886) 陽菜さま
+  - base_name: 陽菜さま (costume: 魔装)
+  - element=火(1) / type=杖棒(4) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=9333 / ATK=3030 / DEF=4460 / SPD=33 / BREAK=2626
+  - hit_counts=[3, 3, 3] (3段)  motion_speed=[3.0/3.0/1.0]  mp=33
+  - three_size=71/54/72 / initial_slot=1
+  - BD: 婚姻無双プリンセス (arts_id=278)
+    - description: 敵全体に超強力な33連ダメージ＆敵を数秒だけ麻痺
+    - cost=3 / hit_count=33 / value=1.69091 / additional_value=0.0
+  - innate skills (2):
+    - Mez Repel_Percent ×50.0 — 麻痺の発生を確率で回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`127802`](weapons.json#L118043) 陽菜さま【極】
+  - base_name: 陽菜さま (costume: 極魔装)
+  - element=火(1) / type=杖棒(4) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=12333 / ATK=3999 / DEF=5800 / SPD=33 / BREAK=3333
+  - hit_counts=[3, 3, 3] (3段)  motion_speed=[3.0/3.0/1.0]  mp=33
+  - three_size=71/54/72 / initial_slot=2
+  - BD: 婚姻無双プリンセス (arts_id=278)
+    - description: 敵全体に超強力な33連ダメージ＆敵を数秒だけ麻痺
+    - cost=3 / hit_count=33 / value=1.69091 / additional_value=0.0
+  - innate skills (2):
+    - Mez Repel_Percent ×100.0 — 麻痺の発生を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`127803`](weapons.json#L118200) 陽菜さま【極弐】
+  - base_name: 陽菜さま (costume: 極弐魔装)
+  - element=火(1) / type=杖棒(4) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=16333 / ATK=6333 / DEF=7540 / SPD=33 / BREAK=4333
+  - hit_counts=[3, 3, 3] (3段)  motion_speed=[2.0/2.0/1.0]  mp=33
+  - three_size=71/54/72 / initial_slot=3
+  - BD: 絶対縁結ピーチクイーン (arts_id=10278)
+    - description: 敵全体に超強力な33連ダメージ＆敵を数秒だけ麻痺
+    - cost=3 / hit_count=33 / value=1.69091 / additional_value=0.0
+  - innate skills (3):
+    - Mez Repel_Percent ×100.0 — 麻痺の発生を完全回避する
+    - Attack Multiply ×1.25 — 火属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`128001`](weapons.json#L118885) 名刀･大包平
+  - base_name: 名刀･大包平 (costume: 魔装)
+  - element=闇(5) / type=太刀(3) / rarity=S(3) / cv=井澤詩織
+  - max stats: HP=9700 / ATK=11600 / DEF=6750 / SPD=37 / BREAK=170
+  - hit_counts=[3, 2, 3] (3段)  motion_speed=[3.0/3.0/2.0]  mp=140
+  - three_size=67/53/69 / initial_slot=2
+  - BD: 無斬一閃 (arts_id=280)
+    - description: 敵全体に超強力な38連ダメージ＆数秒間攻撃力1.5倍
+    - cost=5 / hit_count=38 / value=2.7 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.25 — 闇属性の魔剣の攻撃力がかなりアップ
+    - Defense Multiply ×1.25 — 闇属性の魔剣の防御力がかなりアップ
+    - GuardBreak Multiply ×1.25 — 闇属性の魔剣がかなりガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`128002`](weapons.json#L119080) 名刀･大包平【極】
+  - base_name: 名刀･大包平 (costume: 極魔装)
+  - element=闇(5) / type=太刀(3) / rarity=S(3) / cv=井澤詩織
+  - max stats: HP=12610 / ATK=15080 / DEF=8780 / SPD=37 / BREAK=230
+  - hit_counts=[4, 2, 6] (3段)  motion_speed=[3.0/3.0/2.0]  mp=140
+  - three_size=67/53/69 / initial_slot=3
+  - BD: 無斬一閃 (arts_id=280)
+    - description: 敵全体に超強力な38連ダメージ＆数秒間攻撃力1.5倍
+    - cost=5 / hit_count=38 / value=2.7 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.5 — 闇属性の魔剣の攻撃力が大幅にアップ
+    - Defense Multiply ×1.5 — 闇属性の魔剣の防御力が大幅にアップ
+    - GuardBreak Multiply ×1.5 — 闇属性の魔剣が大幅にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`128003`](weapons.json#L119275) 名刀･大包平【極弐】
+  - base_name: 名刀･大包平 (costume: 極弐魔装)
+  - element=闇(5) / type=太刀(3) / rarity=S(3) / cv=井澤詩織
+  - max stats: HP=13610 / ATK=19604 / DEF=12014 / SPD=37 / BREAK=550
+  - hit_counts=[5, 3, 6] (3段)  motion_speed=[4.0/3.9/1.6]  mp=150
+  - three_size=67/53/69 / initial_slot=4
+  - BD: 改式･無斬一閃 (arts_id=10280)
+    - description: 敵全体に超強力な38連ダメージ＆数秒間攻撃力1.5倍
+    - cost=5 / hit_count=38 / value=2.7 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - Defense Multiply ×1.75 — 闇属性の魔剣の防御力が絶大にアップ
+    - GuardBreak Multiply ×1.5 — 闇属性の魔剣が大幅にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`129001`](weapons.json#L123609) ヴァルゴ
+  - base_name: ヴァルゴ (costume: 魔装)
+  - element=闇(5) / type=杖棒(4) / rarity=S(3) / cv=小倉唯
+  - max stats: HP=10800 / ATK=2840 / DEF=3840 / SPD=28 / BREAK=300
+  - hit_counts=[9, 10, 3] (3段)  motion_speed=[3.0/3.0/1.0]  mp=134
+  - three_size=77/56/77 / initial_slot=2
+  - BD: ハルデルタ★スピカ (arts_id=290)
+    - description: 敵全体に超強力な34連ダメージ＆15秒攻撃全体化
+    - cost=3 / hit_count=34 / value=1.7 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.5 — 闇属性の魔剣の攻撃力が大幅にアップ
+    - Raise Multiply ×0.5 — 戦闘不能になっても1度だけ破損状態で復活できる
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`129002`](weapons.json#L123785) ヴァルゴ【極】
+  - base_name: ヴァルゴ (costume: 極魔装)
+  - element=闇(5) / type=杖棒(4) / rarity=S(3) / cv=小倉唯
+  - max stats: HP=14040 / ATK=3700 / DEF=5000 / SPD=28 / BREAK=390
+  - hit_counts=[10, 10, 6] (3段)  motion_speed=[3.0/3.0/1.0]  mp=134
+  - three_size=77/56/77 / initial_slot=3
+  - BD: ハルデルタ★スピカ (arts_id=290)
+    - description: 敵全体に超強力な34連ダメージ＆15秒攻撃全体化
+    - cost=3 / hit_count=34 / value=1.7 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - Raise Multiply ×1.0 — 戦闘不能になっても1度だけ完全復活できる
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`129003`](weapons.json#L123980) ヴァルゴ【極弐】
+  - base_name: ヴァルゴ (costume: 極弐魔装)
+  - element=闇(5) / type=杖棒(4) / rarity=S(3) / cv=小倉唯
+  - max stats: HP=18260 / ATK=4810 / DEF=6500 / SPD=31 / BREAK=510
+  - hit_counts=[11, 11, 6] (3段)  motion_speed=[3.0/3.0/1.2]  mp=147
+  - three_size=77/56/77 / initial_slot=4
+  - BD: ギャラクティア★ヴァルゴ★ (arts_id=10290)
+    - description: 敵全体に超強力な34連ダメージ＆15秒攻撃全体化
+    - cost=3 / hit_count=34 / value=1.7 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - Raise Multiply ×1.0 — 戦闘不能になっても1度だけ完全復活できる
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`129201`](weapons.json#L124622) 妖刀ムラマサ
+  - base_name: 妖刀ムラマサ (costume: 魔装)
+  - element=水(2) / type=太刀(3) / rarity=S(3) / cv=潘めぐみ
+  - max stats: HP=12330 / ATK=4310 / DEF=3150 / SPD=24 / BREAK=460
+  - hit_counts=[7, 5, 11] (3段)  motion_speed=[2.0/3.0/1.0]  mp=289
+  - three_size=76/55/73 / initial_slot=2
+  - BD: 夢幻夜桜 (arts_id=292)
+    - description: 敵全体に超強力な44連ダメージ＆数秒だけ全敵が跪く
+    - cost=8 / hit_count=44 / value=4.3 / additional_value=0.0
+  - innate skills (3):
+    - JustGuard_MinDamage Multiply ×0.2 — 水属性でジャストガード時に魔導バリアを強化
+    - Attack Multiply ×1.5 — 水属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`129202`](weapons.json#L124798) 妖刀ムラマサ【極】
+  - base_name: 妖刀ムラマサ (costume: 極魔装)
+  - element=水(2) / type=太刀(3) / rarity=S(3) / cv=潘めぐみ
+  - max stats: HP=16030 / ATK=5610 / DEF=4100 / SPD=24 / BREAK=600
+  - hit_counts=[8, 5, 14] (3段)  motion_speed=[2.0/3.0/1.0]  mp=289
+  - three_size=76/55/73 / initial_slot=3
+  - BD: 夢幻夜桜 (arts_id=292)
+    - description: 敵全体に超強力な44連ダメージ＆数秒だけ全敵が跪く
+    - cost=8 / hit_count=44 / value=4.3 / additional_value=0.0
+  - innate skills (3):
+    - JustGuard_MinDamage Multiply ×0.07 — 水属性でジャストガード時に魔導バリアをかなり強化
+    - Attack Multiply ×1.75 — 水属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`129203`](weapons.json#L124974) 妖刀ムラマサ【極弐】
+  - base_name: 妖刀ムラマサ (costume: 極弐魔装)
+  - element=水(2) / type=太刀(3) / rarity=S(3) / cv=潘めぐみ
+  - max stats: HP=17640 / ATK=6740 / DEF=4510 / SPD=27 / BREAK=660
+  - hit_counts=[9, 6, 14] (3段)  motion_speed=[2.3/1.8/1.3]  mp=299
+  - three_size=78/55/73 / initial_slot=4
+  - BD: 夢幻夜桜･大満開 (arts_id=10292)
+    - description: 敵全体に超強力な44連ダメージ＆数秒だけ全敵が跪く
+    - cost=8 / hit_count=44 / value=4.3 / additional_value=0.0
+  - innate skills (3):
+    - JustGuard_MinDamage Multiply ×0.025 — 水属性でジャストガード時に魔導バリアを大幅に強化
+    - Attack Multiply ×1.75 — 水属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`130901`](weapons.json#L131752) バステト×フェイク
+  - base_name: バステト×フェイク (costume: 魔装)
+  - element=闇(5) / type=連弩(6) / rarity=S(3) / cv=高橋李依
+  - max stats: HP=13600 / ATK=3400 / DEF=3200 / SPD=20 / BREAK=500
+  - hit_counts=[10, 5, 10] (3段)  motion_speed=[4.0/3.0/1.0]  mp=380
+  - three_size=91/55/80 / initial_slot=1
+  - BD: 愛玩パラノイアデス (arts_id=309)
+    - description: 敵全体に超強力な39連ダメージ＆敵を22秒だけ麻痺
+    - cost=6 / hit_count=39 / value=3.0 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.5 — 闇属性の魔剣の攻撃力が大幅にアップ
+    - AllTarget Multiply ×0.6 — 攻撃力は下がるが自分の攻撃範囲が敵全体になる
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`130902`](weapons.json#L131928) バステト×フェイク【極】
+  - base_name: バステト×フェイク (costume: 極魔装)
+  - element=闇(5) / type=連弩(6) / rarity=S(3) / cv=高橋李依
+  - max stats: HP=17680 / ATK=4420 / DEF=4160 / SPD=20 / BREAK=650
+  - hit_counts=[11, 5, 13] (3段)  motion_speed=[4.0/3.0/1.0]  mp=380
+  - three_size=91/55/80 / initial_slot=2
+  - BD: 愛玩パラノイアデス (arts_id=309)
+    - description: 敵全体に超強力な39連ダメージ＆敵を22秒だけ麻痺
+    - cost=6 / hit_count=39 / value=3.0 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - AllTarget Multiply ×0.8 — 攻撃力はやや下がるが自分の攻撃範囲が敵全体になる
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131401`](weapons.json#L133921) ヴェロニカ=エフ
+  - base_name: ヴェロニカ=エフ (costume: 魔装)
+  - element=風(3) / type=戦斧(7) / rarity=SS(4) / cv=石川由依
+  - max stats: HP=14200 / ATK=20600 / DEF=5600 / SPD=21 / BREAK=5600
+  - hit_counts=[3, 2, 3] (3段)  motion_speed=[2.0/3.0/1.0]  mp=560
+  - three_size=113/57/88 / initial_slot=2
+  - BD: 勇敢なる福音の風 (arts_id=314)
+    - description: 敵全体に超強力な32連ダメージ＆数秒間サファイア2倍
+    - cost=5 / hit_count=32 / value=3.60938 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.75 — 風属性の魔剣の攻撃力が絶大にアップ
+    - JustGuard_Sapphire Multiply ×4.0 — ジャストガード時のサファイアの量がかなり増加
+    - Vitality_Attack Multiply ×2.0 — 風属性の味方全体が、残HPが多いほど攻撃力が絶大にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 風属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131402`](weapons.json#L134135) ヴェロニカ=エフ【極】
+  - base_name: ヴェロニカ=エフ (costume: 極魔装)
+  - element=風(3) / type=戦斧(7) / rarity=SS(4) / cv=石川由依
+  - max stats: HP=18460 / ATK=26780 / DEF=7280 / SPD=21 / BREAK=7280
+  - hit_counts=[4, 2, 6] (3段)  motion_speed=[2.0/3.0/1.0]  mp=560
+  - three_size=113/57/88 / initial_slot=3
+  - BD: 勇敢なる福音の風 (arts_id=314)
+    - description: 敵全体に超強力な32連ダメージ＆数秒間サファイア2倍
+    - cost=5 / hit_count=32 / value=3.60938 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×2.0 — 風属性の魔剣の攻撃力が超絶大アップ
+    - JustGuard_Sapphire Multiply ×6.0 — ジャストガード時のサファイアの量が大幅に増加
+    - Vitality_Attack Multiply ×2.0 — 風属性の味方全体が、残HPが多いほど攻撃力が絶大にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 風属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131501`](weapons.json#L134349) ヴェロニカ
+  - base_name: ヴェロニカ (costume: 魔装)
+  - element=風(3) / type=戦斧(7) / rarity=S(3) / cv=石川由依
+  - max stats: HP=12400 / ATK=10820 / DEF=3100 / SPD=19 / BREAK=1550
+  - hit_counts=[4, 3, 3] (3段)  motion_speed=[2.0/3.0/1.0]  mp=260
+  - three_size=112/57/88 / initial_slot=2
+  - BD: ブレイブリーラヴソング (arts_id=315)
+    - description: 敵全体に超強力な29連ダメージ＆自分HP完全回復＆60秒間、味方の攻撃力･ﾓｰｼｮﾝ速度･ｽﾋﾟｰﾄﾞが3.5倍
+    - cost=8 / hit_count=29 / value=6.2069 / additional_value=0.0
+  - innate skills (4):
+    - Wave_BlazeUP Addition +200.0 — Wave経過ごとにブレイズゲージがかなり回復する
+    - BlazeAbsorb Repel_Percent ×50.0 — 勇気分解の発生を確率で回避する
+    - HP Multiply ×1.1 — 風属性の魔剣のHPがアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131502`](weapons.json#L134580) ヴェロニカ【極】
+  - base_name: ヴェロニカ (costume: 極魔装)
+  - element=風(3) / type=戦斧(7) / rarity=S(3) / cv=石川由依
+  - max stats: HP=16120 / ATK=14070 / DEF=4030 / SPD=19 / BREAK=2020
+  - hit_counts=[5, 3, 6] (3段)  motion_speed=[2.0/3.0/1.0]  mp=260
+  - three_size=112/57/88 / initial_slot=3
+  - BD: ブレイブリーラヴソング (arts_id=315)
+    - description: 敵全体に超強力な29連ダメージ＆自分HP完全回復＆60秒間、味方の攻撃力･ﾓｰｼｮﾝ速度･ｽﾋﾟｰﾄﾞが3.5倍
+    - cost=8 / hit_count=29 / value=6.2069 / additional_value=0.0
+  - innate skills (4):
+    - Wave_BlazeUP Addition +350.0 — Wave経過ごとにブレイズゲージが大幅に回復する
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - HP Multiply ×1.25 — 風属性の魔剣のHPがかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131503`](weapons.json#L134811) ヴェロニカ【極弐】
+  - base_name: ヴェロニカ (costume: 極弐魔装)
+  - element=風(3) / type=戦斧(7) / rarity=S(3) / cv=石川由依
+  - max stats: HP=20960 / ATK=18300 / DEF=5240 / SPD=21 / BREAK=2630
+  - hit_counts=[6, 4, 6] (3段)  motion_speed=[2.0/3.0/1.2]  mp=288
+  - three_size=115/57/90 / initial_slot=4
+  - BD: フェイスフルカンタービレ (arts_id=10315)
+    - description: 敵全体に超強力な29連ダメージ＆自分HP完全回復＆60秒間、味方の攻撃力･ﾓｰｼｮﾝ速度･ｽﾋﾟｰﾄﾞが7倍
+    - cost=8 / hit_count=29 / value=6.2069 / additional_value=0.0
+  - innate skills (4):
+    - Wave_BlazeUP Addition +600.0 — Wave経過ごとにブレイズゲージが絶大に回復する
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - HP Multiply ×1.5 — 風属性の魔剣のHPが大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131601`](weapons.json#L135042) ヴァジュラ=リラ
+  - base_name: ヴァジュラ=リラ (costume: 魔装)
+  - element=光(4) / type=杖棒(4) / rarity=SS(4) / cv=木戸衣吹
+  - max stats: HP=14400 / ATK=10700 / DEF=7400 / SPD=29 / BREAK=1520
+  - hit_counts=[7, 7, 10] (3段)  motion_speed=[3.0/3.0/1.0]  mp=605
+  - three_size=77/57/74 / initial_slot=3
+  - BD: 神雷シャクラ･ヴリトラハン (arts_id=316)
+    - description: 敵全体に超絶強力な70連ダメージ＆15秒攻撃全体化(減無)
+    - cost=8 / hit_count=70 / value=3.2 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.74232 — 光属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Vitality_Attack Multiply ×1.8 — 残HPが多いほど攻撃力が大幅にアップ
+    - Stun Repel_Percent ×50.0 — スタンの発生を確率で回避する
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131602`](weapons.json#L135256) ヴァジュラ=リラ【極】
+  - base_name: ヴァジュラ=リラ (costume: 極魔装)
+  - element=光(4) / type=杖棒(4) / rarity=SS(4) / cv=木戸衣吹
+  - max stats: HP=18720 / ATK=13910 / DEF=9620 / SPD=29 / BREAK=1980
+  - hit_counts=[8, 7, 13] (3段)  motion_speed=[3.0/3.0/1.0]  mp=605
+  - three_size=77/57/74 / initial_slot=4
+  - BD: 神雷シャクラ･ヴリトラハン (arts_id=316)
+    - description: 敵全体に超絶強力な70連ダメージ＆15秒攻撃全体化(減無)
+    - cost=8 / hit_count=70 / value=3.2 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×2.0 — 光属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - Stun Repel_Percent ×100.0 — スタンの発生を完全回避する
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131701`](weapons.json#L135470) ヴァジュラ
+  - base_name: ヴァジュラ (costume: 魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=木戸衣吹
+  - max stats: HP=9800 / ATK=5700 / DEF=4500 / SPD=29 / BREAK=950
+  - hit_counts=[6, 6, 9] (3段)  motion_speed=[3.0/3.0/1.0]  mp=220
+  - three_size=77/56/74 / initial_slot=3
+  - BD: 天雷デーヴァラージャ (arts_id=317)
+    - description: 敵全体に超強力な69連ダメージ＆一瞬だけスピード狂化
+    - cost=7 / hit_count=69 / value=2.3 / additional_value=0.0
+  - innate skills (3):
+    - Vitality_Attack Multiply ×1.8 — 残HPが多いほど攻撃力が大幅にアップ
+    - Mez Repel_Percent ×50.0 — 麻痺の発生を確率で回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131702`](weapons.json#L135646) ヴァジュラ【極】
+  - base_name: ヴァジュラ (costume: 極魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=木戸衣吹
+  - max stats: HP=12740 / ATK=7410 / DEF=5850 / SPD=29 / BREAK=1240
+  - hit_counts=[7, 6, 12] (3段)  motion_speed=[3.0/3.0/1.0]  mp=220
+  - three_size=77/56/74 / initial_slot=4
+  - BD: 天雷デーヴァラージャ (arts_id=317)
+    - description: 敵全体に超強力な69連ダメージ＆一瞬だけスピード狂化
+    - cost=7 / hit_count=69 / value=2.3 / additional_value=0.0
+  - innate skills (4):
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - Mez Repel_Percent ×100.0 — 麻痺の発生を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`131703`](weapons.json#L135841) ヴァジュラ【極弐】
+  - base_name: ヴァジュラ (costume: 極弐魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=木戸衣吹
+  - max stats: HP=16570 / ATK=9640 / DEF=7610 / SPD=32 / BREAK=1620
+  - hit_counts=[8, 7, 12] (3段)  motion_speed=[3.0/3.0/1.0]  mp=242
+  - three_size=78/56/74 / initial_slot=5
+  - BD: 天創雷ヴァジュラダーラ (arts_id=10317)
+    - description: 敵全体に超強力な69連ダメージ＆一瞬だけスピード狂化
+    - cost=7 / hit_count=69 / value=2.3 / additional_value=0.0
+  - innate skills (4):
+    - Vitality_Attack Multiply ×2.24643 — 残HPが多いほど攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - Mez Repel_Percent ×100.0 — 麻痺の発生を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`132001`](weapons.json#L136897) アンティオキア
+  - base_name: アンティオキア (costume: 魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=西明日香
+  - max stats: HP=5100 / ATK=2150 / DEF=4800 / SPD=26 / BREAK=2800
+  - hit_counts=[3, 4, 4] (3段)  motion_speed=[4.0/4.0/1.0]  mp=82
+  - three_size=72/55/70 / initial_slot=2
+  - BD: 業焔灼熱の神明裁判 (arts_id=320)
+    - description: 敵全体に強力な28連ダメージ＆敵を強制ブレイク
+    - cost=3 / hit_count=28 / value=1.8 / additional_value=0.0
+  - innate skills (2):
+    - Break_Attack Multiply ×2.0 — 自身が破損状態になると攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`132002`](weapons.json#L137054) アンティオキア【極】
+  - base_name: アンティオキア (costume: 極魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=西明日香
+  - max stats: HP=6630 / ATK=2800 / DEF=6240 / SPD=26 / BREAK=3640
+  - hit_counts=[4, 4, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=82
+  - three_size=72/55/70 / initial_slot=2
+  - BD: 業焔灼熱の神明裁判 (arts_id=320)
+    - description: 敵全体に強力な28連ダメージ＆敵を強制ブレイク
+    - cost=3 / hit_count=28 / value=1.8 / additional_value=0.0
+  - innate skills (2):
+    - Break_Attack Multiply ×2.5 — 自身が破損状態になると攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`132003`](weapons.json#L137211) アンティオキア【極弐】
+  - base_name: アンティオキア (costume: 極弐魔装)
+  - element=火(1) / type=戦斧(7) / rarity=AA(2) / cv=西明日香
+  - max stats: HP=8620 / ATK=3640 / DEF=8120 / SPD=29 / BREAK=4740
+  - hit_counts=[5, 5, 7] (3段)  motion_speed=[4.0/4.0/1.2]  mp=88
+  - three_size=72/55/70 / initial_slot=3
+  - BD: 聖邪を裁く焔獄の神託 (arts_id=10320)
+    - description: 敵全体に強力な28連ダメージ＆敵を強制ブレイク
+    - cost=3 / hit_count=28 / value=1.8 / additional_value=0.0
+  - innate skills (2):
+    - Break_Attack Multiply ×3.3 — 自身が破損状態になると攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`132101`](weapons.json#L137368) ガンバンテイン
+  - base_name: ガンバンテイン (costume: 魔装)
+  - element=水(2) / type=杖棒(4) / rarity=S(3) / cv=相良茉優
+  - max stats: HP=10000 / ATK=4400 / DEF=8800 / SPD=26 / BREAK=1600
+  - hit_counts=[3, 4, 5] (3段)  motion_speed=[3.0/3.0/1.0]  mp=220
+  - three_size=79/61/78 / initial_slot=2
+  - BD: 私が最強のプロポーズ (arts_id=321)
+    - description: 敵全体に超強力な34連ダメージ＆数秒間防御力1.3倍
+    - cost=6 / hit_count=34 / value=3.28235 / additional_value=0.0
+  - innate skills (3):
+    - BlazeAbsorb Repel_Percent ×50.0 — 勇気分解の発生を確率で回避する
+    - GuardBreak Multiply ×1.25 — 水属性の魔剣がかなりガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`132102`](weapons.json#L137544) ガンバンテイン【極】
+  - base_name: ガンバンテイン (costume: 極魔装)
+  - element=水(2) / type=杖棒(4) / rarity=S(3) / cv=相良茉優
+  - max stats: HP=13000 / ATK=5720 / DEF=11440 / SPD=26 / BREAK=2080
+  - hit_counts=[4, 4, 8] (3段)  motion_speed=[3.0/3.0/1.0]  mp=220
+  - three_size=79/61/78 / initial_slot=3
+  - BD: 私が最強のプロポーズ (arts_id=321)
+    - description: 敵全体に超強力な34連ダメージ＆数秒間防御力1.3倍
+    - cost=6 / hit_count=34 / value=3.28235 / additional_value=0.0
+  - innate skills (3):
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - GuardBreak Multiply ×1.5 — 水属性の魔剣が大幅にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`132103`](weapons.json#L137720) ガンバンテイン【極弐】
+  - base_name: ガンバンテイン (costume: 極弐魔装)
+  - element=水(2) / type=杖棒(4) / rarity=S(3) / cv=相良茉優
+  - max stats: HP=18850 / ATK=7440 / DEF=17160 / SPD=29 / BREAK=3120
+  - hit_counts=[5, 5, 8] (3段)  motion_speed=[3.0/2.8/1.2]  mp=242
+  - three_size=83/61/79 / initial_slot=4
+  - BD: 私で無敵のウェディング (arts_id=10321)
+    - description: 敵全体に超強力な34連ダメージ＆数秒間防御力1.3倍
+    - cost=6 / hit_count=34 / value=3.28235 / additional_value=0.0
+  - innate skills (3):
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - GuardBreak Multiply ×1.75 — 水属性の魔剣が絶大にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`133101`](weapons.json#L140993) セイレーン
+  - base_name: セイレーン (costume: 魔装)
+  - element=水(2) / type=騎槍(8) / rarity=AA(2) / cv=高田憂希
+  - max stats: HP=4800 / ATK=1600 / DEF=4570 / SPD=30 / BREAK=3760
+  - hit_counts=[4, 4, 4] (3段)  motion_speed=[3.0/3.0/3.0]  mp=75
+  - three_size=76/58/77 / initial_slot=2
+  - BD: テンプテーションサイレン (arts_id=331)
+    - description: 敵全体に強力な30連ダメージ＆敵が数秒だけ聞き惚れる
+    - cost=4 / hit_count=30 / value=2.15 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.1 — 水属性の魔剣の行動速度がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`133102`](weapons.json#L141150) セイレーン【極】
+  - base_name: セイレーン (costume: 極魔装)
+  - element=水(2) / type=騎槍(8) / rarity=AA(2) / cv=高田憂希
+  - max stats: HP=6240 / ATK=2080 / DEF=5950 / SPD=30 / BREAK=4890
+  - hit_counts=[5, 4, 7] (3段)  motion_speed=[3.0/3.0/3.0]  mp=75
+  - three_size=76/58/77 / initial_slot=2
+  - BD: テンプテーションサイレン (arts_id=331)
+    - description: 敵全体に強力な30連ダメージ＆敵が数秒だけ聞き惚れる
+    - cost=4 / hit_count=30 / value=2.15 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.25 — 水属性の魔剣の行動速度がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`133103`](weapons.json#L141307) セイレーン【極弐】
+  - base_name: セイレーン (costume: 極弐魔装)
+  - element=水(2) / type=騎槍(8) / rarity=AA(2) / cv=高田憂希
+  - max stats: HP=8120 / ATK=3400 / DEF=7740 / SPD=35 / BREAK=5930
+  - hit_counts=[6, 5, 7] (3段)  motion_speed=[3.0/3.0/3.0]  mp=80
+  - three_size=79/58/78 / initial_slot=3
+  - BD: 絶唱ファシネーションサイレン (arts_id=10331)
+    - description: 敵全体に強力な30連ダメージ＆敵が数秒だけ聞き惚れる
+    - cost=4 / hit_count=30 / value=2.15 / additional_value=0.0
+  - innate skills (2):
+    - Speed Multiply ×1.5 — 水属性の魔剣の行動速度が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`133201`](weapons.json#L141464) リア･ファル
+  - base_name: リア･ファル (costume: 魔装)
+  - element=光(4) / type=投擲(9) / rarity=AA(2) / cv=鬼頭明里
+  - max stats: HP=8700 / ATK=4300 / DEF=5000 / SPD=24 / BREAK=2800
+  - hit_counts=[3, 3, 5] (3段)  motion_speed=[4.0/4.0/1.0]  mp=120
+  - three_size=109/67/89 / initial_slot=2
+  - BD: 偉大なる王の選定 (arts_id=332)
+    - description: 敵全体に強力な26連ダメージ＆防御力10%UP
+    - cost=5 / hit_count=26 / value=3.17308 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.3 — 光属性の魔剣の攻撃モーションが加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`133202`](weapons.json#L141621) リア･ファル【極】
+  - base_name: リア･ファル (costume: 極魔装)
+  - element=光(4) / type=投擲(9) / rarity=AA(2) / cv=鬼頭明里
+  - max stats: HP=11310 / ATK=5590 / DEF=6500 / SPD=24 / BREAK=3640
+  - hit_counts=[4, 3, 8] (3段)  motion_speed=[4.0/4.0/1.0]  mp=120
+  - three_size=109/67/89 / initial_slot=3
+  - BD: 偉大なる王の選定 (arts_id=332)
+    - description: 敵全体に強力な26連ダメージ＆防御力10%UP
+    - cost=5 / hit_count=26 / value=3.17308 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.5 — 光属性の魔剣の攻撃モーションがかなり加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`133203`](weapons.json#L141778) リア･ファル【極弐】
+  - base_name: リア･ファル (costume: 極弐魔装)
+  - element=光(4) / type=投擲(9) / rarity=AA(2) / cv=鬼頭明里
+  - max stats: HP=14710 / ATK=6500 / DEF=8450 / SPD=27 / BREAK=4040
+  - hit_counts=[5, 4, 8] (3段)  motion_speed=[4.0/4.0/2.0]  mp=135
+  - three_size=111/67/91 / initial_slot=4
+  - BD: 絢爛不抜の戴冠石 (arts_id=10332)
+    - description: 敵全体に強力な26連ダメージ＆防御力15%UP
+    - cost=5 / hit_count=26 / value=3.17308 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×2.0 — 光属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`134101`](weapons.json#L143610) ペニテンテス
+  - base_name: ペニテンテス (costume: 魔装)
+  - element=水(2) / type=大鎌(12) / rarity=AA(2) / cv=木野日菜
+  - max stats: HP=5000 / ATK=2860 / DEF=6700 / SPD=22 / BREAK=440
+  - hit_counts=[5, 5, 10] (3段)  motion_speed=[2.0/2.0/1.0]  mp=90
+  - three_size=76/59/76 / initial_slot=2
+  - BD: フリージングコンフェション (arts_id=341)
+    - description: 敵全体に強力な28連ダメージ＆wave中、防御力20%UP
+    - cost=4 / hit_count=28 / value=2.30357 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.25 — 全属性の魔剣の防御力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`134102`](weapons.json#L143767) ペニテンテス【極】
+  - base_name: ペニテンテス (costume: 極魔装)
+  - element=水(2) / type=大鎌(12) / rarity=AA(2) / cv=木野日菜
+  - max stats: HP=6500 / ATK=3720 / DEF=8710 / SPD=22 / BREAK=580
+  - hit_counts=[6, 5, 13] (3段)  motion_speed=[2.0/2.0/1.0]  mp=90
+  - three_size=76/59/76 / initial_slot=3
+  - BD: フリージングコンフェション (arts_id=341)
+    - description: 敵全体に強力な28連ダメージ＆wave中、防御力20%UP
+    - cost=4 / hit_count=28 / value=2.30357 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.5 — 全属性の魔剣の防御力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`134103`](weapons.json#L143924) ペニテンテス【極弐】
+  - base_name: ペニテンテス (costume: 極弐魔装)
+  - element=水(2) / type=大鎌(12) / rarity=AA(2) / cv=木野日菜
+  - max stats: HP=8450 / ATK=4840 / DEF=11330 / SPD=24 / BREAK=760
+  - hit_counts=[7, 6, 13] (3段)  motion_speed=[3.0/2.2/1.2]  mp=100
+  - three_size=76/59/77 / initial_slot=4
+  - BD: ブリザードリベレーション (arts_id=10341)
+    - description: 敵全体に強力な28連ダメージ＆wave中、防御力20%UP
+    - cost=4 / hit_count=28 / value=2.30357 / additional_value=0.0
+  - innate skills (2):
+    - Defense Multiply ×1.75 — 全属性の魔剣の防御力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`134601`](weapons.json#L145156) アシュリー
+  - base_name: アシュリー (costume: 魔装)
+  - element=水(2) / type=戦斧(7) / rarity=S(3) / cv=優木かな
+  - max stats: HP=10300 / ATK=4700 / DEF=5500 / SPD=25 / BREAK=2600
+  - hit_counts=[4, 4, 7] (3段)  motion_speed=[4.0/4.0/2.0]  mp=250
+  - three_size=67/49/62 / initial_slot=2
+  - BD: アンニュイブレイカー (arts_id=346)
+    - description: 敵全体に超強力な39連ダメージ＆10秒だけ攻撃全体化
+    - cost=5 / hit_count=39 / value=2.53846 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 水属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`134602`](weapons.json#L145313) アシュリー【極】
+  - base_name: アシュリー (costume: 極魔装)
+  - element=水(2) / type=戦斧(7) / rarity=S(3) / cv=優木かな
+  - max stats: HP=13390 / ATK=6110 / DEF=7150 / SPD=25 / BREAK=3380
+  - hit_counts=[5, 4, 10] (3段)  motion_speed=[4.0/4.0/2.0]  mp=250
+  - three_size=67/49/62 / initial_slot=3
+  - BD: アンニュイブレイカー (arts_id=346)
+    - description: 敵全体に超強力な39連ダメージ＆10秒だけ攻撃全体化
+    - cost=5 / hit_count=39 / value=2.53846 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.75 — 水属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`134603`](weapons.json#L145470) アシュリー【極弐】
+  - base_name: アシュリー (costume: 極弐魔装)
+  - element=水(2) / type=戦斧(7) / rarity=S(3) / cv=優木かな
+  - max stats: HP=16070 / ATK=7950 / DEF=8580 / SPD=28 / BREAK=4400
+  - hit_counts=[6, 5, 10] (3段)  motion_speed=[4.5/4.5/1.7]  mp=258
+  - three_size=67/49/62 / initial_slot=4
+  - BD: アンニュイヴァンダリスト (arts_id=10346)
+    - description: 敵全体に超強力な39連ダメージ＆10秒だけ攻撃全体化
+    - cost=5 / hit_count=39 / value=2.53846 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.75 — 水属性の魔剣の攻撃力が絶大にアップ
+    - SapphireDrop Multiply ×1.5 — 自分の獲得するサファイア量が少し増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`136201`](weapons.json#L152154) ヴァルプルギス=フレア
+  - base_name: ヴァルプルギス=フレア (costume: 魔装)
+  - element=火(1) / type=杖棒(4) / rarity=SS(4) / cv=村川梨衣
+  - max stats: HP=12400 / ATK=12100 / DEF=5600 / SPD=22 / BREAK=1200
+  - hit_counts=[8, 8, 12] (3段)  motion_speed=[2.0/2.0/1.0]  mp=570
+  - three_size=67/53/71 / initial_slot=3
+  - BD: 永久幻想と魔女の夜 (arts_id=362)
+    - description: 敵全体に超絶強力な51連ダメージ＆数秒間攻撃力1.5倍
+    - cost=5 / hit_count=51 / value=2.6 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×1.5 — 火属性の魔剣の攻撃モーションがかなり加速
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - Vitality_Speed Multiply ×1.8 — 残HPが多いほどスピードが大幅にアップ
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`136202`](weapons.json#L152368) ヴァルプルギス=フレア【極】
+  - base_name: ヴァルプルギス=フレア (costume: 極魔装)
+  - element=火(1) / type=杖棒(4) / rarity=SS(4) / cv=村川梨衣
+  - max stats: HP=16120 / ATK=15730 / DEF=7280 / SPD=22 / BREAK=1560
+  - hit_counts=[9, 8, 15] (3段)  motion_speed=[2.0/2.0/1.0]  mp=570
+  - three_size=67/53/71 / initial_slot=4
+  - BD: 永久幻想と魔女の夜 (arts_id=362)
+    - description: 敵全体に超絶強力な51連ダメージ＆数秒間攻撃力1.5倍
+    - cost=5 / hit_count=51 / value=2.6 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.0 — 火属性の魔剣の攻撃モーションが大幅に加速
+    - Vitality_Attack Multiply ×2.55 — 残HPが多いほど攻撃力が超絶大にアップ
+    - Vitality_Speed Multiply ×2.25 — 残HPが多いほどスピードが絶大にアップ
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`136401`](weapons.json#L153044) ミストルテイン=キラ
+  - base_name: ミストルテイン=キラ (costume: 魔装)
+  - element=風(3) / type=騎槍(8) / rarity=SS(4) / cv=ささきのぞみ
+  - max stats: HP=9500 / ATK=8600 / DEF=12000 / SPD=22 / BREAK=3150
+  - hit_counts=[5, 5, 9] (3段)  motion_speed=[3.0/3.0/2.0]  mp=420
+  - three_size=73/55/75 / initial_slot=3
+  - BD: ペインレスパーティドレス (arts_id=364)
+    - description: 敵全体に超絶強力な40連ダメージ＆15秒攻撃全体化(減無)
+    - cost=7 / hit_count=40 / value=4.55 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.74232 — 風属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - DamageLimitBreak Addition +2000000000.0 — 風属性の魔剣のダメージ上限が20億アップ
+    - Wave_Heal Multiply ×0.1 — Wave経過ごとに風属性の魔剣のHPが自動回復する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`136402`](weapons.json#L153239) ミストルテイン=キラ【極】
+  - base_name: ミストルテイン=キラ (costume: 極魔装)
+  - element=風(3) / type=騎槍(8) / rarity=SS(4) / cv=ささきのぞみ
+  - max stats: HP=12350 / ATK=11180 / DEF=15600 / SPD=22 / BREAK=4100
+  - hit_counts=[6, 5, 12] (3段)  motion_speed=[3.0/3.0/2.0]  mp=420
+  - three_size=73/55/75 / initial_slot=4
+  - BD: ペインレスパーティドレス (arts_id=364)
+    - description: 敵全体に超絶強力な40連ダメージ＆15秒攻撃全体化(減無)
+    - cost=7 / hit_count=40 / value=4.55 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×2.0 — 風属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - DamageLimitBreak Addition +2000000000.0 — 風属性の魔剣のダメージ上限が20億アップ
+    - Wave_Heal Multiply ×0.1 — Wave経過ごとに風属性の魔剣のHPが自動回復する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`136601`](weapons.json#L153867) 酉王アメノウズメ
+  - base_name: 酉王アメノウズメ (costume: 魔装)
+  - element=風(3) / type=騎槍(8) / rarity=S(3) / cv=永野愛理
+  - max stats: HP=5550 / ATK=4340 / DEF=9870 / SPD=41 / BREAK=960
+  - hit_counts=[6, 3, 6] (3段)  motion_speed=[2.0/3.0/1.0]  mp=217
+  - three_size=こけこっこーーーー♪♪ / initial_slot=3
+  - BD: 天岩戸で大騒ぎ (arts_id=366)
+    - description: 敵全体に超強力な31連ダメージ＆スピード50%UP
+    - cost=3 / hit_count=31 / value=1.8 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.5 — 風属性の魔剣の攻撃モーションがかなり加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`136602`](weapons.json#L154024) 酉王アメノウズメ【極】
+  - base_name: 酉王アメノウズメ (costume: 極魔装)
+  - element=風(3) / type=騎槍(8) / rarity=S(3) / cv=永野愛理
+  - max stats: HP=7220 / ATK=5650 / DEF=12840 / SPD=41 / BREAK=1250
+  - hit_counts=[7, 3, 9] (3段)  motion_speed=[2.0/3.0/1.0]  mp=217
+  - three_size=こけこっこーーーー♪♪ / initial_slot=4
+  - BD: 天岩戸で大騒ぎ (arts_id=366)
+    - description: 敵全体に超強力な31連ダメージ＆スピード50%UP
+    - cost=3 / hit_count=31 / value=1.8 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×2.0 — 風属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`137101`](weapons.json#L154671) トライデント=メルト
+  - base_name: トライデント=メルト (costume: 魔装)
+  - element=水(2) / type=魔典(11) / rarity=SS(4) / cv=石原夏織
+  - max stats: HP=14550 / ATK=17900 / DEF=9500 / SPD=33 / BREAK=780
+  - hit_counts=[3, 3, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=380
+  - three_size=71/56/71 / initial_slot=3
+  - BD: 海覇神壊ポセイドン (arts_id=371)
+    - description: 敵全体に超絶強力な60連ダメージ＆数秒間攻撃力1.5倍
+    - cost=7 / hit_count=60 / value=3.1 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.74232 — 全属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - SapphireDrop Multiply ×1.5 — 味方の獲得するサファイアの量が少し増加
+    - MotionSpeed Multiply ×2.0 — 魔典の魔剣の攻撃モーションが2倍に加速
+    - DamageLimitBreak Addition +2000000000.0 — 魔典のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`137102`](weapons.json#L154885) トライデント=メルト【極】
+  - base_name: トライデント=メルト (costume: 極魔装)
+  - element=水(2) / type=魔典(11) / rarity=SS(4) / cv=石原夏織
+  - max stats: HP=18920 / ATK=23270 / DEF=12350 / SPD=33 / BREAK=1020
+  - hit_counts=[4, 3, 9] (3段)  motion_speed=[4.0/4.0/1.0]  mp=380
+  - three_size=71/56/71 / initial_slot=4
+  - BD: 海覇神壊ポセイドン (arts_id=371)
+    - description: 敵全体に超絶強力な60連ダメージ＆数秒間攻撃力1.5倍
+    - cost=7 / hit_count=60 / value=3.1 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×2.0 — 全属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - SapphireDrop Multiply ×2.0 — 味方の獲得するサファイアの量がかなり増加
+    - MotionSpeed Multiply ×2.0 — 魔典の魔剣の攻撃モーションが2倍に加速
+    - DamageLimitBreak Addition +2000000000.0 — 魔典のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`137801`](weapons.json#L157649) モーニングスター
+  - base_name: モーニングスター (costume: 魔装)
+  - element=光(4) / type=杖棒(4) / rarity=A(1) / cv=伊達朱里紗
+  - max stats: HP=2400 / ATK=950 / DEF=1100 / SPD=27 / BREAK=300
+  - hit_counts=[2, 5, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=80
+  - three_size=62/56/63 / initial_slot=1
+  - BD: プラクティスロード (arts_id=378)
+    - description: 敵全体に15連ダメージ
+    - cost=2 / hit_count=15 / value=1.37 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.05 — 光属性の魔剣の攻撃力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`137802`](weapons.json#L157793) モーニングスター【極】
+  - base_name: モーニングスター (costume: 極魔装)
+  - element=光(4) / type=杖棒(4) / rarity=A(1) / cv=伊達朱里紗
+  - max stats: HP=3120 / ATK=1240 / DEF=1430 / SPD=27 / BREAK=390
+  - hit_counts=[3, 5, 10] (3段)  motion_speed=[4.0/4.0/1.0]  mp=80
+  - three_size=62/56/63 / initial_slot=1
+  - BD: プラクティスロード (arts_id=378)
+    - description: 敵全体に15連ダメージ
+    - cost=2 / hit_count=15 / value=1.37 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.05 — 光属性の魔剣の攻撃力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`137803`](weapons.json#L157937) モーニングスター【極弐】
+  - base_name: モーニングスター (costume: 極弐魔装)
+  - element=光(4) / type=杖棒(4) / rarity=A(1) / cv=伊達朱里紗
+  - max stats: HP=4060 / ATK=3100 / DEF=1860 / SPD=30 / BREAK=780
+  - hit_counts=[4, 6, 10] (3段)  motion_speed=[4.0/4.0/1.0]  mp=84
+  - three_size=62/56/63 / initial_slot=3
+  - BD: セイントロードプラクティス (arts_id=10378)
+    - description: 敵全体に強力な15連ダメージ＆数秒攻撃力1.2倍
+    - cost=2 / hit_count=15 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.1 — 光属性の魔剣の攻撃力がアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`137901`](weapons.json#L158094) ダークオブダーク
+  - base_name: ダークオブダーク (costume: 魔装)
+  - element=闇(5) / type=投擲(9) / rarity=A(1) / cv=森永千才
+  - max stats: HP=3500 / ATK=2000 / DEF=1000 / SPD=18 / BREAK=300
+  - hit_counts=[1, 2, 3] (3段)  motion_speed=[4.0/4.0/1.0]  mp=122
+  - three_size=78/55/78 / initial_slot=1
+  - BD: コールオブダークネス (arts_id=379)
+    - description: 敵全体に6連ダメージ＆10秒スピード20%UP
+    - cost=4 / hit_count=6 / value=7.16667 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.15 — 闇属性の魔剣の攻撃モーションが少し加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`137902`](weapons.json#L158251) ダークオブダーク【極】
+  - base_name: ダークオブダーク (costume: 極魔装)
+  - element=闇(5) / type=投擲(9) / rarity=A(1) / cv=森永千才
+  - max stats: HP=4550 / ATK=2600 / DEF=1300 / SPD=18 / BREAK=390
+  - hit_counts=[2, 2, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=122
+  - three_size=78/55/78 / initial_slot=1
+  - BD: コールオブダークネス (arts_id=379)
+    - description: 敵全体に6連ダメージ＆10秒スピード20%UP
+    - cost=4 / hit_count=6 / value=7.16667 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.15 — 闇属性の魔剣の攻撃モーションが少し加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`137903`](weapons.json#L158408) ダークオブダーク【極弐】
+  - base_name: ダークオブダーク (costume: 極弐魔装)
+  - element=闇(5) / type=投擲(9) / rarity=A(1) / cv=森永千才
+  - max stats: HP=5920 / ATK=4680 / DEF=1690 / SPD=21 / BREAK=510
+  - hit_counts=[3, 3, 6] (3段)  motion_speed=[3.0/4.0/1.2]  mp=136
+  - three_size=78/55/78 / initial_slot=3
+  - BD: フォーリントゥザダークネス (arts_id=10379)
+    - description: 敵全体に強力な6連ダメージ＆10秒スピード20%UP
+    - cost=4 / hit_count=6 / value=10.17 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.3 — 闇属性の魔剣の攻撃モーションが加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`138301`](weapons.json#L159838) ケツアルコアトル
+  - base_name: ケツアルコアトル (costume: 魔装)
+  - element=風(3) / type=大剣(2) / rarity=S(3) / cv=近藤玲奈
+  - max stats: HP=8100 / ATK=5200 / DEF=7400 / SPD=38 / BREAK=1020
+  - hit_counts=[3, 6, 8] (3段)  motion_speed=[1.5/1.5/2.2]  mp=175
+  - three_size=62/47/63 / initial_slot=2
+  - BD: マジカルブレイク★ゴートゥヘル (arts_id=383)
+    - description: 敵全体に超強力な51連ダメージ＆20秒ブレイク力2倍
+    - cost=4 / hit_count=51 / value=1.51765 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 風属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`138302`](weapons.json#L159995) ケツアルコアトル【極】
+  - base_name: ケツアルコアトル (costume: 極魔装)
+  - element=風(3) / type=大剣(2) / rarity=S(3) / cv=近藤玲奈
+  - max stats: HP=10530 / ATK=6760 / DEF=9620 / SPD=38 / BREAK=1330
+  - hit_counts=[4, 6, 11] (3段)  motion_speed=[1.5/1.5/2.2]  mp=175
+  - three_size=62/47/63 / initial_slot=3
+  - BD: マジカルブレイク★ゴートゥヘル (arts_id=383)
+    - description: 敵全体に超強力な51連ダメージ＆20秒ブレイク力2倍
+    - cost=4 / hit_count=51 / value=1.51765 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.75 — 風属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`138801`](weapons.json#L161730) ルビカンテ
+  - base_name: ルビカンテ (costume: 魔装)
+  - element=火(1) / type=大剣(2) / rarity=S(3) / cv=青木瑠璃子
+  - max stats: HP=11000 / ATK=4800 / DEF=5100 / SPD=25 / BREAK=1800
+  - hit_counts=[2, 3, 7] (3段)  motion_speed=[2.5/2.0/1.2]  mp=160
+  - three_size=97/62/81 / initial_slot=2
+  - BD: 狂える赫きファンローグ (arts_id=388)
+    - description: 敵全体に超強力な42連ダメージ＆数秒間攻撃力1.5倍
+    - cost=5 / hit_count=42 / value=2.35714 / additional_value=0.0
+  - innate skills (2):
+    - RemHP_Attack Multiply ×1.8 — 残HPが少ないほど攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`138802`](weapons.json#L161887) ルビカンテ【極】
+  - base_name: ルビカンテ (costume: 極魔装)
+  - element=火(1) / type=大剣(2) / rarity=S(3) / cv=青木瑠璃子
+  - max stats: HP=14300 / ATK=6240 / DEF=6630 / SPD=25 / BREAK=2340
+  - hit_counts=[3, 3, 10] (3段)  motion_speed=[2.5/2.0/1.2]  mp=160
+  - three_size=97/62/81 / initial_slot=3
+  - BD: 狂える赫きファンローグ (arts_id=388)
+    - description: 敵全体に超強力な42連ダメージ＆数秒間攻撃力1.5倍
+    - cost=5 / hit_count=42 / value=2.35714 / additional_value=0.0
+  - innate skills (2):
+    - RemHP_Attack Multiply ×2.25 — 残HPが少ないほど攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`138803`](weapons.json#L162044) ルビカンテ【極弐】
+  - base_name: ルビカンテ (costume: 極弐魔装)
+  - element=火(1) / type=大剣(2) / rarity=S(3) / cv=青木瑠璃子
+  - max stats: HP=18590 / ATK=8120 / DEF=8620 / SPD=28 / BREAK=3050
+  - hit_counts=[4, 4, 10] (3段)  motion_speed=[2.5/2.0/1.2]  mp=176
+  - three_size=98/61/82 / initial_slot=4
+  - BD: 狂気白熱ソロファンクラブ (arts_id=10388)
+    - description: 敵全体に超強力な42連ダメージ＆数秒間攻撃力1.5倍
+    - cost=5 / hit_count=42 / value=2.35714 / additional_value=0.0
+  - innate skills (3):
+    - RemHP_Attack Multiply ×2.25 — 残HPが少ないほど攻撃力が絶大にアップ
+    - MotionSpeed Multiply ×1.5 — 火属性の魔剣の攻撃モーションがかなり加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`138901`](weapons.json#L162220) カルンウェナン
+  - base_name: カルンウェナン (costume: 魔装)
+  - element=水(2) / type=長剣(1) / rarity=S(3) / cv=浜崎奈々
+  - max stats: HP=7600 / ATK=4800 / DEF=4150 / SPD=26 / BREAK=800
+  - hit_counts=[6, 8, 10] (3段)  motion_speed=[3.0/3.0/3.0]  mp=210
+  - three_size=81/61/80 / initial_slot=1
+  - BD: オールオブソード (arts_id=389)
+    - description: 敵全体に超強力な39連ダメージ＆1waveヒット数が+3
+    - cost=6 / hit_count=39 / value=2.86 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.25 — 水属性の魔剣がかなりガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`138902`](weapons.json#L162377) カルンウェナン【極】
+  - base_name: カルンウェナン (costume: 極魔装)
+  - element=水(2) / type=長剣(1) / rarity=S(3) / cv=浜崎奈々
+  - max stats: HP=9880 / ATK=6240 / DEF=5400 / SPD=26 / BREAK=1040
+  - hit_counts=[7, 8, 13] (3段)  motion_speed=[3.0/3.0/3.0]  mp=210
+  - three_size=81/61/80 / initial_slot=2
+  - BD: オールオブソード (arts_id=389)
+    - description: 敵全体に超強力な39連ダメージ＆1waveヒット数が+3
+    - cost=6 / hit_count=39 / value=2.86 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.5 — 水属性の魔剣が大幅にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`138903`](weapons.json#L162534) カルンウェナン【極弐】
+  - base_name: カルンウェナン (costume: 極弐魔装)
+  - element=水(2) / type=長剣(1) / rarity=S(3) / cv=浜崎奈々
+  - max stats: HP=12850 / ATK=8120 / DEF=7020 / SPD=29 / BREAK=1880
+  - hit_counts=[8, 9, 13] (3段)  motion_speed=[2.5/2.5/2.5]  mp=230
+  - three_size=81/61/80 / initial_slot=3
+  - BD: オールラウンドオブソード (arts_id=10389)
+    - description: 敵全体に超強力な39連ダメージ＆1waveヒット数が+3
+    - cost=6 / hit_count=39 / value=2.86 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.75 — 水属性の魔剣が絶大にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`139301`](weapons.json#L163200) 陽菜さま×ピーチ
+  - base_name: 陽菜さま×ピーチ (costume: 魔装)
+  - element=火(1) / type=杖棒(4) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=8400 / ATK=6060 / DEF=6500 / SPD=33 / BREAK=1313
+  - hit_counts=[3, 3, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=138
+  - three_size=72/54/72 / initial_slot=1
+  - BD: 恋愛至上主義主張 (arts_id=393)
+    - description: 敵全体に超強力な33連ダメージ＆15秒攻撃全体化
+    - cost=4 / hit_count=33 / value=2.2 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 火属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`139302`](weapons.json#L163357) 陽菜さま×ピーチ【極】
+  - base_name: 陽菜さま×ピーチ (costume: 極魔装)
+  - element=火(1) / type=杖棒(4) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=10920 / ATK=7880 / DEF=8450 / SPD=33 / BREAK=1710
+  - hit_counts=[4, 3, 10] (3段)  motion_speed=[4.0/4.0/1.0]  mp=138
+  - three_size=72/54/72 / initial_slot=2
+  - BD: 恋愛至上主義主張 (arts_id=393)
+    - description: 敵全体に超強力な33連ダメージ＆15秒攻撃全体化
+    - cost=4 / hit_count=33 / value=2.2 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.75 — 火属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`139303`](weapons.json#L163514) 陽菜さま×ピーチ【極弐】
+  - base_name: 陽菜さま×ピーチ (costume: 極弐魔装)
+  - element=火(1) / type=杖棒(4) / rarity=S(3) / cv=伊藤美来
+  - max stats: HP=14200 / ATK=9250 / DEF=10090 / SPD=36 / BREAK=2230
+  - hit_counts=[5, 4, 10] (3段)  motion_speed=[3.0/2.2/1.5]  mp=149
+  - three_size=74/54/73 / initial_slot=3
+  - BD: 恋愛魔法桃雛祭 (arts_id=10393)
+    - description: 敵全体に超強力な33連ダメージ＆15秒攻撃全体化
+    - cost=4 / hit_count=33 / value=2.2 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.75 — 火属性の魔剣の攻撃力が絶大にアップ
+    - BlazeAbsorb Repel_Percent ×100.0 — 勇気分解の発生を完全回避する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`140601`](weapons.json#L168181) リズモアの蒼い本
+  - base_name: リズモアの蒼い本 (costume: 魔装)
+  - element=水(2) / type=魔典(11) / rarity=S(3) / cv=木戸衣吹
+  - max stats: HP=9600 / ATK=5400 / DEF=6150 / SPD=25 / BREAK=3300
+  - hit_counts=[5, 2, 5] (3段)  motion_speed=[3.0/3.0/2.0]  mp=250
+  - three_size=87/57/84 / initial_slot=2
+  - BD: #フィボナッチハウリング (arts_id=406)
+    - description: 敵全体に超強力な40連ダメージ＆10秒間サファイア量UP
+    - cost=6 / hit_count=40 / value=2.7 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.5 — 水属性の魔剣の攻撃モーションがかなり加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`140602`](weapons.json#L168338) リズモアの蒼い本【極】
+  - base_name: リズモアの蒼い本 (costume: 極魔装)
+  - element=水(2) / type=魔典(11) / rarity=S(3) / cv=木戸衣吹
+  - max stats: HP=12480 / ATK=7020 / DEF=8000 / SPD=25 / BREAK=4290
+  - hit_counts=[6, 2, 8] (3段)  motion_speed=[3.0/3.0/2.0]  mp=250
+  - three_size=87/57/84 / initial_slot=3
+  - BD: #フィボナッチハウリング (arts_id=406)
+    - description: 敵全体に超強力な40連ダメージ＆10秒間サファイア量UP
+    - cost=6 / hit_count=40 / value=2.7 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×2.0 — 水属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`140603`](weapons.json#L168495) リズモアの蒼い本【極弐】
+  - base_name: リズモアの蒼い本 (costume: 極弐魔装)
+  - element=水(2) / type=魔典(11) / rarity=S(3) / cv=木戸衣吹
+  - max stats: HP=16230 / ATK=9130 / DEF=10400 / SPD=35 / BREAK=5580
+  - hit_counts=[7, 3, 8] (3段)  motion_speed=[3.5/3.5/1.8]  mp=280
+  - three_size=88/57/85 / initial_slot=4
+  - BD: ファイレゾ･ライブストリーム (arts_id=10406)
+    - description: 敵全体に超強力な40連ダメージ＆10秒間サファイア量UP
+    - cost=6 / hit_count=40 / value=2.7 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×2.33 — 水属性の魔剣の攻撃モーションが絶大に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`140901`](weapons.json#L169480) 水遁風魔手裏剣
+  - base_name: 水遁風魔手裏剣 (costume: 魔装)
+  - element=水(2) / type=投擲(9) / rarity=AA(2) / cv=小澤亜李
+  - max stats: HP=4100 / ATK=1000 / DEF=3700 / SPD=30 / BREAK=1250
+  - hit_counts=[7, 5, 12] (3段)  motion_speed=[4.0/4.0/1.0]  mp=69
+  - three_size=72/55/71 / initial_slot=2
+  - BD: 恋のブレイズドライブRemix (arts_id=409)
+    - description: 敵全体に強力な16連ダメージ＆敵を強制ブレイク
+    - cost=4 / hit_count=16 / value=4.03125 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.1 — 水属性の魔剣がガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`140902`](weapons.json#L169637) 水遁風魔手裏剣【極】
+  - base_name: 水遁風魔手裏剣 (costume: 極魔装)
+  - element=水(2) / type=投擲(9) / rarity=AA(2) / cv=小澤亜李
+  - max stats: HP=5330 / ATK=1300 / DEF=4810 / SPD=30 / BREAK=1630
+  - hit_counts=[8, 5, 15] (3段)  motion_speed=[4.0/4.0/1.0]  mp=69
+  - three_size=72/55/71 / initial_slot=2
+  - BD: 恋のブレイズドライブRemix (arts_id=409)
+    - description: 敵全体に強力な16連ダメージ＆敵を強制ブレイク
+    - cost=4 / hit_count=16 / value=4.03125 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.25 — 水属性の魔剣がかなりガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`140903`](weapons.json#L169794) 水遁風魔手裏剣【極弐】
+  - base_name: 水遁風魔手裏剣 (costume: 極弐魔装)
+  - element=水(2) / type=投擲(9) / rarity=AA(2) / cv=小澤亜李
+  - max stats: HP=6550 / ATK=1600 / DEF=6000 / SPD=33 / BREAK=2030
+  - hit_counts=[9, 6, 15] (3段)  motion_speed=[3.0/3.0/1.2]  mp=78
+  - three_size=72/55/71 / initial_slot=3
+  - BD: 恋のブレイズドライブLive Arrange!! (arts_id=10409)
+    - description: 敵全体に強力な16連ダメージ＆敵を強制ブレイク
+    - cost=3 / hit_count=16 / value=3.0 / additional_value=0.0
+  - innate skills (2):
+    - GuardBreak Multiply ×1.5 — 水属性の魔剣が大幅にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`141001`](weapons.json#L169951) 波斬祢々切丸
+  - base_name: 波斬祢々切丸 (costume: 魔装)
+  - element=光(4) / type=太刀(3) / rarity=AA(2) / cv=菅谷弥生
+  - max stats: HP=7300 / ATK=3430 / DEF=2480 / SPD=29 / BREAK=480
+  - hit_counts=[2, 4, 6] (3段)  motion_speed=[4.0/4.0/1.0]  mp=92
+  - three_size=92/60/87 / initial_slot=2
+  - BD: 超絶ウルトラミラクルなやつ (arts_id=410)
+    - description: 敵全体に超強力な45連ダメージ＆防御力10%UP
+    - cost=5 / hit_count=45 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - JustGuard_Sapphire Multiply ×3.0 — ジャストガード時のサファイア量が少し増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`141002`](weapons.json#L170108) 波斬祢々切丸【極】
+  - base_name: 波斬祢々切丸 (costume: 極魔装)
+  - element=光(4) / type=太刀(3) / rarity=AA(2) / cv=菅谷弥生
+  - max stats: HP=9490 / ATK=4460 / DEF=3230 / SPD=29 / BREAK=630
+  - hit_counts=[3, 4, 9] (3段)  motion_speed=[4.0/4.0/1.0]  mp=92
+  - three_size=92/60/87 / initial_slot=3
+  - BD: 超絶ウルトラミラクルなやつ (arts_id=410)
+    - description: 敵全体に超強力な45連ダメージ＆防御力10%UP
+    - cost=5 / hit_count=45 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - JustGuard_Sapphire Multiply ×4.0 — ジャストガード時のサファイアの量がかなり増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`141003`](weapons.json#L170265) 波斬祢々切丸【極弐】
+  - base_name: 波斬祢々切丸 (costume: 極弐魔装)
+  - element=光(4) / type=太刀(3) / rarity=AA(2) / cv=菅谷弥生
+  - max stats: HP=11090 / ATK=6570 / DEF=4430 / SPD=33 / BREAK=780
+  - hit_counts=[4, 5, 9] (3段)  motion_speed=[4.0/2.7/1.1]  mp=105
+  - three_size=92/60/87 / initial_slot=4
+  - BD: 超絶ハイパーアルティメットなやつ (arts_id=10410)
+    - description: 敵全体に超強力な45連ダメージ＆防御力20%UP
+    - cost=5 / hit_count=45 / value=2.0 / additional_value=0.0
+  - innate skills (2):
+    - JustGuard_Sapphire Multiply ×6.0 — ジャストガード時のサファイアの量が大幅に増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`142701`](weapons.json#L177529) レヴァンテイン=トリガー
+  - base_name: レヴァンテイン=トリガー (costume: 魔装)
+  - element=火(1) / type=連弩(6) / rarity=SS(4) / cv=綾瀬有
+  - max stats: HP=14600 / ATK=21400 / DEF=6500 / SPD=26 / BREAK=2650
+  - hit_counts=[3, 5, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=350
+  - three_size=82/53/77 / initial_slot=3
+  - BD: 神を斬獲せし焔 (arts_id=427)
+    - description: 敵全体に超絶強力な61連ダメージ＆30秒ﾓｰｼｮﾝ30%高速化
+    - cost=6 / hit_count=61 / value=2.56 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.74232 — 火属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Mez Repel_Percent ×50.0 — 火属性の魔剣が麻痺を確率で回避する
+    - BlazeGauge Addition +200.0 — バトル開始時にブレイズゲージが上昇する(2ゲージ)
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`142702`](weapons.json#L177743) レヴァンテイン=トリガー【極】
+  - base_name: レヴァンテイン=トリガー (costume: 極魔装)
+  - element=火(1) / type=連弩(6) / rarity=SS(4) / cv=綾瀬有
+  - max stats: HP=18980 / ATK=27820 / DEF=8450 / SPD=26 / BREAK=3450
+  - hit_counts=[4, 5, 10] (3段)  motion_speed=[4.0/4.0/1.0]  mp=350
+  - three_size=82/53/77 / initial_slot=4
+  - BD: 神を斬獲せし焔 (arts_id=427)
+    - description: 敵全体に超絶強力な61連ダメージ＆30秒ﾓｰｼｮﾝ30%高速化
+    - cost=6 / hit_count=61 / value=2.56 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×2.0 — 火属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - Mez Repel_Percent ×100.0 — 火属性の魔剣が麻痺を完全回避する
+    - BlazeGauge Addition +200.0 — バトル開始時にブレイズゲージが上昇する(2ゲージ)
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`143201`](weapons.json#L179793) 狗王ナナツサヤ
+  - base_name: 狗王ナナツサヤ (costume: 魔装)
+  - element=水(2) / type=大剣(2) / rarity=S(3) / cv=駒形友梨
+  - max stats: HP=9600 / ATK=4500 / DEF=4200 / SPD=45 / BREAK=310
+  - hit_counts=[7, 7, 7] (3段)  motion_speed=[4.0/4.0/2.0]  mp=180
+  - three_size=68/55/70 / initial_slot=2
+  - BD: 弐拾と参つの式神演舞 (arts_id=432)
+    - description: 敵全体に超強力な38連ダメージ＆10秒間サファイア量UP
+    - cost=7 / hit_count=38 / value=3.31579 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.25 — 水属性の魔剣の攻撃力がかなりアップ
+    - MotionSpeed Multiply ×1.5 — 水属性の魔剣の攻撃モーションがかなり加速
+    - GuardBreak Multiply ×1.25 — 水属性の魔剣がかなりガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`143202`](weapons.json#L179988) 狗王ナナツサヤ【極】
+  - base_name: 狗王ナナツサヤ (costume: 極魔装)
+  - element=水(2) / type=大剣(2) / rarity=S(3) / cv=駒形友梨
+  - max stats: HP=12480 / ATK=5850 / DEF=5460 / SPD=45 / BREAK=410
+  - hit_counts=[8, 7, 10] (3段)  motion_speed=[4.0/4.0/2.0]  mp=180
+  - three_size=68/55/70 / initial_slot=3
+  - BD: 弐拾と参つの式神演舞 (arts_id=432)
+    - description: 敵全体に超強力な38連ダメージ＆10秒間サファイア量UP
+    - cost=7 / hit_count=38 / value=3.31579 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.5 — 水属性の魔剣の攻撃力が大幅にアップ
+    - MotionSpeed Multiply ×2.0 — 水属性の魔剣の攻撃モーションが大幅に加速
+    - GuardBreak Multiply ×1.5 — 水属性の魔剣が大幅にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`143203`](weapons.json#L180183) 狗王ナナツサヤ【極弐】
+  - base_name: 狗王ナナツサヤ (costume: 極弐魔装)
+  - element=水(2) / type=大剣(2) / rarity=S(3) / cv=駒形友梨
+  - max stats: HP=16230 / ATK=7610 / DEF=7100 / SPD=48 / BREAK=540
+  - hit_counts=[9, 8, 10] (3段)  motion_speed=[3.7/3.7/2.0]  mp=198
+  - three_size=69/55/70 / initial_slot=4
+  - BD: 七支剣舞･神狗王 (arts_id=10432)
+    - description: 敵全体に超強力な38連ダメージ＆10秒間サファイア量UP
+    - cost=7 / hit_count=38 / value=3.31579 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.75 — 水属性の魔剣の攻撃力が絶大にアップ
+    - MotionSpeed Multiply ×2.0 — 水属性の魔剣の攻撃モーションが大幅に加速
+    - GuardBreak Multiply ×1.5 — 水属性の魔剣が大幅にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`144101`](weapons.json#L183656) イミティション=ロール
+  - base_name: イミティション=ロール (costume: 魔装)
+  - element=闇(5) / type=魔典(11) / rarity=SS(4) / cv=加隈亜衣
+  - max stats: HP=12000 / ATK=19000 / DEF=11000 / SPD=23 / BREAK=800
+  - hit_counts=[5, 5, 10] (3段)  motion_speed=[4.0/4.0/1.0]  mp=513
+  - three_size=いい度胸ね､魔剣使い？ / initial_slot=3
+  - BD: 完全摸倣非認識世界 (arts_id=441)
+    - description: 敵全体に超強力な55連ダメージ＆自分HP回復
+    - cost=6 / hit_count=55 / value=2.6 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.74232 — 闇属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - Vitality_MotionSpeed Multiply ×3.0 — 残HPが多いほどモーション速度が絶大に加速(最大3倍)
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`144102`](weapons.json#L183870) イミティション=ロール【極】
+  - base_name: イミティション=ロール (costume: 極魔装)
+  - element=闇(5) / type=魔典(11) / rarity=SS(4) / cv=加隈亜衣
+  - max stats: HP=15600 / ATK=24700 / DEF=14300 / SPD=23 / BREAK=1040
+  - hit_counts=[6, 5, 13] (3段)  motion_speed=[4.0/4.0/1.0]  mp=513
+  - three_size=いい度胸ね､魔剣使い？ / initial_slot=4
+  - BD: 完全摸倣非認識世界 (arts_id=441)
+    - description: 敵全体に超強力な55連ダメージ＆自分HP回復
+    - cost=6 / hit_count=55 / value=2.6 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×2.0 — 闇属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - Vitality_Attack Multiply ×2.55 — 残HPが多いほど攻撃力が超絶大にアップ
+    - Vitality_MotionSpeed Multiply ×3.0 — 残HPが多いほどモーション速度が絶大に加速(最大3倍)
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`144401`](weapons.json#L184864) 呪咒乃飾
+  - base_name: 呪咒乃飾 (costume: 魔装)
+  - element=闇(5) / type=投擲(9) / rarity=S(3) / cv=尾崎由香
+  - max stats: HP=8800 / ATK=5250 / DEF=3400 / SPD=28 / BREAK=710
+  - hit_counts=[3, 5, 7] (3段)  motion_speed=[4.0/4.0/1.0]  mp=180
+  - three_size=77/56/77 / initial_slot=1
+  - BD: 櫛に流るる黒髪の誇りの春の美しき哉 (arts_id=444)
+    - description: 敵全体に超強力な30連ダメージ＆一瞬だけ攻撃力2倍
+    - cost=5 / hit_count=30 / value=3.3 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.25 — 闇属性の魔剣の攻撃力がかなりアップ
+    - JustGuard_MinDamage Multiply ×0.5 — 闇属性でジャストガード時に魔導バリアを少し強化
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`144402`](weapons.json#L185040) 呪咒乃飾【極】
+  - base_name: 呪咒乃飾 (costume: 極魔装)
+  - element=闇(5) / type=投擲(9) / rarity=S(3) / cv=尾崎由香
+  - max stats: HP=11440 / ATK=6830 / DEF=4420 / SPD=28 / BREAK=930
+  - hit_counts=[4, 5, 10] (3段)  motion_speed=[4.0/4.0/1.0]  mp=180
+  - three_size=77/56/77 / initial_slot=2
+  - BD: 櫛に流るる黒髪の誇りの春の美しき哉 (arts_id=444)
+    - description: 敵全体に超強力な30連ダメージ＆一瞬だけ攻撃力2倍
+    - cost=5 / hit_count=30 / value=3.3 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.5 — 闇属性の魔剣の攻撃力が大幅にアップ
+    - JustGuard_MinDamage Multiply ×0.2 — 闇属性でジャストガード時に魔導バリアを強化
+    - DamageLimitBreak Addition +700000000.0 — 闇属性の魔剣のダメージ上限が7億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`144403`](weapons.json#L185235) 呪咒乃飾【極弐】
+  - base_name: 呪咒乃飾 (costume: 極弐魔装)
+  - element=闇(5) / type=投擲(9) / rarity=S(3) / cv=尾崎由香
+  - max stats: HP=17160 / ATK=8880 / DEF=6630 / SPD=30 / BREAK=1210
+  - hit_counts=[5, 6, 10] (3段)  motion_speed=[2.4/2.4/1.2]  mp=199
+  - three_size=77/56/77 / initial_slot=3
+  - BD: 簪を挿せる乙女の面影に思ひの底に春来たれり (arts_id=10444)
+    - description: 敵全体に超強力な30連ダメージ＆一瞬だけ攻撃力2倍
+    - cost=5 / hit_count=30 / value=3.3 / additional_value=0.0
+  - innate skills (4):
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - JustGuard_MinDamage Multiply ×0.2 — 闇属性でジャストガード時に魔導バリアを強化
+    - DamageLimitBreak Addition +700000000.0 — 闇属性の魔剣のダメージ上限が7億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`144701`](weapons.json#L186329) ティンカーベル
+  - base_name: ティンカーベル (costume: 魔装)
+  - element=光(4) / type=弓矢(5) / rarity=S(3) / cv=木野日菜
+  - max stats: HP=8800 / ATK=6170 / DEF=6500 / SPD=42 / BREAK=2570
+  - hit_counts=[4, 5, 7] (3段)  motion_speed=[2.0/2.0/1.0]  mp=150
+  - three_size=68/56/70 / initial_slot=2
+  - BD: フェアリーテイルオーバーキル (arts_id=447)
+    - description: 敵全体に超強力な39連ダメージ＆10秒間サファイア量UP
+    - cost=6 / hit_count=39 / value=2.86154 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.5 — 光属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`144702`](weapons.json#L186486) ティンカーベル【極】
+  - base_name: ティンカーベル (costume: 極魔装)
+  - element=光(4) / type=弓矢(5) / rarity=S(3) / cv=木野日菜
+  - max stats: HP=11440 / ATK=8030 / DEF=8450 / SPD=42 / BREAK=3350
+  - hit_counts=[5, 5, 10] (3段)  motion_speed=[2.0/2.0/1.0]  mp=150
+  - three_size=68/56/70 / initial_slot=3
+  - BD: フェアリーテイルオーバーキル (arts_id=447)
+    - description: 敵全体に超強力な39連ダメージ＆10秒間サファイア量UP
+    - cost=6 / hit_count=39 / value=2.86154 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.75 — 光属性の魔剣の攻撃力が絶大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`144703`](weapons.json#L186643) ティンカーベル【極弐】
+  - base_name: ティンカーベル (costume: 極弐魔装)
+  - element=光(4) / type=弓矢(5) / rarity=S(3) / cv=木野日菜
+  - max stats: HP=14880 / ATK=10440 / DEF=10990 / SPD=44 / BREAK=4360
+  - hit_counts=[6, 6, 10] (3段)  motion_speed=[2.0/2.0/1.2]  mp=165
+  - three_size=68/56/70 / initial_slot=4
+  - BD: ネバーランドフェアリースパークル (arts_id=10447)
+    - description: 敵全体に超強力な39連ダメージ＆10秒間サファイア量UP
+    - cost=6 / hit_count=39 / value=2.86154 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.75 — 光属性の魔剣の攻撃力が絶大にアップ
+    - MotionSpeed Multiply ×1.5 — 光属性の魔剣の攻撃モーションがかなり加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`146601`](weapons.json#L193778) 亥王シシガミ
+  - base_name: 亥王シシガミ (costume: 魔装)
+  - element=火(1) / type=大鎌(12) / rarity=S(3) / cv=優木かな
+  - max stats: HP=6200 / ATK=4500 / DEF=3600 / SPD=37 / BREAK=1300
+  - hit_counts=[3, 5, 8] (3段)  motion_speed=[2.0/1.8/1.0]  mp=210
+  - three_size=86/58/81 / initial_slot=1
+  - BD: 猛進裂壊森羅万象 (arts_id=466)
+    - description: 敵全体に強力な40連ダメージ＆10秒間サファイア量UP
+    - cost=6 / hit_count=40 / value=2.54 / additional_value=0.0
+  - innate skills (3):
+    - MotionSpeed Multiply ×1.5 — 火属性の魔剣の攻撃モーションがかなり加速
+    - SapphireDrop Multiply ×1.5 — 味方の獲得するサファイアの量が少し増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`146602`](weapons.json#L193954) 亥王シシガミ【極】
+  - base_name: 亥王シシガミ (costume: 極魔装)
+  - element=火(1) / type=大鎌(12) / rarity=S(3) / cv=優木かな
+  - max stats: HP=8060 / ATK=5850 / DEF=4680 / SPD=37 / BREAK=1690
+  - hit_counts=[4, 5, 11] (3段)  motion_speed=[1.6/1.6/1.0]  mp=210
+  - three_size=86/58/81 / initial_slot=2
+  - BD: 猛進裂壊森羅万象 (arts_id=466)
+    - description: 敵全体に強力な40連ダメージ＆10秒間サファイア量UP
+    - cost=6 / hit_count=40 / value=2.54 / additional_value=0.0
+  - innate skills (3):
+    - MotionSpeed Multiply ×2.0 — 火属性の魔剣の攻撃モーションが大幅に加速
+    - SapphireDrop Multiply ×2.0 — 味方の獲得するサファイアの量がかなり増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`147101`](weapons.json#L195766) 禁式･獄刀大包平
+  - base_name: 禁式･獄刀大包平 (costume: 魔装)
+  - element=闇(5) / type=太刀(3) / rarity=SS(4) / cv=井澤詩織
+  - max stats: HP=6800 / ATK=17500 / DEF=4560 / SPD=42 / BREAK=1300
+  - hit_counts=[5, 6, 7] (3段)  motion_speed=[2.5/2.0/1.0]  mp=570
+  - three_size=67/53/69 / initial_slot=3
+  - BD: 禁式･無慙新月 (arts_id=471)
+    - description: 敵全体に超絶強力な71連ダメージ＆30秒ﾓｰｼｮﾝ30%高速化
+    - cost=7 / hit_count=71 / value=2.8 / additional_value=0.0
+  - innate skills (5):
+    - RemHP_Attack Multiply ×2.25 — 残HPが少ないほど攻撃力が絶大にアップ
+    - Break_Attack Multiply ×2.5 — 自身が破損状態になると攻撃力が大幅にアップ
+    - Attack Multiply ×2.5 — 禁式･獄刀大包平の攻撃力が超絶大アップ
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`147102`](weapons.json#L195980) 禁式･獄刀大包平【極】
+  - base_name: 禁式･獄刀大包平 (costume: 極魔装)
+  - element=闇(5) / type=太刀(3) / rarity=SS(4) / cv=井澤詩織
+  - max stats: HP=8840 / ATK=22750 / DEF=5930 / SPD=42 / BREAK=1690
+  - hit_counts=[6, 6, 10] (3段)  motion_speed=[2.5/2.0/1.0]  mp=570
+  - three_size=67/53/69 / initial_slot=4
+  - BD: 禁式･無慙新月 (arts_id=471)
+    - description: 敵全体に超絶強力な71連ダメージ＆30秒ﾓｰｼｮﾝ30%高速化
+    - cost=7 / hit_count=71 / value=2.8 / additional_value=0.0
+  - innate skills (5):
+    - RemHP_Attack Multiply ×2.6 — 残HPが少ないほど攻撃力が超絶大にアップ
+    - Break_Attack Multiply ×3.3 — 自身が破損状態になると攻撃力が絶大にアップ
+    - Attack Multiply ×2.5 — 禁式･獄刀大包平の攻撃力が超絶大アップ
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`147701`](weapons.json#L198421) 斬鉄剣
+  - base_name: 斬鉄剣 (costume: 魔装)
+  - element=火(1) / type=太刀(3) / rarity=SS(4) / cv=内田真礼
+  - max stats: HP=9900 / ATK=15500 / DEF=12100 / SPD=45 / BREAK=900
+  - hit_counts=[3, 6, 6] (3段)  motion_speed=[2.5/2.5/1.0]  mp=640
+  - three_size=77/59/78 / initial_slot=3
+  - BD: ――《無双斬鉄》―― (arts_id=477)
+    - description: 敵全体に超絶強力な30連ダメージ＆数秒だけ攻撃力2倍
+    - cost=7 / hit_count=30 / value=6.1 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.33 — 全属性の魔剣の攻撃モーションが絶大に加速
+    - BlazeAttack Multiply ×2.0 — 全属性の魔剣のB.D.攻撃力がかなりアップ
+    - HitCount Addition +3.0 — 太刀の魔剣の1撃目2撃目3撃目のヒット数を+3する
+    - DamageLimitBreak Addition +2000000000.0 — 太刀の魔剣のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`147702`](weapons.json#L198635) 斬鉄剣【極】
+  - base_name: 斬鉄剣 (costume: 極魔装)
+  - element=火(1) / type=太刀(3) / rarity=SS(4) / cv=内田真礼
+  - max stats: HP=12500 / ATK=20150 / DEF=15980 / SPD=45 / BREAK=1200
+  - hit_counts=[4, 6, 9] (3段)  motion_speed=[2.5/2.5/1.0]  mp=640
+  - three_size=77/59/78 / initial_slot=4
+  - BD: ――《無双斬鉄》―― (arts_id=477)
+    - description: 敵全体に超絶強力な30連ダメージ＆数秒だけ攻撃力2倍
+    - cost=7 / hit_count=30 / value=6.1 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.66 — 全属性の魔剣の攻撃モーションが超絶大に加速
+    - BlazeAttack Multiply ×2.5 — 全属性の魔剣のB.D.攻撃力が大幅にアップ
+    - HitCount Addition +3.0 — 太刀の魔剣の1撃目2撃目3撃目のヒット数を+3する
+    - DamageLimitBreak Addition +2000000000.0 — 太刀の魔剣のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`148801`](weapons.json#L203007) セイブザオーダー
+  - base_name: セイブザオーダー (costume: 魔装)
+  - element=火(1) / type=大剣(2) / rarity=SS(4) / cv=高森奈津美
+  - max stats: HP=13300 / ATK=18800 / DEF=12100 / SPD=29 / BREAK=2130
+  - hit_counts=[2, 2, 5] (3段)  motion_speed=[2.0/1.5/1.0]  mp=580
+  - three_size=80/55/82 / initial_slot=3
+  - BD: 天上天下絶対遵守 (arts_id=488)
+    - description: 敵全体に超絶強力な200連ダメージ＆数秒間サファイア2倍
+    - cost=7 / hit_count=200 / value=2.6 / additional_value=0.0
+  - innate skills (5):
+    - HitCount Addition +3.0 — 全属性の魔剣の1撃目2撃目3撃目のヒット数を+3する
+    - SapphireDrop Multiply ×1.5 — 味方の獲得するサファイアの量が少し増加
+    - BlazeAttack Multiply ×2.0 — 全属性の魔剣のB.D.攻撃力がかなりアップ
+    - WeaponArtsHitCount Addition +50.0 — 全属性の魔剣のB.D.ヒット数を+50する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`148802`](weapons.json#L203221) セイブザオーダー【極】
+  - base_name: セイブザオーダー (costume: 極魔装)
+  - element=火(1) / type=大剣(2) / rarity=SS(4) / cv=高森奈津美
+  - max stats: HP=17290 / ATK=24440 / DEF=15730 / SPD=29 / BREAK=2770
+  - hit_counts=[3, 2, 8] (3段)  motion_speed=[2.0/1.5/1.0]  mp=580
+  - three_size=80/55/82 / initial_slot=4
+  - BD: 天上天下絶対遵守 (arts_id=488)
+    - description: 敵全体に超絶強力な200連ダメージ＆数秒間サファイア2倍
+    - cost=7 / hit_count=200 / value=2.6 / additional_value=0.0
+  - innate skills (5):
+    - HitCount Addition +3.0 — 全属性の魔剣の1撃目2撃目3撃目のヒット数を+3する
+    - SapphireDrop Multiply ×2.0 — 味方の獲得するサファイアの量がかなり増加
+    - BlazeAttack Multiply ×2.5 — 全属性の魔剣のB.D.攻撃力が大幅にアップ
+    - WeaponArtsHitCount Addition +50.0 — 全属性の魔剣のB.D.ヒット数を+50する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`148901`](weapons.json#L203435) イミティション=アリス
+  - base_name: イミティション=アリス (costume: 魔装)
+  - element=光(4) / type=大剣(2) / rarity=SS(4) / cv=天海由梨奈
+  - max stats: HP=12000 / ATK=20000 / DEF=15000 / SPD=27 / BREAK=800
+  - hit_counts=[4, 4, 7] (3段)  motion_speed=[2.2/2.0/1.5]  mp=800
+  - three_size=捨てられたいのか貴様？ / initial_slot=3
+  - BD: 完全摸倣ワンダーランド (arts_id=489)
+    - description: 敵全体に終焉を齎す88連ダメージ＆＆数秒だけスピード狂化
+    - cost=5 / hit_count=88 / value=20.0 / additional_value=0.0
+  - innate skills (5):
+    - BlazeAttack Multiply ×13.0 — 全属性の魔剣のB.D.攻撃力が13倍
+    - Attack Multiply ×1.74232 — 全属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Attack Multiply ×13.0 — 大剣の魔剣の攻撃力が13倍
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`148902`](weapons.json#L203649) イミティション=アリス【極】
+  - base_name: イミティション=アリス (costume: 極魔装)
+  - element=光(4) / type=大剣(2) / rarity=SS(4) / cv=天海由梨奈
+  - max stats: HP=15600 / ATK=26000 / DEF=19500 / SPD=27 / BREAK=1040
+  - hit_counts=[5, 4, 10] (3段)  motion_speed=[2.2/2.0/1.5]  mp=800
+  - three_size=捨てられたいのか貴様？ / initial_slot=4
+  - BD: 完全摸倣ワンダーランド (arts_id=489)
+    - description: 敵全体に終焉を齎す88連ダメージ＆＆数秒だけスピード狂化
+    - cost=5 / hit_count=88 / value=20.0 / additional_value=0.0
+  - innate skills (5):
+    - BlazeAttack Multiply ×13.0 — 全属性の魔剣のB.D.攻撃力が13倍
+    - Attack Multiply ×2.0 — 全属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - Attack Multiply ×13.0 — 大剣の魔剣の攻撃力が13倍
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`149101`](weapons.json#L204367) 禁式･骨喰姫鶴
+  - base_name: 禁式･骨喰姫鶴 (costume: 魔装)
+  - element=火(1) / type=太刀(3) / rarity=S(3) / cv=高尾奏音
+  - max stats: HP=6500 / ATK=7400 / DEF=6000 / SPD=32 / BREAK=800
+  - hit_counts=[1, 3, 8] (3段)  motion_speed=[3.0/2.0/1.0]  mp=240
+  - three_size=150/150/150(こぬえ) / initial_slot=1
+  - BD: 猪能流禁式秘奥義 鵺乃型《絶一文字》 (arts_id=491)
+    - description: 敵全体に超強力な43連ダメージ＆wave中、攻撃力10%UP
+    - cost=6 / hit_count=43 / value=2.6 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.25 — 火属性の魔剣の攻撃力がかなりアップ
+    - Vitality_Attack Multiply ×1.3 — 残HPが多いほど攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`149102`](weapons.json#L204543) 禁式･骨喰姫鶴【極】
+  - base_name: 禁式･骨喰姫鶴 (costume: 極魔装)
+  - element=火(1) / type=太刀(3) / rarity=S(3) / cv=高尾奏音
+  - max stats: HP=8450 / ATK=9620 / DEF=7800 / SPD=32 / BREAK=1040
+  - hit_counts=[2, 3, 11] (3段)  motion_speed=[3.0/2.0/1.0]  mp=240
+  - three_size=150/150/150(こぬえ) / initial_slot=2
+  - BD: 猪能流禁式秘奥義 鵺乃型《絶一文字》 (arts_id=491)
+    - description: 敵全体に超強力な43連ダメージ＆wave中、攻撃力10%UP
+    - cost=6 / hit_count=43 / value=2.6 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.5 — 火属性の魔剣の攻撃力が大幅にアップ
+    - Vitality_Attack Multiply ×1.8 — 残HPが多いほど攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`149103`](weapons.json#L204719) 禁式･骨喰姫鶴【極弐】
+  - base_name: 禁式･骨喰姫鶴 (costume: 極弐魔装)
+  - element=火(1) / type=太刀(3) / rarity=S(3) / cv=高尾奏音
+  - max stats: HP=13520 / ATK=12510 / DEF=13260 / SPD=35 / BREAK=1360
+  - hit_counts=[3, 4, 11] (3段)  motion_speed=[3.0/2.0/1.2]  mp=264
+  - three_size=300/300/300(こぬえ) / initial_slot=3
+  - BD: 極式猪能流秘奥義 姫鶴乃型 《乱花丁子》 (arts_id=10491)
+    - description: 敵全体に超強力な43連ダメージ＆wave中、攻撃力10%UP
+    - cost=6 / hit_count=43 / value=2.6 / additional_value=0.0
+  - innate skills (3):
+    - Attack Multiply ×1.75 — 火属性の魔剣の攻撃力が絶大にアップ
+    - Vitality_Attack Multiply ×1.8 — 残HPが多いほど攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`149701`](weapons.json#L206489) 神槍スレイプニル
+  - base_name: 神槍スレイプニル (costume: 魔装)
+  - element=光(4) / type=騎槍(8) / rarity=SS(4) / cv=本渡楓
+  - max stats: HP=12500 / ATK=14100 / DEF=7800 / SPD=32 / BREAK=4800
+  - hit_counts=[4, 4, 8] (3段)  motion_speed=[2.0/2.0/1.0]  mp=480
+  - three_size=80/57/77 / initial_slot=2
+  - BD: 翔り穿て閃煌の槍 (arts_id=497)
+    - description: 敵全体に超絶強力な20連ダメージ＆一瞬だけブレイク801倍
+    - cost=8 / hit_count=20 / value=11.0 / additional_value=0.0
+  - innate skills (6):
+    - Attack Multiply ×13.0 — 騎槍の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 大鎌の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 長剣の魔剣の攻撃力が13倍アップ
+    - GuardBreak Multiply ×1.5 — 全属性の魔剣が大幅にガードブレイクしやすく
+    - MotionSpeed Multiply ×2.0 — 全属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`149702`](weapons.json#L206722) 神槍スレイプニル【極】
+  - base_name: 神槍スレイプニル (costume: 極魔装)
+  - element=光(4) / type=騎槍(8) / rarity=SS(4) / cv=本渡楓
+  - max stats: HP=16250 / ATK=18330 / DEF=10140 / SPD=32 / BREAK=6240
+  - hit_counts=[5, 4, 11] (3段)  motion_speed=[2.0/2.0/1.0]  mp=480
+  - three_size=80/57/77 / initial_slot=3
+  - BD: 翔り穿て閃煌の槍 (arts_id=497)
+    - description: 敵全体に超絶強力な20連ダメージ＆一瞬だけブレイク801倍
+    - cost=8 / hit_count=20 / value=11.0 / additional_value=0.0
+  - innate skills (6):
+    - Attack Multiply ×13.0 — 騎槍の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 大鎌の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 長剣の魔剣の攻撃力が13倍アップ
+    - GuardBreak Multiply ×1.75 — 全属性の魔剣が絶大にガードブレイクしやすく
+    - MotionSpeed Multiply ×2.33 — 全属性の魔剣の攻撃モーションが絶大に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`150001`](weapons.json#L207925) 子王マハ
+  - base_name: 子王マハ (costume: 魔装)
+  - element=水(2) / type=魔典(11) / rarity=SS(4) / cv=星谷美緒
+  - max stats: HP=7800 / ATK=30500 / DEF=8000 / SPD=21 / BREAK=15200
+  - hit_counts=[1, 1, 1] (3段)  motion_speed=[2.0/2.0/1.0]  mp=223
+  - three_size=67/54/68 / initial_slot=3
+  - BD: 大黒天蓋豊穣煉舞 (arts_id=500)
+    - description: 敵全体に鼠の時代到来な1連ダメージ＆10秒間自身にBlazeLock＆30秒間敵の動きを止め、攻撃力5倍
+    - cost=3 / hit_count=1 / value=400.0 / additional_value=0.0
+  - innate skills (4):
+    - BlazeAttack Multiply ×2.5 — 全属性の魔剣のB.D.攻撃力が大幅にアップ
+    - Speed Multiply ×1.75 — 水属性の魔剣の行動速度が絶大にアップ
+    - DamageLimitBreak Addition +12000000000.0 — 自身のダメージ上限が120億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`150002`](weapons.json#L208144) 子王マハ【極】
+  - base_name: 子王マハ (costume: 極魔装)
+  - element=水(2) / type=魔典(11) / rarity=SS(4) / cv=星谷美緒
+  - max stats: HP=10140 / ATK=39650 / DEF=10400 / SPD=21 / BREAK=19760
+  - hit_counts=[2, 2, 2] (3段)  motion_speed=[2.0/2.0/1.0]  mp=223
+  - three_size=67/54/68 / initial_slot=4
+  - BD: 大黒天蓋豊穣煉舞 (arts_id=500)
+    - description: 敵全体に鼠の時代到来な1連ダメージ＆10秒間自身にBlazeLock＆30秒間敵の動きを止め、攻撃力5倍
+    - cost=3 / hit_count=1 / value=400.0 / additional_value=0.0
+  - innate skills (4):
+    - BlazeAttack Multiply ×3.0 — 全属性の魔剣のB.D.攻撃力が絶大にアップ
+    - Speed Multiply ×2.0 — 水属性の魔剣の行動速度が超絶大アップ
+    - DamageLimitBreak Addition +12000000000.0 — 自身のダメージ上限が120億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`151101`](weapons.json#L212634) エクセルシヌス=メアリー
+  - base_name: エクセルシヌス=メアリー (costume: 魔装)
+  - element=火(1) / type=大鎌(12) / rarity=SS(4) / cv=高柳知葉
+  - max stats: HP=6000 / ATK=27000 / DEF=11000 / SPD=25 / BREAK=800
+  - hit_counts=[2, 4, 8] (3段)  motion_speed=[2.0/2.0/1.2]  mp=1000
+  - three_size=74/59/76 / initial_slot=3
+  - BD: 遍くを喰らえ偽証の晩餐 (arts_id=511)
+    - description: 敵全体に超絶強力な50連ダメージ＆味方HP回復
+    - cost=5 / hit_count=50 / value=6.5 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.74232 — 火属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Random_Attack Multiply ×1.5 — 一定の割合で大ダメージが発動
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 火属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`151102`](weapons.json#L212848) エクセルシヌス=メアリー【極】
+  - base_name: エクセルシヌス=メアリー (costume: 極魔装)
+  - element=火(1) / type=大鎌(12) / rarity=SS(4) / cv=高柳知葉
+  - max stats: HP=7800 / ATK=35100 / DEF=14300 / SPD=25 / BREAK=1040
+  - hit_counts=[3, 4, 11] (3段)  motion_speed=[2.0/2.0/1.2]  mp=1000
+  - three_size=74/59/76 / initial_slot=4
+  - BD: 遍くを喰らえ偽証の晩餐 (arts_id=511)
+    - description: 敵全体に超絶強力な50連ダメージ＆味方HP回復
+    - cost=5 / hit_count=50 / value=6.5 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×2.0 — 火属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - Random_Attack Multiply ×1.5 — かなりの割合で大ダメージが発動
+    - Vitality_Attack Multiply ×2.55 — 残HPが多いほど攻撃力が超絶大にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 火属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`151201`](weapons.json#L213062) ラーゼ=ミェルデン
+  - base_name: ラーゼ=ミェルデン (costume: 魔装)
+  - element=火(1) / type=魔典(11) / rarity=SS(4) / cv=山下七海
+  - max stats: HP=12200 / ATK=13200 / DEF=10800 / SPD=42 / BREAK=3560
+  - hit_counts=[3, 6, 9] (3段)  motion_speed=[2.5/1.8/1.0]  mp=410
+  - three_size=70/55/72 / initial_slot=3
+  - BD: ルーフェン･ファルシュ (arts_id=512)
+    - description: 敵全体に超強力な21連ダメージ＆30秒ﾓｰｼｮﾝ30%高速化
+    - cost=7 / hit_count=21 / value=7.0 / additional_value=0.0
+  - innate skills (6):
+    - Vitality_Attack Multiply ×2.0 — 火属性の味方全体が、残HPが多いほど攻撃力が絶大にアップ
+    - Vitality_Attack Multiply ×2.8 — 残HPが多いほど攻撃力がアップ(最大2.8倍)
+    - MotionSpeed Multiply ×2.66 — 自身の攻撃モーションが超絶大に加速
+    - Break_Attack Multiply ×0.2 — 自身が破損状態になると攻撃力が超絶大にダウン
+    - DamageLimitBreak Addition +1500000000.0 — 自身のダメージ上限が15億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`151202`](weapons.json#L213295) ラーゼ=ミェルデン【極】
+  - base_name: ラーゼ=ミェルデン (costume: 極魔装)
+  - element=火(1) / type=魔典(11) / rarity=SS(4) / cv=山下七海
+  - max stats: HP=15860 / ATK=17160 / DEF=14040 / SPD=42 / BREAK=4630
+  - hit_counts=[4, 6, 12] (3段)  motion_speed=[2.5/1.8/1.0]  mp=410
+  - three_size=70/55/72 / initial_slot=4
+  - BD: ルーフェン･ファルシュ (arts_id=512)
+    - description: 敵全体に超強力な21連ダメージ＆30秒ﾓｰｼｮﾝ30%高速化
+    - cost=7 / hit_count=21 / value=7.0 / additional_value=0.0
+  - innate skills (6):
+    - Vitality_Attack Multiply ×2.3 — 火属性の味方全体が、残HPが多いほど攻撃力が超絶大にアップ
+    - Vitality_Attack Multiply ×2.8 — 残HPが多いほど攻撃力がアップ(最大2.8倍)
+    - MotionSpeed Multiply ×2.66 — 自身の攻撃モーションが超絶大に加速
+    - Break_Attack Multiply ×0.2 — 自身が破損状態になると攻撃力が超絶大にダウン
+    - DamageLimitBreak Addition +1500000000.0 — 自身のダメージ上限が15億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`152501`](weapons.json#L218499) アドレナリン
+  - base_name: アドレナリン (costume: 魔装)
+  - element=闇(5) / type=魔典(11) / rarity=SS(4) / cv=黒木ほの香
+  - max stats: HP=12200 / ATK=17800 / DEF=8000 / SPD=56 / BREAK=1320
+  - hit_counts=[2, 4, 8] (3段)  motion_speed=[2.0/2.0/1.2]  mp=410
+  - three_size=81/59/79 / initial_slot=2
+  - BD: 闘気爆発アドレナリンラッシュ (arts_id=525)
+    - description: 敵全体に超絶強力な40連ダメージ＆弱体化を解除＆一瞬だけスピード142倍
+    - cost=6 / hit_count=40 / value=4.5 / additional_value=0.0
+  - innate skills (5):
+    - Speed Multiply ×1.75 — 闇属性の魔剣の行動速度が絶大にアップ
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - AllTarget Multiply ×1.0 — 攻撃力を下げずに全魔剣の攻撃範囲が敵全体になる
+    - Enemy_BreakAttack Multiply ×3.5 — ブレイク時に闇属性の魔剣の攻撃力が3.5倍アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`152502`](weapons.json#L218725) アドレナリン【極】
+  - base_name: アドレナリン (costume: 極魔装)
+  - element=闇(5) / type=魔典(11) / rarity=SS(4) / cv=黒木ほの香
+  - max stats: HP=15860 / ATK=24000 / DEF=10400 / SPD=56 / BREAK=1720
+  - hit_counts=[3, 4, 11] (3段)  motion_speed=[2.0/2.0/1.2]  mp=410
+  - three_size=81/59/79 / initial_slot=3
+  - BD: 闘気爆発アドレナリンラッシュ (arts_id=525)
+    - description: 敵全体に超絶強力な40連ダメージ＆弱体化を解除＆一瞬だけスピード142倍
+    - cost=6 / hit_count=40 / value=4.5 / additional_value=0.0
+  - innate skills (5):
+    - Speed Multiply ×2.0 — 闇属性の魔剣の行動速度が超絶大アップ
+    - Attack Multiply ×2.0 — 闇属性の魔剣の攻撃力が超絶大アップ
+    - AllTarget Multiply ×1.0 — 攻撃力を下げずに全魔剣の攻撃範囲が敵全体になる
+    - Enemy_BreakAttack Multiply ×3.5 — ブレイク時に闇属性の魔剣の攻撃力が3.5倍アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`152601`](weapons.json#L218951) ドーパミン
+  - base_name: ドーパミン (costume: 魔装)
+  - element=闇(5) / type=魔典(11) / rarity=S(3) / cv=小山百代
+  - max stats: HP=7200 / ATK=10900 / DEF=3600 / SPD=46 / BREAK=2000
+  - hit_counts=[1, 2, 1] (3段)  motion_speed=[2.0/2.0/1.2]  mp=190
+  - three_size=75/55/74 / initial_slot=2
+  - BD: 過剰暴走ドーパミン中毒 (arts_id=526)
+    - description: 敵全体に超絶強力な15連ダメージ＆弱体化を解除＆モーション速度2倍
+    - cost=9 / hit_count=15 / value=15.6 / additional_value=0.0
+  - innate skills (4):
+    - MotionSpeed Multiply ×1.5 — 全属性の魔剣の攻撃モーションがかなり加速
+    - Defense Multiply ×1.25 — 全属性の魔剣の防御力がかなりアップ
+    - SapphireDrop Multiply ×1.5 — 味方の獲得するサファイアの量が少し増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`152602`](weapons.json#L219158) ドーパミン【極】
+  - base_name: ドーパミン (costume: 極魔装)
+  - element=闇(5) / type=魔典(11) / rarity=S(3) / cv=小山百代
+  - max stats: HP=9300 / ATK=14170 / DEF=4680 / SPD=46 / BREAK=2600
+  - hit_counts=[2, 2, 4] (3段)  motion_speed=[2.0/2.0/1.2]  mp=190
+  - three_size=75/55/74 / initial_slot=3
+  - BD: 過剰暴走ドーパミン中毒 (arts_id=526)
+    - description: 敵全体に超絶強力な15連ダメージ＆弱体化を解除＆モーション速度2倍
+    - cost=9 / hit_count=15 / value=15.6 / additional_value=0.0
+  - innate skills (6):
+    - Heal Addition +75.0 — 味方全体が、非行動時にHPが徐々に回復【熟度UPで時間当たり回復量UP】
+    - MotionSpeed Multiply ×2.0 — 全属性の魔剣の攻撃モーションが大幅に加速
+    - Defense Multiply ×1.5 — 全属性の魔剣の防御力が大幅にアップ
+    - SapphireDrop Multiply ×1.5 — 味方の獲得するサファイアの量が少し増加
+    - DamageLimitBreak Addition +500000000.0 — 全属性の魔剣のダメージ上限が5億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`152603`](weapons.json#L219403) ドーパミン【極弐】
+  - base_name: ドーパミン (costume: 極弐魔装)
+  - element=闇(5) / type=魔典(11) / rarity=S(3) / cv=小山百代
+  - max stats: HP=12090 / ATK=18430 / DEF=6090 / SPD=48 / BREAK=3380
+  - hit_counts=[3, 3, 4] (3段)  motion_speed=[2.0/2.0/1.2]  mp=209
+  - three_size=75/55/74 / initial_slot=5
+  - BD: やる気MAXオーバードープ (arts_id=10526)
+    - description: 敵全体に超絶強力な15連ダメージ＆弱体化を解除＆モーション速度2倍
+    - cost=9 / hit_count=15 / value=15.6 / additional_value=0.0
+  - innate skills (6):
+    - Heal Addition +75.0 — 味方全体が、非行動時にHPが徐々に回復【熟度UPで時間当たり回復量UP】
+    - MotionSpeed Multiply ×2.33 — 全属性の魔剣の攻撃モーションが絶大に加速
+    - Defense Multiply ×1.5 — 全属性の魔剣の防御力が大幅にアップ
+    - SapphireDrop Multiply ×2.0 — 味方の獲得するサファイアの量がかなり増加
+    - DamageLimitBreak Addition +500000000.0 — 全属性の魔剣のダメージ上限が5億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`152801`](weapons.json#L220038) 魔天猫リーナ×ロスト
+  - base_name: 魔天猫リーナ×ロスト (costume: 魔装)
+  - element=光(4) / type=太刀(3) / rarity=S(3) / cv=田中あいみ
+  - max stats: HP=7200 / ATK=5860 / DEF=4220 / SPD=33 / BREAK=2750
+  - hit_counts=[1, 3, 6] (3段)  motion_speed=[2.0/1.7/1.2]  mp=40
+  - three_size=70/49/67 / initial_slot=1
+  - BD: 鳴けない猫と神を墜す一閃 (arts_id=528)
+    - description: 敵全体に消費ゲージ数に応じた22連ダメージ＆敵の動きを数秒だけ封じる
+    - cost=5 / hit_count=22 / value=2.0 / additional_value=0.4
+  - innate skills (3):
+    - Attack Multiply ×1.475 — 自身の攻撃力が大幅にアップ【熟度UPにつれてさらに効果値が大幅UP】
+    - Attack Multiply ×1.25 — 全属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`152802`](weapons.json#L220214) 魔天猫リーナ×ロスト【極】
+  - base_name: 魔天猫リーナ×ロスト (costume: 極魔装)
+  - element=光(4) / type=太刀(3) / rarity=S(3) / cv=田中あいみ
+  - max stats: HP=9360 / ATK=7620 / DEF=5490 / SPD=33 / BREAK=3580
+  - hit_counts=[2, 3, 9] (3段)  motion_speed=[2.0/1.7/1.2]  mp=40
+  - three_size=70/49/67 / initial_slot=2
+  - BD: 鳴けない猫と神を墜す一閃 (arts_id=528)
+    - description: 敵全体に消費ゲージ数に応じた22連ダメージ＆敵の動きを数秒だけ封じる
+    - cost=5 / hit_count=22 / value=2.0 / additional_value=0.4
+  - innate skills (3):
+    - Attack Multiply ×1.475 — 自身の攻撃力が大幅にアップ【熟度UPにつれてさらに効果値が大幅UP】
+    - Attack Multiply ×1.5 — 全属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`153301`](weapons.json#L221950) イミティション=リディ=ダークネス
+  - base_name: イミティション=リディ=ダークネス (costume: 魔装)
+  - element=闇(5) / type=長剣(1) / rarity=SS(4) / cv=和氣あず未
+  - max stats: HP=12000 / ATK=13500 / DEF=6700 / SPD=36 / BREAK=2000
+  - hit_counts=[3, 11, 12] (3段)  motion_speed=[2.0/1.8/1.1]  mp=550
+  - three_size=マスターのえっち♪ / initial_slot=3
+  - BD: 悪堕模倣リトルソード (arts_id=533)
+    - description: 敵全体に超強力な25連ダメージ＆30秒スピード1.5倍
+    - cost=6 / hit_count=25 / value=5.208 / additional_value=0.0
+  - innate skills (6):
+    - Speed Multiply ×2.0 — 自身の行動速度が超絶大アップ
+    - MotionSpeed Multiply ×1.5 — 全属性の魔剣の攻撃モーションがかなり加速
+    - SapphireDrop Multiply ×2.0 — 味方の獲得するサファイアの量がかなり増加
+    - Attack Multiply ×13.0 — 長剣の魔剣の攻撃力が13倍
+    - DamageLimitBreak Addition +1300000000.0 — 長剣の魔剣のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`153302`](weapons.json#L222183) イミティション=リディ=ダークネス【極】
+  - base_name: イミティション=リディ=ダークネス (costume: 極魔装)
+  - element=闇(5) / type=長剣(1) / rarity=SS(4) / cv=和氣あず未
+  - max stats: HP=15600 / ATK=17550 / DEF=8710 / SPD=36 / BREAK=2600
+  - hit_counts=[4, 11, 15] (3段)  motion_speed=[2.0/1.8/1.1]  mp=550
+  - three_size=マスターのえっち♪ / initial_slot=4
+  - BD: 悪堕模倣リトルソード (arts_id=533)
+    - description: 敵全体に超強力な25連ダメージ＆30秒スピード1.5倍
+    - cost=6 / hit_count=25 / value=5.208 / additional_value=0.0
+  - innate skills (6):
+    - Speed Multiply ×2.0 — 自身の行動速度が超絶大アップ
+    - MotionSpeed Multiply ×2.0 — 全属性の魔剣の攻撃モーションが大幅に加速
+    - SapphireDrop Multiply ×3.0 — 味方の獲得するサファイアの量が大幅に増加
+    - Attack Multiply ×13.0 — 長剣の魔剣の攻撃力が13倍
+    - DamageLimitBreak Addition +1300000000.0 — 長剣の魔剣のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`153501`](weapons.json#L222692) ハルピュイア=ホロウ
+  - base_name: ハルピュイア=ホロウ (costume: 魔装)
+  - element=風(3) / type=連弩(6) / rarity=SS(4) / cv=小原好美
+  - max stats: HP=12000 / ATK=8400 / DEF=6000 / SPD=30 / BREAK=260
+  - hit_counts=[1, 1, 25] (3段)  motion_speed=[2.0/2.0/1.0]  mp=700
+  - three_size=100/69/86 / initial_slot=3
+  - BD: 八禍繚乱バレットブロッサム (arts_id=535)
+    - description: 敵全体に超絶強力な88連ダメージ＆数秒だけスピード狂化
+    - cost=7 / hit_count=88 / value=2.07 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.33 — 全属性の魔剣の攻撃モーションが絶大に加速
+    - Speed Multiply ×1.25 — 全属性の魔剣の行動速度がかなりアップ
+    - AllTarget Multiply ×0.8 — 攻撃力はやや下がるが自分の攻撃範囲が敵全体になる
+    - Attack Multiply ×13.0 — 連弩の魔剣の攻撃力が13倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`153502`](weapons.json#L222906) ハルピュイア=ホロウ【極】
+  - base_name: ハルピュイア=ホロウ (costume: 極魔装)
+  - element=風(3) / type=連弩(6) / rarity=SS(4) / cv=小原好美
+  - max stats: HP=15600 / ATK=10920 / DEF=7800 / SPD=30 / BREAK=340
+  - hit_counts=[1, 1, 28] (3段)  motion_speed=[2.0/2.0/1.0]  mp=700
+  - three_size=100/69/86 / initial_slot=4
+  - BD: 八禍繚乱バレットブロッサム (arts_id=535)
+    - description: 敵全体に超絶強力な88連ダメージ＆数秒だけスピード狂化
+    - cost=7 / hit_count=88 / value=2.07 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.66 — 全属性の魔剣の攻撃モーションが超絶大に加速
+    - Speed Multiply ×1.5 — 全属性の魔剣の行動速度が大幅にアップ
+    - AllTarget Multiply ×1.0 — 攻撃力を下げずに自分の攻撃範囲が敵全体になる
+    - Attack Multiply ×13.0 — 連弩の魔剣の攻撃力が13倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`153601`](weapons.json#L223120) 騎典姫ドルシネア
+  - base_name: 騎典姫ドルシネア (costume: 魔装)
+  - element=風(3) / type=魔典(11) / rarity=SS(4) / cv=渕上舞
+  - max stats: HP=13000 / ATK=9000 / DEF=7800 / SPD=24 / BREAK=2000
+  - hit_counts=[3, 5, 7] (3段)  motion_speed=[2.0/2.0/1.2]  mp=800
+  - three_size=88/57/86 / initial_slot=3
+  - BD: 英雄譚『キャバレロヴァリエンテ』 (arts_id=536)
+    - description: 敵全体に超絶強力な51連ダメージ＆一瞬だけ攻撃力2倍
+    - cost=9 / hit_count=51 / value=5.35294 / additional_value=0.0
+  - innate skills (6):
+    - HitCount Addition +4.0 — 風属性の魔剣の1撃目2撃目3撃目のヒット数を+4する
+    - HitCount Addition +5.0 — 魔典の魔剣の1撃目2撃目3撃目のヒット数を+5する
+    - Defense Multiply ×0.5 — 騎士の守りを信頼し自身の防御力がダウン
+    - Attack Multiply ×1.5 — 風属性の魔剣の攻撃力が大幅にアップ
+    - MotionSpeed Multiply ×1.5 — 風属性の魔剣の攻撃モーションがかなり加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`153602`](weapons.json#L223353) 騎典姫ドルシネア【極】
+  - base_name: 騎典姫ドルシネア (costume: 極魔装)
+  - element=風(3) / type=魔典(11) / rarity=SS(4) / cv=渕上舞
+  - max stats: HP=16900 / ATK=11700 / DEF=10140 / SPD=24 / BREAK=2600
+  - hit_counts=[4, 5, 10] (3段)  motion_speed=[2.0/2.0/1.2]  mp=800
+  - three_size=88/57/86 / initial_slot=4
+  - BD: 英雄譚『キャバレロヴァリエンテ』 (arts_id=536)
+    - description: 敵全体に超絶強力な51連ダメージ＆一瞬だけ攻撃力2倍
+    - cost=9 / hit_count=51 / value=5.35294 / additional_value=0.0
+  - innate skills (6):
+    - HitCount Addition +4.0 — 風属性の魔剣の1撃目2撃目3撃目のヒット数を+4する
+    - HitCount Addition +5.0 — 魔典の魔剣の1撃目2撃目3撃目のヒット数を+5する
+    - Defense Multiply ×0.5 — 騎士の守りを信頼し自身の防御力がダウン
+    - Attack Multiply ×1.75 — 風属性の魔剣の攻撃力が絶大にアップ
+    - MotionSpeed Multiply ×2.0 — 風属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`154001`](weapons.json#L224908) 征励霆ヱレキテリ
+  - base_name: 征励霆ヱレキテリ (costume: 魔装)
+  - element=風(3) / type=投擲(9) / rarity=SS(4) / cv=成海瑠奈
+  - max stats: HP=13460 / ATK=16380 / DEF=9390 / SPD=36 / BREAK=870
+  - hit_counts=[5, 5, 7] (3段)  motion_speed=[1.2/1.3/1.0]  mp=370
+  - three_size=91/57/86 / initial_slot=2
+  - BD: 人造神雷限界放射 (arts_id=540)
+    - description: 敵全体に超強力な20連ダメージ＆自分HPがわずかに回復
+    - cost=2 / hit_count=20 / value=1.8 / additional_value=0.0
+  - innate skills (5):
+    - RemHP_Attack Multiply ×2.09199 — 風属性の味方全体が残HPが少ないほど攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - RemHP_Speed Multiply ×2.1 — 風属性の味方全体が、残HPが少ないほどスピードが絶大にアップ
+    - RemHP_MotionSpeed Multiply ×2.0 — 残HPが少ないほど攻撃モーションがかなり加速(最大2倍)
+    - DamageLimitBreak Addition +2000000000.0 — 風属性の魔剣のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`154002`](weapons.json#L225122) 征励霆ヱレキテリ【極】
+  - base_name: 征励霆ヱレキテリ (costume: 極魔装)
+  - element=風(3) / type=投擲(9) / rarity=SS(4) / cv=成海瑠奈
+  - max stats: HP=17500 / ATK=23100 / DEF=12200 / SPD=36 / BREAK=1120
+  - hit_counts=[6, 5, 10] (3段)  motion_speed=[1.2/1.3/1.0]  mp=370
+  - three_size=91/57/86 / initial_slot=3
+  - BD: 人造神雷限界放射 (arts_id=540)
+    - description: 敵全体に超強力な20連ダメージ＆自分HPがわずかに回復
+    - cost=2 / hit_count=20 / value=1.8 / additional_value=0.0
+  - innate skills (5):
+    - RemHP_Attack Multiply ×2.39199 — 風属性の味方全体が残HPが少ないほど攻撃力が超絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - RemHP_Speed Multiply ×2.4 — 風属性の味方全体が、残HPが少ないほどスピードが超絶大にアップ
+    - RemHP_MotionSpeed Multiply ×2.0 — 残HPが少ないほど攻撃モーションがかなり加速(最大2倍)
+    - DamageLimitBreak Addition +2000000000.0 — 風属性の魔剣のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`154101`](weapons.json#L225336) 丑王アコ
+  - base_name: 丑王アコ (costume: 魔装)
+  - element=火(1) / type=騎槍(8) / rarity=SS(4) / cv=鬼頭明里
+  - max stats: HP=13000 / ATK=12940 / DEF=10940 / SPD=45 / BREAK=3070
+  - hit_counts=[6, 7, 10] (3段)  motion_speed=[2.0/1.8/1.1]  mp=760
+  - three_size=82/61/79 / initial_slot=3
+  - BD: 招炎喚雷禍にして滅さず (arts_id=541)
+    - description: 敵全体に超強力な34連ダメージ＆敵が数秒だけ世界平和になる
+    - cost=7 / hit_count=34 / value=4.32353 / additional_value=0.0
+  - innate skills (4):
+    - MotionSpeed Multiply ×2.325 — 全属性の魔剣の攻撃モーションが絶大に加速【熟度UPにつれてさらに効果値UP】
+    - Attack Multiply ×7.0 — 自身の攻撃力が7倍にアップ
+    - DamageLimitBreak Addition +3200000000.0 — 自身のダメージ上限が32億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`154102`](weapons.json#L225531) 丑王アコ【極】
+  - base_name: 丑王アコ (costume: 極魔装)
+  - element=火(1) / type=騎槍(8) / rarity=SS(4) / cv=鬼頭明里
+  - max stats: HP=16900 / ATK=16820 / DEF=14230 / SPD=45 / BREAK=4000
+  - hit_counts=[7, 7, 13] (3段)  motion_speed=[2.0/1.8/1.1]  mp=760
+  - three_size=82/61/79 / initial_slot=4
+  - BD: 招炎喚雷禍にして滅さず (arts_id=541)
+    - description: 敵全体に超強力な34連ダメージ＆敵が数秒だけ世界平和になる
+    - cost=7 / hit_count=34 / value=4.32353 / additional_value=0.0
+  - innate skills (4):
+    - MotionSpeed Multiply ×2.652 — 全属性の魔剣の攻撃モーションが超絶大に加速【熟度UPにつれてさらに効果値UP】
+    - Attack Multiply ×7.0 — 自身の攻撃力が7倍にアップ
+    - DamageLimitBreak Addition +3200000000.0 — 自身のダメージ上限が32億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`154501`](weapons.json#L226953) グラーキの黙示録
+  - base_name: グラーキの黙示録 (costume: 魔装)
+  - element=闇(5) / type=拳闘(10) / rarity=SS(4) / cv=桑原由気
+  - max stats: HP=8200 / ATK=10600 / DEF=13000 / SPD=30 / BREAK=2400
+  - hit_counts=[6, 6, 8] (3段)  motion_speed=[1.5/1.5/1.0]  mp=570
+  - three_size=わかんない♪ お兄ちゃんが測って♥ / initial_slot=2
+  - BD: 旧き背徳の恐るべき虚構 (arts_id=545)
+    - description: 敵全体に超絶強力な35連ダメージ＆30秒スピード1.5倍
+    - cost=8 / hit_count=35 / value=6.0 / additional_value=0.0
+  - innate skills (6):
+    - Attack Multiply ×13.0 — 拳闘の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 魔典の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 投擲の魔剣の攻撃力が13倍アップ
+    - Defense Multiply ×1.5 — 全属性の魔剣の防御力が大幅にアップ
+    - MotionSpeed Multiply ×2.0 — 全属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`154502`](weapons.json#L227186) グラーキの黙示録【極】
+  - base_name: グラーキの黙示録 (costume: 極魔装)
+  - element=闇(5) / type=拳闘(10) / rarity=SS(4) / cv=桑原由気
+  - max stats: HP=10660 / ATK=13780 / DEF=16900 / SPD=30 / BREAK=3120
+  - hit_counts=[7, 6, 11] (3段)  motion_speed=[1.5/1.5/1.0]  mp=570
+  - three_size=わかんない♪ お兄ちゃんが測って♥ / initial_slot=3
+  - BD: 旧き背徳の恐るべき虚構 (arts_id=545)
+    - description: 敵全体に超絶強力な35連ダメージ＆30秒スピード1.5倍
+    - cost=8 / hit_count=35 / value=6.0 / additional_value=0.0
+  - innate skills (6):
+    - Attack Multiply ×13.0 — 拳闘の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 魔典の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 投擲の魔剣の攻撃力が13倍アップ
+    - Defense Multiply ×1.75 — 全属性の魔剣の防御力が絶大にアップ
+    - MotionSpeed Multiply ×2.33 — 全属性の魔剣の攻撃モーションが絶大に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`154701`](weapons.json#L227819) 妙純傳持･八咫=ソハヤ
+  - base_name: 妙純傳持･八咫=ソハヤ (costume: 魔装)
+  - element=闇(5) / type=太刀(3) / rarity=SS(4) / cv=星谷美緒
+  - max stats: HP=8800 / ATK=20100 / DEF=6100 / SPD=28 / BREAK=2000
+  - hit_counts=[5, 3, 8] (3段)  motion_speed=[3.5/3.5/1.2]  mp=679
+  - three_size=68/49/65 / initial_slot=3
+  - BD: 神鏡反転《最強オブ最強の漆黒》 (arts_id=547)
+    - description: 敵全体に超絶強力な64連ダメージ＆数秒だけﾓｰｼｮﾝ2倍高速化
+    - cost=9 / hit_count=64 / value=3.81 / additional_value=0.0
+  - innate skills (5):
+    - HitCount Addition +4.0 — 太刀の魔剣の1撃目2撃目3撃目のヒット数を+4する
+    - MotionSpeed Multiply ×2.33 — 太刀の魔剣の攻撃モーションが絶大に加速
+    - Break_Attack Multiply ×2.0 — 自身が破損状態になると攻撃力がかなりアップ
+    - DamageLimitBreak Addition +1500000000.0 — 自身のダメージ上限が15億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`154702`](weapons.json#L228033) 妙純傳持･八咫=ソハヤ【極】
+  - base_name: 妙純傳持･八咫=ソハヤ (costume: 極魔装)
+  - element=闇(5) / type=太刀(3) / rarity=SS(4) / cv=星谷美緒
+  - max stats: HP=11440 / ATK=26130 / DEF=7930 / SPD=28 / BREAK=2600
+  - hit_counts=[6, 3, 11] (3段)  motion_speed=[3.5/3.5/1.2]  mp=679
+  - three_size=68/49/65 / initial_slot=4
+  - BD: 神鏡反転《最強オブ最強の漆黒》 (arts_id=547)
+    - description: 敵全体に超絶強力な64連ダメージ＆数秒だけﾓｰｼｮﾝ2倍高速化
+    - cost=9 / hit_count=64 / value=3.81 / additional_value=0.0
+  - innate skills (5):
+    - HitCount Addition +4.0 — 太刀の魔剣の1撃目2撃目3撃目のヒット数を+4する
+    - MotionSpeed Multiply ×2.33 — 太刀の魔剣の攻撃モーションが絶大に加速
+    - Break_Attack Multiply ×2.5 — 自身が破損状態になると攻撃力が大幅にアップ
+    - DamageLimitBreak Addition +1500000000.0 — 自身のダメージ上限が15億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`155001`](weapons.json#L231787) 神剣クサナギノツルギ=レガリア
+  - base_name: 神剣クサナギノツルギ=レガリア (costume: 魔装)
+  - element=風(3) / type=長剣(1) / rarity=SS(4) / cv=潘めぐみ
+  - max stats: HP=12500 / ATK=16500 / DEF=12000 / SPD=25 / BREAK=2400
+  - hit_counts=[5, 3, 8] (3段)  motion_speed=[2.0/2.0/1.0]  mp=740
+  - three_size=73/56/70 / initial_slot=3
+  - BD: 護皇覇業ノ神剣 (arts_id=550)
+    - description: 敵全体に超絶強力な150連ダメージ＆数秒だけ時を止める
+    - cost=9 / hit_count=150 / value=4.0 / additional_value=0.0
+  - innate skills (6):
+    - SapphireDrop Multiply ×3.0 — 自分の獲得するサファイアの量が大幅に増加
+    - BlazeGaugeMaxLevel Addition +8.0 — BDゲージの最大値が大幅にアップ
+    - Attack Multiply ×1.75 — 風属性の魔剣の攻撃力が絶大にアップ
+    - Defense Multiply ×1.25 — 風属性の魔剣の防御力がかなりアップ
+    - WeaponArtsHitCount Addition +50.0 — 風属性の魔剣のB.D.ヒット数を+50する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`155002`](weapons.json#L232020) 神剣クサナギノツルギ=レガリア【極】
+  - base_name: 神剣クサナギノツルギ=レガリア (costume: 極魔装)
+  - element=風(3) / type=長剣(1) / rarity=SS(4) / cv=潘めぐみ
+  - max stats: HP=16250 / ATK=21450 / DEF=15600 / SPD=25 / BREAK=3120
+  - hit_counts=[6, 3, 11] (3段)  motion_speed=[2.0/2.0/1.0]  mp=740
+  - three_size=73/56/70 / initial_slot=4
+  - BD: 護皇覇業ノ神剣 (arts_id=550)
+    - description: 敵全体に超絶強力な150連ダメージ＆数秒だけ時を止める
+    - cost=9 / hit_count=150 / value=4.0 / additional_value=0.0
+  - innate skills (6):
+    - SapphireDrop Multiply ×4.0 — 自分の獲得するサファイアの量が絶大に増加
+    - BlazeGaugeMaxLevel Addition +10.0 — BDゲージの最大値が絶大にアップ
+    - Attack Multiply ×2.0 — 風属性の魔剣の攻撃力が超絶大アップ
+    - Defense Multiply ×1.5 — 風属性の魔剣の防御力が大幅にアップ
+    - WeaponArtsHitCount Addition +50.0 — 風属性の魔剣のB.D.ヒット数を+50する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`155601`](weapons.json#L234165) 灼腕ターロス
+  - base_name: 灼腕ターロス (costume: 魔装)
+  - element=火(1) / type=拳闘(10) / rarity=S(3) / cv=篠原侑
+  - max stats: HP=3500 / ATK=10000 / DEF=5500 / SPD=28 / BREAK=2500
+  - hit_counts=[3, 3, 5] (3段)  motion_speed=[3.6/3.6/1.5]  mp=280
+  - three_size=72/55/76 / initial_slot=4
+  - BD: シャイネス･オーバーヒート (arts_id=556)
+    - description: 敵全体に超強力な20連ダメージ＆5秒だけ攻撃2倍
+    - cost=4 / hit_count=20 / value=3.87 / additional_value=0.0
+  - innate skills (3):
+    - Vitality_Attack Multiply ×1.8 — 残HPが多いほど攻撃力が大幅にアップ
+    - Defense Multiply ×1.25 — 火属性の魔剣の防御力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`155602`](weapons.json#L234341) 灼腕ターロス【極】
+  - base_name: 灼腕ターロス (costume: 極魔装)
+  - element=火(1) / type=拳闘(10) / rarity=S(3) / cv=篠原侑
+  - max stats: HP=4550 / ATK=13000 / DEF=7150 / SPD=28 / BREAK=3250
+  - hit_counts=[4, 3, 8] (3段)  motion_speed=[3.6/3.6/1.5]  mp=280
+  - three_size=72/55/76 / initial_slot=5
+  - BD: シャイネス･オーバーヒート (arts_id=556)
+    - description: 敵全体に超強力な20連ダメージ＆5秒だけ攻撃2倍
+    - cost=4 / hit_count=20 / value=3.87 / additional_value=0.0
+  - innate skills (4):
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - Defense Multiply ×1.5 — 火属性の魔剣の防御力が大幅にアップ
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`155603`](weapons.json#L234536) 灼腕ターロス【極弐】
+  - base_name: 灼腕ターロス (costume: 極弐魔装)
+  - element=火(1) / type=拳闘(10) / rarity=S(3) / cv=篠原侑
+  - max stats: HP=5920 / ATK=16900 / DEF=9300 / SPD=31 / BREAK=4230
+  - hit_counts=[5, 4, 8] (3段)  motion_speed=[3.0/3.0/1.2]  mp=310
+  - three_size=72/55/76 / initial_slot=6
+  - BD: シャイニング･スーパーノヴァ (arts_id=10556)
+    - description: 敵全体に超強力な20連ダメージ＆5秒だけ攻撃2倍
+    - cost=4 / hit_count=20 / value=3.87 / additional_value=0.0
+  - innate skills (4):
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - Defense Multiply ×1.74232 — 火属性の魔剣の防御力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`156301`](weapons.json#L237247) 偽聖剣エクスカリバー≠ロスト
+  - base_name: 偽聖剣エクスカリバー≠ロスト (costume: 魔装)
+  - element=光(4) / type=投擲(9) / rarity=SS(4) / cv=長縄まりあ
+  - max stats: HP=16500 / ATK=13600 / DEF=9500 / SPD=36 / BREAK=3200
+  - hit_counts=[11, 2, 5] (3段)  motion_speed=[2.0/1.8/1.2]  mp=660
+  - three_size=75/51/75 / initial_slot=3
+  - BD: ERASE≠VICE《遵奉せし真約の刃》 (arts_id=563)
+    - description: 敵全体に超絶強力な106連ダメージ＆1wave自身ﾓｰｼｮﾝ13倍＆ダメージ上限13億上昇
+    - cost=9 / hit_count=106 / value=3.0 / additional_value=0.0
+  - innate skills (6):
+    - Attack Multiply ×2.0 — 光属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値が大幅UP】
+    - MotionSpeed Multiply ×2.66 — 自身の攻撃モーションが超絶大に加速【熟度UPにつれてさらに効果値が大幅UP】
+    - Attack Multiply ×5.0 — 自身の攻撃力が5倍
+    - BlazeAbsorb Repel_Percent ×100.0 — 光属性の勇気分解を完全回避
+    - SapphireDrop Multiply ×3.0 — 自分の獲得するサファイアの量が大幅に増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`156302`](weapons.json#L237492) 偽聖剣エクスカリバー≠ロスト【極】
+  - base_name: 偽聖剣エクスカリバー≠ロスト (costume: 極魔装)
+  - element=光(4) / type=投擲(9) / rarity=SS(4) / cv=長縄まりあ
+  - max stats: HP=21450 / ATK=17680 / DEF=12350 / SPD=36 / BREAK=4160
+  - hit_counts=[12, 2, 8] (3段)  motion_speed=[2.0/1.8/1.2]  mp=660
+  - three_size=75/51/75 / initial_slot=4
+  - BD: ERASE≠VICE《遵奉せし真約の刃》 (arts_id=563)
+    - description: 敵全体に超絶強力な106連ダメージ＆1wave自身ﾓｰｼｮﾝ13倍＆ダメージ上限13億上昇
+    - cost=9 / hit_count=106 / value=3.0 / additional_value=0.0
+  - innate skills (6):
+    - Attack Multiply ×2.0 — 光属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値が大幅UP】
+    - MotionSpeed Multiply ×2.66 — 自身の攻撃モーションが超絶大に加速【熟度UPにつれてさらに効果値が大幅UP】
+    - Attack Multiply ×5.0 — 自身の攻撃力が5倍
+    - BlazeAbsorb Repel_Percent ×100.0 — 光属性の勇気分解を完全回避
+    - SapphireDrop Multiply ×4.0 — 自分の獲得するサファイアの量が絶大に増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`156601`](weapons.json#L238665) マトリカリア
+  - base_name: マトリカリア (costume: 魔装)
+  - element=水(2) / type=大鎌(12) / rarity=SS(4) / cv=富田美憂
+  - max stats: HP=10200 / ATK=12900 / DEF=9000 / SPD=30 / BREAK=6200
+  - hit_counts=[2, 5, 7] (3段)  motion_speed=[3.0/2.2/1.1]  mp=460
+  - three_size=60/55/67 / initial_slot=2
+  - BD: 少女劇毒【Paralytic Girlish Poison】 (arts_id=566)
+    - description: 敵全体に超絶強力な40連ダメージ＆敵を数秒だけ麻痺
+    - cost=7 / hit_count=40 / value=4.6 / additional_value=0.0
+  - innate skills (6):
+    - Attack Multiply ×13.0 — 大鎌の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 戦斧の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 拳闘の魔剣の攻撃力が13倍アップ
+    - HP Multiply ×1.5 — 全属性の魔剣のHPが大幅にアップ
+    - MotionSpeed Multiply ×2.0 — 全属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`156602`](weapons.json#L238898) マトリカリア【極】
+  - base_name: マトリカリア (costume: 極魔装)
+  - element=水(2) / type=大鎌(12) / rarity=SS(4) / cv=富田美憂
+  - max stats: HP=13260 / ATK=16770 / DEF=11700 / SPD=30 / BREAK=8060
+  - hit_counts=[3, 5, 10] (3段)  motion_speed=[3.0/2.2/1.1]  mp=460
+  - three_size=60/55/67 / initial_slot=3
+  - BD: 少女劇毒【Paralytic Girlish Poison】 (arts_id=566)
+    - description: 敵全体に超絶強力な40連ダメージ＆敵を数秒だけ麻痺
+    - cost=7 / hit_count=40 / value=4.6 / additional_value=0.0
+  - innate skills (6):
+    - Attack Multiply ×13.0 — 大鎌の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 戦斧の魔剣の攻撃力が13倍アップ
+    - Attack Multiply ×13.0 — 拳闘の魔剣の攻撃力が13倍アップ
+    - HP Multiply ×1.75 — 全属性の魔剣のHPが絶大にアップ
+    - MotionSpeed Multiply ×2.33 — 全属性の魔剣の攻撃モーションが絶大に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`156701`](weapons.json#L239131) レゾンデートル=ランベルセ
+  - base_name: レゾンデートル=ランベルセ (costume: 魔装)
+  - element=火(1) / type=大鎌(12) / rarity=SS(4) / cv=高野麻里佳
+  - max stats: HP=7000 / ATK=11000 / DEF=8000 / SPD=28 / BREAK=1300
+  - hit_counts=[7, 7, 7] (3段)  motion_speed=[3.0/2.0/1.2]  mp=500
+  - three_size=60/47/59 / initial_slot=3
+  - BD: Tuer le Temps【其れは天獄無き故の戯曲】 (arts_id=567)
+    - description: 敵全体に超絶強力な49連ダメージ＆30秒間攻撃力1.5倍
+    - cost=7 / hit_count=49 / value=3.72 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.33 — 全属性の魔剣の攻撃モーションが絶大に加速
+    - Speed Multiply ×1.25 — 全属性の魔剣の行動速度がかなりアップ
+    - AllTarget Multiply ×0.8 — 攻撃力はやや下がるが自分の攻撃範囲が敵全体になる
+    - Attack Multiply ×13.0 — 大鎌の魔剣の攻撃力が13倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`156702`](weapons.json#L239345) レゾンデートル=ランベルセ【極】
+  - base_name: レゾンデートル=ランベルセ (costume: 極魔装)
+  - element=火(1) / type=大鎌(12) / rarity=SS(4) / cv=高野麻里佳
+  - max stats: HP=9100 / ATK=14300 / DEF=10400 / SPD=28 / BREAK=1690
+  - hit_counts=[8, 7, 10] (3段)  motion_speed=[3.0/2.0/1.2]  mp=500
+  - three_size=60/47/59 / initial_slot=4
+  - BD: Tuer le Temps【其れは天獄無き故の戯曲】 (arts_id=567)
+    - description: 敵全体に超絶強力な49連ダメージ＆30秒間攻撃力1.5倍
+    - cost=7 / hit_count=49 / value=3.72 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.66 — 全属性の魔剣の攻撃モーションが超絶大に加速
+    - Speed Multiply ×1.5 — 全属性の魔剣の行動速度が大幅にアップ
+    - AllTarget Multiply ×1.0 — 攻撃力を下げずに自分の攻撃範囲が敵全体になる
+    - Attack Multiply ×13.0 — 大鎌の魔剣の攻撃力が13倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`156901`](weapons.json#L239949) マンイーター=スピカ
+  - base_name: マンイーター=スピカ (costume: 魔装)
+  - element=水(2) / type=投擲(9) / rarity=SS(4) / cv=金元寿子
+  - max stats: HP=5300 / ATK=23000 / DEF=8200 / SPD=40 / BREAK=8000
+  - hit_counts=[5, 5, 6] (3段)  motion_speed=[2.1/2.1/1.2]  mp=390
+  - three_size=72/54/72 / initial_slot=3
+  - BD: 榮轟皆毀＝嚇シテ冥フ幾星葬 (arts_id=569)
+    - description: 敵全体に超強力な45連ダメージ＆30秒間防御力2倍
+    - cost=6 / hit_count=45 / value=2.89 / additional_value=0.0
+  - innate skills (7):
+    - RemHP_Attack Multiply ×2.5 — 残HPが少ないほど攻撃力がアップ(最大2.5倍)
+    - RemHP_Speed Multiply ×2.5 — 残HPが少ないほどスピードがアップ(最大2.5倍)
+    - RemHP_MotionSpeed Multiply ×2.5 — 残HPが少ないほどモーション速度がアップ(最大2.5倍)
+    - RemHP_Sapphire Multiply ×2.5 — 残HPが少ないほどサファイア獲得量がアップ(最大2.5倍)
+    - RemHP_PlayerHit Multiply ×1.3 — 残HPが少ないほど命中率がアップ（最大1.3倍）
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`156902`](weapons.json#L240201) マンイーター=スピカ【極】
+  - base_name: マンイーター=スピカ (costume: 極魔装)
+  - element=水(2) / type=投擲(9) / rarity=SS(4) / cv=金元寿子
+  - max stats: HP=6890 / ATK=29900 / DEF=10660 / SPD=40 / BREAK=10400
+  - hit_counts=[6, 5, 9] (3段)  motion_speed=[2.1/2.1/1.2]  mp=390
+  - three_size=72/54/72 / initial_slot=4
+  - BD: 榮轟皆毀＝嚇シテ冥フ幾星葬 (arts_id=569)
+    - description: 敵全体に超強力な45連ダメージ＆30秒間防御力2倍
+    - cost=6 / hit_count=45 / value=2.89 / additional_value=0.0
+  - innate skills (7):
+    - RemHP_Attack Multiply ×2.5 — 残HPが少ないほど攻撃力がアップ(最大2.5倍)
+    - RemHP_Speed Multiply ×2.5 — 残HPが少ないほどスピードがアップ(最大2.5倍)
+    - RemHP_MotionSpeed Multiply ×2.5 — 残HPが少ないほどモーション速度がアップ(最大2.5倍)
+    - RemHP_Sapphire Multiply ×2.5 — 残HPが少ないほどサファイア獲得量がアップ(最大2.5倍)
+    - RemHP_PlayerHit Multiply ×1.3 — 残HPが少ないほど命中率がアップ（最大1.3倍）
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`157201`](weapons.json#L241233) バロックフロート
+  - base_name: バロックフロート (costume: 魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=天城サリー
+  - max stats: HP=6600 / ATK=2900 / DEF=7700 / SPD=31 / BREAK=700
+  - hit_counts=[4, 6, 10] (3段)  motion_speed=[2.5/2.5/1.1]  mp=222
+  - three_size=フラウの方が大きいよ/57/80 / initial_slot=2
+  - BD: 極激の旋律【ディ･モルト･ヴィヴァーチェ】 (arts_id=572)
+    - description: 敵全体に超強力な76連ダメージ＆30秒ブレイク力1.3倍
+    - cost=7 / hit_count=76 / value=1.66 / additional_value=0.0
+  - innate skills (3):
+    - MotionSpeed Multiply ×2.0 — 光属性の魔剣の攻撃モーションが大幅に加速
+    - MotionSpeed Multiply ×1.3 — 光属性の魔剣の攻撃モーションが加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`157202`](weapons.json#L241409) バロックフロート【極】
+  - base_name: バロックフロート (costume: 極魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=天城サリー
+  - max stats: HP=8580 / ATK=3770 / DEF=10010 / SPD=31 / BREAK=910
+  - hit_counts=[5, 6, 13] (3段)  motion_speed=[2.5/2.5/1.1]  mp=222
+  - three_size=フラウの方が大きいよ/57/80 / initial_slot=3
+  - BD: 極激の旋律【ディ･モルト･ヴィヴァーチェ】 (arts_id=572)
+    - description: 敵全体に超強力な76連ダメージ＆30秒ブレイク力1.3倍
+    - cost=7 / hit_count=76 / value=1.66 / additional_value=0.0
+  - innate skills (3):
+    - MotionSpeed Multiply ×2.33 — 光属性の魔剣の攻撃モーションが絶大に加速
+    - MotionSpeed Multiply ×1.5 — 光属性の魔剣の攻撃モーションがかなり加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`157203`](weapons.json#L241585) バロックフロート【極弐】
+  - base_name: バロックフロート (costume: 極弐魔装)
+  - element=光(4) / type=杖棒(4) / rarity=S(3) / cv=天城サリー
+  - max stats: HP=11160 / ATK=5470 / DEF=13020 / SPD=34 / BREAK=1190
+  - hit_counts=[6, 7, 13] (3段)  motion_speed=[2.5/2.5/1.1]  mp=244
+  - three_size=フラウの方が大きいよ/57/80 / initial_slot=4
+  - BD: 響心の協奏【ヴィヴァーチェ・コン・フオーコ】 (arts_id=10572)
+    - description: 敵全体に超強力な76連ダメージ＆30秒ブレイク力1.3倍
+    - cost=7 / hit_count=76 / value=1.66 / additional_value=0.0
+  - innate skills (3):
+    - MotionSpeed Multiply ×2.33 — 光属性の魔剣の攻撃モーションが絶大に加速
+    - MotionSpeed Multiply ×2.0 — 光属性の魔剣の攻撃モーションが大幅に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`157501`](weapons.json#L242579) 寅王ふうり
+  - base_name: 寅王ふうり (costume: 魔装)
+  - element=光(4) / type=杖棒(4) / rarity=SS(4) / cv=桑原由気
+  - max stats: HP=12000 / ATK=29000 / DEF=10900 / SPD=38 / BREAK=5200
+  - hit_counts=[3, 3, 4] (3段)  motion_speed=[2.2/2.2/1.2]  mp=334
+  - three_size=73/53/74 / initial_slot=3
+  - BD: 寅王戦陣･騎虎の覇濤 (arts_id=575)
+    - description: 敵全体に超絶強力な80連ダメージ＆10秒間攻撃力2倍
+    - cost=9 / hit_count=80 / value=2.95 / additional_value=0.0
+  - innate skills (4):
+    - DamageLimitBreak Addition +1594900000.0 — 味方全体のダメージ上限が16億アップ【熟度UPにつれてさらに効果値UP(最大約21億)】
+    - Attack Multiply ×1.75 — 全属性の魔剣の攻撃力が絶大にアップ
+    - Attack Multiply ×1.25 — 全属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`157502`](weapons.json#L242774) 寅王ふうり【極】
+  - base_name: 寅王ふうり (costume: 極魔装)
+  - element=光(4) / type=杖棒(4) / rarity=SS(4) / cv=桑原由気
+  - max stats: HP=15600 / ATK=37700 / DEF=14170 / SPD=38 / BREAK=6760
+  - hit_counts=[4, 3, 7] (3段)  motion_speed=[2.2/2.2/1.2]  mp=334
+  - three_size=73/53/74 / initial_slot=4
+  - BD: 寅王戦陣･騎虎の覇濤 (arts_id=575)
+    - description: 敵全体に超絶強力な80連ダメージ＆10秒間攻撃力2倍
+    - cost=9 / hit_count=80 / value=2.95 / additional_value=0.0
+  - innate skills (4):
+    - DamageLimitBreak Addition +1594900000.0 — 味方全体のダメージ上限が16億アップ【熟度UPにつれてさらに効果値UP(最大約21億)】
+    - Attack Multiply ×2.0 — 全属性の魔剣の攻撃力が超絶大アップ
+    - Attack Multiply ×1.5 — 全属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`157801`](weapons.json#L243863) 仙刀フツノミタマ=小怺
+  - base_name: 仙刀フツノミタマ=小怺 (costume: 魔装)
+  - element=火(1) / type=太刀(3) / rarity=SS(4) / cv=安齋由香里
+  - max stats: HP=16500 / ATK=10500 / DEF=11500 / SPD=28 / BREAK=1900
+  - hit_counts=[7, 4, 5] (3段)  motion_speed=[2.0/2.0/1.1]  mp=470
+  - three_size=72/51/76 / initial_slot=2
+  - BD: 恋心零式｢霊薬・千代火鈴丹｣ (arts_id=578)
+    - description: 敵全体に超絶強力な75連ダメージ＆wave中、攻撃力1.2倍
+    - cost=6 / hit_count=75 / value=2.1 / additional_value=0.0
+  - innate skills (6):
+    - Heal Addition +500.0 — 味方全体が、非行動時にHPが徐々に大回復
+    - Vitality_Attack Multiply ×3.0 — 火属性の味方全体が、残HPが多いほど攻撃力がアップ(最大3倍)
+    - Vitality_Speed Multiply ×3.0 — 火属性の味方全体が、残HPが多いほどスピードがアップ(最大3倍)
+    - RemHP_Attack Multiply ×0.05 — 味方全体が、残HPが少ないほど攻撃力超大幅ダウン(最大0.05倍)
+    - DamageLimitBreak Addition +1000000000.0 — 火属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`157802`](weapons.json#L244096) 仙刀フツノミタマ=小怺【極】
+  - base_name: 仙刀フツノミタマ=小怺 (costume: 極魔装)
+  - element=火(1) / type=太刀(3) / rarity=SS(4) / cv=安齋由香里
+  - max stats: HP=21450 / ATK=13650 / DEF=14950 / SPD=28 / BREAK=2470
+  - hit_counts=[8, 4, 8] (3段)  motion_speed=[2.0/2.0/1.1]  mp=470
+  - three_size=72/51/76 / initial_slot=3
+  - BD: 恋心零式｢霊薬・千代火鈴丹｣ (arts_id=578)
+    - description: 敵全体に超絶強力な75連ダメージ＆wave中、攻撃力1.2倍
+    - cost=6 / hit_count=75 / value=2.1 / additional_value=0.0
+  - innate skills (6):
+    - Heal Addition +500.0 — 味方全体が、非行動時にHPが徐々に大回復
+    - Vitality_Attack Multiply ×3.0 — 火属性の味方全体が、残HPが多いほど攻撃力がアップ(最大3倍)
+    - Vitality_Speed Multiply ×3.0 — 火属性の味方全体が、残HPが多いほどスピードがアップ(最大3倍)
+    - RemHP_Attack Multiply ×0.05 — 味方全体が、残HPが少ないほど攻撃力超大幅ダウン(最大0.05倍)
+    - DamageLimitBreak Addition +1000000000.0 — 火属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`158601`](weapons.json#L247739) マカナ
+  - base_name: マカナ (costume: 魔装)
+  - element=風(3) / type=大鎌(12) / rarity=A(1) / cv=市川ひかる
+  - max stats: HP=3200 / ATK=1900 / DEF=1400 / SPD=19 / BREAK=800
+  - hit_counts=[1, 2, 3] (3段)  motion_speed=[2.5/2.0/1.0]  mp=150
+  - three_size=59/48/50 / initial_slot=1
+  - BD: マーシー･オブ･ザ･サン (arts_id=586)
+    - description: 敵全体に10連ダメージ＆30秒間攻撃力10%UP
+    - cost=5 / hit_count=10 / value=5.5 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.15 — 風属性の魔剣の攻撃モーションが少し加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`158602`](weapons.json#L247896) マカナ【極】
+  - base_name: マカナ (costume: 極魔装)
+  - element=風(3) / type=大鎌(12) / rarity=A(1) / cv=市川ひかる
+  - max stats: HP=4160 / ATK=2470 / DEF=1820 / SPD=19 / BREAK=1040
+  - hit_counts=[2, 2, 6] (3段)  motion_speed=[2.5/2.0/1.0]  mp=150
+  - three_size=59/48/50 / initial_slot=1
+  - BD: マーシー･オブ･ザ･サン (arts_id=586)
+    - description: 敵全体に10連ダメージ＆30秒間攻撃力10%UP
+    - cost=5 / hit_count=10 / value=5.5 / additional_value=0.0
+  - innate skills (2):
+    - MotionSpeed Multiply ×1.15 — 風属性の魔剣の攻撃モーションが少し加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`159401`](weapons.json#L250679) マタゴット=ノラ
+  - base_name: マタゴット=ノラ (costume: 魔装)
+  - element=風(3) / type=投擲(9) / rarity=SS(4) / cv=星谷美緒
+  - max stats: HP=11200 / ATK=15200 / DEF=12000 / SPD=26 / BREAK=2600
+  - hit_counts=[2, 4, 14] (3段)  motion_speed=[2.0/1.8/1.4]  mp=560
+  - three_size=99/58/84 / initial_slot=2
+  - BD: メタモルキャットパラダイム (arts_id=594)
+    - description: 敵全体に超絶強力な54連ダメージ＆wave中、味方の攻撃力とﾓｰｼｮﾝ速度とスピードが30倍
+    - cost=8 / hit_count=54 / value=3.89 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.325 — 風属性の魔剣の攻撃モーションが絶大に加速【熟度UPにつれてさらに効果値UP】
+    - Speed Multiply ×1.75 — 風属性の魔剣の行動速度が絶大にアップ
+    - GuardBreak Multiply ×1.25 — 風属性の魔剣がかなりガードブレイクしやすく
+    - Attack Multiply ×1.25 — 風属性の魔剣の攻撃力がかなりアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`159402`](weapons.json#L250917) マタゴット=ノラ【極】
+  - base_name: マタゴット=ノラ (costume: 極魔装)
+  - element=風(3) / type=投擲(9) / rarity=SS(4) / cv=星谷美緒
+  - max stats: HP=14560 / ATK=19760 / DEF=15600 / SPD=26 / BREAK=3380
+  - hit_counts=[3, 4, 17] (3段)  motion_speed=[2.0/1.8/1.4]  mp=560
+  - three_size=99/58/84 / initial_slot=3
+  - BD: メタモルキャットパラダイム (arts_id=594)
+    - description: 敵全体に超絶強力な54連ダメージ＆wave中、味方の攻撃力とﾓｰｼｮﾝ速度とスピードが30倍
+    - cost=8 / hit_count=54 / value=3.89 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.652 — 風属性の魔剣の攻撃モーションが超絶大に加速【熟度UPにつれてさらに効果値UP】
+    - Speed Multiply ×2.0 — 風属性の魔剣の行動速度が超絶大アップ
+    - GuardBreak Multiply ×1.5 — 風属性の魔剣が大幅にガードブレイクしやすく
+    - Attack Multiply ×1.5 — 風属性の魔剣の攻撃力が大幅にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`159701`](weapons.json#L251973) 清香のカモミール
+  - base_name: 清香のカモミール (costume: 魔装)
+  - element=風(3) / type=大鎌(12) / rarity=SS(4) / cv=山崎エリイ
+  - max stats: HP=14400 / ATK=19700 / DEF=11800 / SPD=29 / BREAK=2300
+  - hit_counts=[5, 2, 6] (3段)  motion_speed=[2.2/2.0/1.1]  mp=450
+  - three_size=70/52/68 / initial_slot=3
+  - BD: 少女偶話【Paralyze Idola Basil-Risk】 (arts_id=597)
+    - description: 敵全体に超絶強力な39連ダメージ＆敵を数秒だけ麻痺させて味方のHP回復
+    - cost=9 / hit_count=39 / value=7.0 / additional_value=0.0
+  - innate skills (6):
+    - WeaponArtsCost Addition +-2.0 — 戦闘時に編成魔剣全てのB.D.コストを-2
+    - WeaponArtsHitCount Addition +20.0 — 味方全体のB.D.ヒット数が＋20
+    - WeaponArtsHitCount Multiply ×1.5 — 味方全体のB.D.ヒット数がさらに50%アップ
+    - MotionSpeed Multiply ×2.325 — 全属性の魔剣の攻撃モーションが絶大に加速【熟度UPにつれてさらに効果値UP】
+    - SapphireDrop Multiply ×1.5 — 自分の獲得するサファイア量が少し増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`159702`](weapons.json#L252218) 清香のカモミール【極】
+  - base_name: 清香のカモミール (costume: 極魔装)
+  - element=風(3) / type=大鎌(12) / rarity=SS(4) / cv=山崎エリイ
+  - max stats: HP=18720 / ATK=25610 / DEF=15340 / SPD=29 / BREAK=2990
+  - hit_counts=[6, 2, 9] (3段)  motion_speed=[2.2/2.0/1.1]  mp=450
+  - three_size=70/52/68 / initial_slot=4
+  - BD: 少女偶話【Paralyze Idola Basil-Risk】 (arts_id=597)
+    - description: 敵全体に超絶強力な39連ダメージ＆敵を数秒だけ麻痺させて味方のHP回復
+    - cost=9 / hit_count=39 / value=7.0 / additional_value=0.0
+  - innate skills (6):
+    - WeaponArtsCost Addition +-2.0 — 戦闘時に編成魔剣全てのB.D.コストを-2
+    - WeaponArtsHitCount Addition +20.0 — 味方全体のB.D.ヒット数が＋20
+    - WeaponArtsHitCount Multiply ×1.5 — 味方全体のB.D.ヒット数がさらに50%アップ
+    - MotionSpeed Multiply ×2.652 — 全属性の魔剣の攻撃モーションが超絶大に加速【熟度UPにつれてさらに効果値UP】
+    - SapphireDrop Multiply ×2.0 — 自分の獲得するサファイアの量がかなり増加
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`160501`](weapons.json#L254951) 司書王使･阿形
+  - base_name: 司書王使･阿形 (costume: 魔装)
+  - element=光(4) / type=太刀(3) / rarity=S(3) / cv=白砂沙帆
+  - max stats: HP=7700 / ATK=7600 / DEF=5540 / SPD=30 / BREAK=1700
+  - hit_counts=[2, 4, 6] (3段)  motion_speed=[2.0/2.0/1.2]  mp=210
+  - three_size=68/53/74 / initial_slot=2
+  - BD: 阿形先刃･阿吽之太刀 (arts_id=605)
+    - description: 敵全体に超絶強力な30連ダメージ＆敵を強制ブレイク
+    - cost=5 / hit_count=30 / value=6.0 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.4969 — 全属性の魔剣の攻撃力が大幅にアップ【熟度UPにつれてさらに効果値UP】
+    - Attack Multiply ×1.5 — 光属性の魔剣の攻撃力が大幅にアップ
+    - Attack Multiply ×1.5 — 闇属性の魔剣の攻撃力が大幅にアップ
+    - DamageLimitBreak Addition +130000000.0 — 司書王使･吽形と同編成で、味方全体のダメージ上限が1.3億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`160502`](weapons.json#L255165) 司書王使･阿形【極】
+  - base_name: 司書王使･阿形 (costume: 極魔装)
+  - element=光(4) / type=太刀(3) / rarity=S(3) / cv=白砂沙帆
+  - max stats: HP=10000 / ATK=9870 / DEF=7200 / SPD=30 / BREAK=2210
+  - hit_counts=[3, 5, 7] (3段)  motion_speed=[2.0/2.0/1.2]  mp=210
+  - three_size=68/53/74 / initial_slot=3
+  - BD: 阿形先刃･阿吽之太刀 (arts_id=605)
+    - description: 敵全体に超絶強力な30連ダメージ＆敵を強制ブレイク
+    - cost=5 / hit_count=30 / value=6.0 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.74232 — 全属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Attack Multiply ×1.75 — 光属性の魔剣の攻撃力が絶大にアップ
+    - Attack Multiply ×1.75 — 闇属性の魔剣の攻撃力が絶大にアップ
+    - DamageLimitBreak Addition +130000000.0 — 司書王使･吽形と同編成で、味方全体のダメージ上限が1.3億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`160601`](weapons.json#L255379) 司書王使･吽形
+  - base_name: 司書王使･吽形 (costume: 魔装)
+  - element=闇(5) / type=太刀(3) / rarity=S(3) / cv=白砂沙帆
+  - max stats: HP=9470 / ATK=7340 / DEF=6620 / SPD=30 / BREAK=1670
+  - hit_counts=[6, 4, 2] (3段)  motion_speed=[2.0/2.0/1.2]  mp=230
+  - three_size=68/53/74 / initial_slot=2
+  - BD: 吽形終擊･阿吽之太刀 (arts_id=606)
+    - description: 敵全体に超強力な43連ダメージ＆一瞬だけ敵の動きを止める
+    - cost=5 / hit_count=43 / value=2.5 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×1.995 — 全属性の魔剣の攻撃モーションが大幅に加速【熟度UPにつれてさらに効果値UP】
+    - MotionSpeed Multiply ×2.0 — 闇属性の魔剣の攻撃モーションが大幅に加速
+    - MotionSpeed Multiply ×2.0 — 光属性の魔剣の攻撃モーションが大幅に加速
+    - HitCount Addition +1.0 — 司書王使･阿形と同編成で、味方全体の1撃目2撃目3撃目のヒット数が+1
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`160602`](weapons.json#L255593) 司書王使･吽形【極】
+  - base_name: 司書王使･吽形 (costume: 極魔装)
+  - element=闇(5) / type=太刀(3) / rarity=S(3) / cv=白砂沙帆
+  - max stats: HP=12300 / ATK=9530 / DEF=8600 / SPD=30 / BREAK=2170
+  - hit_counts=[7, 5, 3] (3段)  motion_speed=[2.0/2.0/1.2]  mp=230
+  - three_size=68/53/74 / initial_slot=3
+  - BD: 吽形終擊･阿吽之太刀 (arts_id=606)
+    - description: 敵全体に超強力な43連ダメージ＆一瞬だけ敵の動きを止める
+    - cost=5 / hit_count=43 / value=2.5 / additional_value=0.0
+  - innate skills (5):
+    - MotionSpeed Multiply ×2.325 — 全属性の魔剣の攻撃モーションが絶大に加速【熟度UPにつれてさらに効果値UP】
+    - MotionSpeed Multiply ×2.33 — 闇属性の魔剣の攻撃モーションが絶大に加速
+    - MotionSpeed Multiply ×2.33 — 光属性の魔剣の攻撃モーションが絶大に加速
+    - HitCount Addition +1.0 — 司書王使･阿形と同編成で、味方全体の1撃目2撃目3撃目のヒット数が+1
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`160701`](weapons.json#L255807) リーゼロッテ=ビースト
+  - base_name: リーゼロッテ=ビースト (costume: 魔装)
+  - element=火(1) / type=魔典(11) / rarity=SS(4) / cv=小倉唯
+  - max stats: HP=7000 / ATK=9690 / DEF=13130 / SPD=10 / BREAK=4030
+  - hit_counts=[4, 3, 9] (3段)  motion_speed=[2.0/1.6/1.1]  mp=540
+  - three_size=74/55/77 / initial_slot=2
+  - BD: 淡紅色を綴じし月詠獣牙 (arts_id=607)
+    - description: 敵全体に超強力な36連ダメージ＆数秒間スピード暴走
+    - cost=4 / hit_count=36 / value=2.8 / additional_value=0.0
+  - innate skills (6):
+    - HitCount Addition +1.951 — 火属性の味方全体の1撃目2撃目3撃目のヒット数を+2する【熟度21,41,60,80,99をそれぞれ超えると+1ずつ効果値UP】
+    - SapphireDrop Multiply ×2.0 — 自分の獲得するサファイアの量がかなり増加
+    - Attack Multiply ×1.75 — 火属性の魔剣の攻撃力が絶大にアップ
+    - FellDown_Speed Multiply ×0.2 — 同セットの魔剣が倒されると自身のスピードが超ダウン
+    - AllTarget Multiply ×1.0 — 攻撃力を下げずに全魔剣の攻撃範囲が敵全体になる
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`160702`](weapons.json#L256040) リーゼロッテ=ビースト【極】
+  - base_name: リーゼロッテ=ビースト (costume: 極魔装)
+  - element=火(1) / type=魔典(11) / rarity=SS(4) / cv=小倉唯
+  - max stats: HP=9100 / ATK=12600 / DEF=17070 / SPD=10 / BREAK=5240
+  - hit_counts=[5, 3, 12] (3段)  motion_speed=[2.0/1.6/1.1]  mp=540
+  - three_size=74/55/77 / initial_slot=3
+  - BD: 淡紅色を綴じし月詠獣牙 (arts_id=607)
+    - description: 敵全体に超強力な36連ダメージ＆数秒間スピード暴走
+    - cost=4 / hit_count=36 / value=2.8 / additional_value=0.0
+  - innate skills (6):
+    - HitCount Addition +1.951 — 火属性の味方全体の1撃目2撃目3撃目のヒット数を+2する【熟度21,41,60,80,99をそれぞれ超えると+1ずつ効果値UP】
+    - SapphireDrop Multiply ×3.0 — 自分の獲得するサファイアの量が大幅に増加
+    - Attack Multiply ×2.0 — 火属性の魔剣の攻撃力が超絶大アップ
+    - FellDown_Speed Multiply ×0.2 — 同セットの魔剣が倒されると自身のスピードが超ダウン
+    - AllTarget Multiply ×1.0 — 攻撃力を下げずに全魔剣の攻撃範囲が敵全体になる
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`161201`](weapons.json#L257919) 卯王ミオ
+  - base_name: 卯王ミオ (costume: 魔装)
+  - element=風(3) / type=杖棒(4) / rarity=SS(4) / cv=富田美憂
+  - max stats: HP=10000 / ATK=14240 / DEF=11480 / SPD=36 / BREAK=3660
+  - hit_counts=[6, 7, 10] (3段)  motion_speed=[2.0/1.8/1.1]  mp=280
+  - three_size=88/56/78 / initial_slot=2
+  - BD: 指斬りげんまん恋結び (arts_id=612)
+    - description: 敵全体に消費ゲージ数に応じた77連ダメージ＆敵を強制ブレイク＆24秒間、敵の動きを止める
+    - cost=4 / hit_count=77 / value=0.04 / additional_value=10.0
+  - innate skills (5):
+    - DamageLimitBreak Addition +1000000000.0 — 味方全体のダメージ上限が10億アップ
+    - MotionSpeed Multiply ×2.325 — 全属性の魔剣の攻撃モーションが絶大に加速【熟度UPにつれてさらに効果値UP】
+    - Enemy_BreakAttack Multiply ×3.5 — ブレイク時に風属性の魔剣の攻撃力が3.5倍アップ        
+    - BlazeGauge Addition +150.0 — バトル開始時に、風属性魔剣の数に応じてブレイズゲージが上昇する(最大4.5ゲージ)
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`161202`](weapons.json#L258145) 卯王ミオ【極】
+  - base_name: 卯王ミオ (costume: 極魔装)
+  - element=風(3) / type=杖棒(4) / rarity=SS(4) / cv=富田美憂
+  - max stats: HP=13000 / ATK=18500 / DEF=14920 / SPD=36 / BREAK=4750
+  - hit_counts=[7, 7, 13] (3段)  motion_speed=[2.0/1.8/1.1]  mp=280
+  - three_size=88/56/78 / initial_slot=3
+  - BD: 指斬りげんまん恋結び (arts_id=612)
+    - description: 敵全体に消費ゲージ数に応じた77連ダメージ＆敵を強制ブレイク＆24秒間、敵の動きを止める
+    - cost=4 / hit_count=77 / value=0.04 / additional_value=10.0
+  - innate skills (5):
+    - DamageLimitBreak Addition +1000000000.0 — 味方全体のダメージ上限が10億アップ
+    - MotionSpeed Multiply ×2.652 — 全属性の魔剣の攻撃モーションが超絶大に加速【熟度UPにつれてさらに効果値UP】
+    - Enemy_BreakAttack Multiply ×3.5 — ブレイク時に風属性の魔剣の攻撃力が3.5倍アップ        
+    - BlazeGauge Addition +150.0 — バトル開始時に、風属性魔剣の数に応じてブレイズゲージが上昇する(最大4.5ゲージ)
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`161401`](weapons.json#L258371) ウスサマ
+  - base_name: ウスサマ (costume: 魔装)
+  - element=火(1) / type=魔典(11) / rarity=A(1) / cv=稲垣好
+  - max stats: HP=2730 / ATK=1040 / DEF=790 / SPD=16 / BREAK=380
+  - hit_counts=[4, 3, 7] (3段)  motion_speed=[3.0/3.0/1.2]  mp=75
+  - three_size=70/68/73 / initial_slot=1
+  - BD: 完全消毒ウスサマファイアー (arts_id=614)
+    - description: 敵全体に15連ダメージ＆10秒間攻撃力10%UP
+    - cost=4 / hit_count=15 / value=2.87 / additional_value=0.0
+  - innate skills (2):
+    - HitCount Addition +1.0 — 火属性の魔剣の1撃目2撃目3撃目のヒット数を+1する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`161402`](weapons.json#L258528) ウスサマ【極】
+  - base_name: ウスサマ (costume: 極魔装)
+  - element=火(1) / type=魔典(11) / rarity=A(1) / cv=稲垣好
+  - max stats: HP=3540 / ATK=1340 / DEF=1020 / SPD=16 / BREAK=490
+  - hit_counts=[5, 3, 10] (3段)  motion_speed=[3.0/3.0/1.2]  mp=75
+  - three_size=70/68/73 / initial_slot=1
+  - BD: 完全消毒ウスサマファイアー (arts_id=614)
+    - description: 敵全体に15連ダメージ＆10秒間攻撃力10%UP
+    - cost=4 / hit_count=15 / value=2.87 / additional_value=0.0
+  - innate skills (2):
+    - HitCount Addition +1.0 — 火属性の魔剣の1撃目2撃目3撃目のヒット数を+1する
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`161901`](weapons.json#L260325) 天煌の冥ミステリオン
+  - base_name: 天煌の冥ミステリオン (costume: 魔装)
+  - element=闇(5) / type=大鎌(12) / rarity=SS(4) / cv=秋奈
+  - max stats: HP=11700 / ATK=20720 / DEF=8970 / SPD=22 / BREAK=5560
+  - hit_counts=[2, 4, 8] (3段)  motion_speed=[2.0/2.0/1.0]  mp=777
+  - three_size=90/51/71 / initial_slot=2
+  - BD: 煌の十天･朧なる神の秘儀再臨 (arts_id=619)
+    - description: 敵全体に超絶強力な7連ダメージ＆77秒間、自身のHPが徐々に回復
+    - cost=7 / hit_count=7 / value=27.0 / additional_value=0.0
+  - innate skills (6):
+    - HitCount Addition +1.951 — 闇属性の味方全体の1～3撃目ヒット数を+2する【熟度21,41,60,80,99でさらに+1(最大+7)】
+    - MotionSpeed Multiply ×2.325 — 闇属性の魔剣の攻撃モーションが絶大に加速【熟度UPにつれてさらに効果値UP】
+    - GuardBreak Multiply ×1.75 — 闇属性の魔剣が絶大にガードブレイクしやすく
+    - Enemy_BreakAttack Multiply ×3.5 — ブレイク時に闇属性の魔剣の攻撃力が3.5倍アップ
+    - MotionSpeed Multiply ×0.2 — 火属性の魔剣のモーション速度が超絶大にダウン
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`161902`](weapons.json#L260558) 天煌の冥ミステリオン【極】
+  - base_name: 天煌の冥ミステリオン (costume: 極魔装)
+  - element=闇(5) / type=大鎌(12) / rarity=SS(4) / cv=秋奈
+  - max stats: HP=15200 / ATK=26930 / DEF=11650 / SPD=22 / BREAK=7220
+  - hit_counts=[3, 4, 11] (3段)  motion_speed=[2.0/2.0/1.0]  mp=777
+  - three_size=90/51/71 / initial_slot=3
+  - BD: 煌の十天･朧なる神の秘儀再臨 (arts_id=619)
+    - description: 敵全体に超絶強力な7連ダメージ＆77秒間、自身のHPが徐々に回復
+    - cost=7 / hit_count=7 / value=27.0 / additional_value=0.0
+  - innate skills (6):
+    - HitCount Addition +1.951 — 闇属性の味方全体の1～3撃目ヒット数を+2する【熟度21,41,60,80,99でさらに+1(最大+7)】
+    - MotionSpeed Multiply ×2.652 — 闇属性の魔剣の攻撃モーションが超絶大に加速【熟度UPにつれてさらに効果値UP】
+    - GuardBreak Multiply ×2.0 — 闇属性の魔剣が超絶大にガードブレイクしやすく
+    - Enemy_BreakAttack Multiply ×3.5 — ブレイク時に闇属性の魔剣の攻撃力が3.5倍アップ
+    - MotionSpeed Multiply ×0.2 — 火属性の魔剣のモーション速度が超絶大にダウン
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`165201`](weapons.json#L266718) ノートゥング:Blaze
+  - base_name: ノートゥング:Blaze (costume: 魔装)
+  - element=水(2) / type=大剣(2) / rarity=SS(4) / cv=花守ゆみり
+  - max stats: HP=15430 / ATK=26930 / DEF=19250 / SPD=31 / BREAK=2980
+  - hit_counts=[4, 2, 5] (3段)  motion_speed=[2.2/2.2/1.2]  mp=1260
+  - three_size=87/56/88 / initial_slot=3
+  - BD: 暴虐世界ワタシハカワイイ (arts_id=652)
+    - description: 敵全体に超絶強力な132連ダメージ＆1waveヒット数が+21
+    - cost=9 / hit_count=132 / value=1.82 / additional_value=0.0
+  - innate skills (6):
+    - WeaponArtsCost Addition +0.0 — 自身のB.D.レベル上限が絶大に上昇
+    - DamageLimitBreak Addition +3000000000.0 — 自身のダメージ上限が30億アップ
+    - RemHP_Attack Multiply ×6.97959 — 残HPが少ないほど攻撃力がアップ(最大7倍)【熟度UPで効果値が大幅UP（最大9倍）】
+    - Defense Multiply ×5.0 — 水属性の魔剣の防御力が極大にアップ
+    - HP Multiply ×5.0 — 水属性の魔剣のHPが極大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`165202`](weapons.json#L266951) ノートゥング:Blaze【極】
+  - base_name: ノートゥング:Blaze (costume: 極魔装)
+  - element=水(2) / type=大剣(2) / rarity=SS(4) / cv=花守ゆみり
+  - max stats: HP=20050 / ATK=35000 / DEF=25020 / SPD=31 / BREAK=3870
+  - hit_counts=[5, 2, 8] (3段)  motion_speed=[2.2/2.2/1.2]  mp=1260
+  - three_size=87/56/88 / initial_slot=4
+  - BD: 暴虐世界ワタシハカワイイ (arts_id=652)
+    - description: 敵全体に超絶強力な132連ダメージ＆1waveヒット数が+21
+    - cost=9 / hit_count=132 / value=1.82 / additional_value=0.0
+  - innate skills (6):
+    - WeaponArtsCost Addition +0.0 — 自身のB.D.レベル上限が絶大に上昇
+    - DamageLimitBreak Addition +3000000000.0 — 自身のダメージ上限が30億アップ
+    - RemHP_Attack Multiply ×6.97959 — 残HPが少ないほど攻撃力がアップ(最大7倍)【熟度UPで効果値が大幅UP（最大9倍）】
+    - Defense Multiply ×5.0 — 水属性の魔剣の防御力が極大にアップ
+    - HP Multiply ×5.0 — 水属性の魔剣のHPが極大にアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`165301`](weapons.json#L267184) クーラ=ミェルゾン
+  - base_name: クーラ=ミェルゾン (costume: 魔装)
+  - element=火(1) / type=魔典(11) / rarity=SS(4) / cv=芝崎典子
+  - max stats: HP=1000 / ATK=17040 / DEF=5540 / SPD=42 / BREAK=1700
+  - hit_counts=[1, 3, 6] (3段)  motion_speed=[2.0/2.0/1.2]  mp=410
+  - three_size=77/55/70 / initial_slot=2
+  - BD: ナックト･ヴァールハイト (arts_id=653)
+    - description: 敵全体に超絶強力な130連ダメージを放ち、一世一代の脱衣チャレンジをする
+    - cost=9 / hit_count=130 / value=2.1 / additional_value=0.0
+  - innate skills (5):
+    - SuicideAttack Addition +1300000000.0 — 攻撃時にHPを13億消費し、意地でも服を脱ぐ
+    - Raise Multiply ×0.01 — 戦闘不能になっても根性によりHP1%で130回復活し、露出を維持する
+    - HitCount Addition +2.0 — 全属性の魔剣の1撃目2撃目3撃目のヒット数を+2する
+    - Attack Multiply ×13.0 — 魔典の魔剣の攻撃力が13倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`165302`](weapons.json#L267385) クーラ=ミェルゾン【極】
+  - base_name: クーラ=ミェルゾン (costume: 極魔装)
+  - element=火(1) / type=魔典(11) / rarity=SS(4) / cv=芝崎典子
+  - max stats: HP=1300 / ATK=22140 / DEF=7200 / SPD=42 / BREAK=2210
+  - hit_counts=[2, 3, 9] (3段)  motion_speed=[2.0/2.0/1.2]  mp=410
+  - three_size=77/55/70 / initial_slot=3
+  - BD: ナックト･ヴァールハイト (arts_id=653)
+    - description: 敵全体に超絶強力な130連ダメージを放ち、一世一代の脱衣チャレンジをする
+    - cost=9 / hit_count=130 / value=2.1 / additional_value=0.0
+  - innate skills (5):
+    - SuicideAttack Addition +1300000000.0 — 攻撃時にHPを13億消費し、意地でも服を脱ぐ
+    - Raise Multiply ×0.01 — 戦闘不能になっても根性によりHP1%で130回復活し、露出を維持する
+    - HitCount Addition +2.0 — 全属性の魔剣の1撃目2撃目3撃目のヒット数を+2する
+    - Attack Multiply ×13.0 — 魔典の魔剣の攻撃力が13倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`165801`](weapons.json#L268038) 覇王剣ラグナロク
+  - base_name: 覇王剣ラグナロク (costume: 魔装)
+  - element=光(4) / type=長剣(1) / rarity=SS(4) / cv=川澄綾子
+  - max stats: HP=9850 / ATK=14650 / DEF=17790 / SPD=38 / BREAK=1640
+  - hit_counts=[3, 6, 10] (3段)  motion_speed=[2.0/2.0/1.0]  mp=1300
+  - three_size=貴方が好まれるように / initial_slot=3
+  - BD: 原初の覇刃《The Domination》 (arts_id=658)
+    - description: 敵全体に消費ゲージ数に応じた160連ダメージ＆敵を強制ブレイク＆60秒間、味方のﾓｰｼｮﾝ速度･ｽﾋﾟｰﾄﾞが30倍(消費ゲージ数に応じて倍率上昇)
+    - cost=6 / hit_count=160 / value=0.02 / additional_value=39.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - Attack Multiply ×1.74232 — 光属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - AllTarget Multiply ×2.0 — 光属性の魔剣の攻撃力が2倍になり、攻撃範囲が敵全体になる
+    - BlazeAttack Multiply ×50.0 — 自身のB.D.攻撃力が50倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`165802`](weapons.json#L268295) 覇王剣ラグナロク【極】
+  - base_name: 覇王剣ラグナロク (costume: 極魔装)
+  - element=光(4) / type=長剣(1) / rarity=SS(4) / cv=川澄綾子
+  - max stats: HP=12800 / ATK=19040 / DEF=23120 / SPD=38 / BREAK=2130
+  - hit_counts=[4, 6, 13] (3段)  motion_speed=[2.0/2.0/1.0]  mp=1300
+  - three_size=貴方が好まれるように / initial_slot=4
+  - BD: 原初の覇刃《The Domination》 (arts_id=658)
+    - description: 敵全体に消費ゲージ数に応じた160連ダメージ＆敵を強制ブレイク＆60秒間、味方のﾓｰｼｮﾝ速度･ｽﾋﾟｰﾄﾞが30倍(消費ゲージ数に応じて倍率上昇)
+    - cost=6 / hit_count=160 / value=0.02 / additional_value=39.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - Attack Multiply ×2.0 — 光属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - AllTarget Multiply ×2.0 — 光属性の魔剣の攻撃力が2倍になり、攻撃範囲が敵全体になる
+    - BlazeAttack Multiply ×50.0 — 自身のB.D.攻撃力が50倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`165901`](weapons.json#L268552) 焔華剣テュフォーン
+  - base_name: 焔華剣テュフォーン (costume: 魔装)
+  - element=火(1) / type=拳闘(10) / rarity=SS(4) / cv=Lynn
+  - max stats: HP=14660 / ATK=15650 / DEF=5540 / SPD=50 / BREAK=2590
+  - hit_counts=[10, 6, 10] (3段)  motion_speed=[2.2/2.2/1.2]  mp=1300
+  - three_size=111/65/89 / initial_slot=3
+  - BD: 原初の灼焔《The Flame》 (arts_id=659)
+    - description: 敵全体に超絶強力な160連ダメージ＆13秒間サファイア量2倍
+    - cost=9 / hit_count=160 / value=1.71 / additional_value=0.0
+  - innate skills (7):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - GuardBreak Multiply ×1.75 — 火属性の魔剣のブレイク力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Vitality_Attack Multiply ×13.0 — 残HPが多いほど攻撃力がアップ(最大13倍)
+    - Vitality_BlazeAttack Multiply ×13.0 — 残HPが多いほどB.D.攻撃力がアップ(最大13倍)
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`165902`](weapons.json#L268804) 焔華剣テュフォーン【極】
+  - base_name: 焔華剣テュフォーン (costume: 極魔装)
+  - element=火(1) / type=拳闘(10) / rarity=SS(4) / cv=Lynn
+  - max stats: HP=19050 / ATK=20340 / DEF=7200 / SPD=50 / BREAK=3360
+  - hit_counts=[11, 6, 13] (3段)  motion_speed=[2.2/2.2/1.2]  mp=1300
+  - three_size=111/65/89 / initial_slot=4
+  - BD: 原初の灼焔《The Flame》 (arts_id=659)
+    - description: 敵全体に超絶強力な160連ダメージ＆13秒間サファイア量2倍
+    - cost=9 / hit_count=160 / value=1.71 / additional_value=0.0
+  - innate skills (7):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - GuardBreak Multiply ×2.0 — 火属性の魔剣のブレイク力が超絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Vitality_Attack Multiply ×13.0 — 残HPが多いほど攻撃力がアップ(最大13倍)
+    - Vitality_BlazeAttack Multiply ×13.0 — 残HPが多いほどB.D.攻撃力がアップ(最大13倍)
+    - DamageLimitBreak Addition +1000000000.0 — 自身のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`166101`](weapons.json#L269508) 幻想殺しゼタ
+  - base_name: 幻想殺しゼタ (costume: 魔装)
+  - element=水(2) / type=杖棒(4) / rarity=SS(4) / cv=日笠陽子
+  - max stats: HP=8310 / ATK=19160 / DEF=7540 / SPD=60 / BREAK=960
+  - hit_counts=[3, 5, 9] (3段)  motion_speed=[1.8/1.9/1.3]  mp=1300
+  - three_size=113/64/90 / initial_slot=3
+  - BD: 原初の幻想《The Phantasma》 (arts_id=661)
+    - description: 敵全体に超絶強力な48連ダメージ＆wave中、味方の攻撃力とﾓｰｼｮﾝ速度が30倍
+    - cost=4 / hit_count=48 / value=2.18 / additional_value=0.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - HitCount Addition +4.0 — 水属性の魔剣の1撃目2撃目3撃目のヒット数を+4する
+    - EnemyHit Multiply ×0.25 — 水属性の魔剣に攻撃が当たる確率を75%低下させる
+    - BlazeGauge Addition +150.0 — バトル開始時に、水属性魔剣の数に応じてブレイズゲージが上昇する(最大4.5ゲージ)
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`166102`](weapons.json#L269753) 幻想殺しゼタ【極】
+  - base_name: 幻想殺しゼタ (costume: 極魔装)
+  - element=水(2) / type=杖棒(4) / rarity=SS(4) / cv=日笠陽子
+  - max stats: HP=10800 / ATK=24900 / DEF=9800 / SPD=60 / BREAK=1240
+  - hit_counts=[4, 5, 12] (3段)  motion_speed=[1.8/1.9/1.3]  mp=1300
+  - three_size=113/64/90 / initial_slot=4
+  - BD: 原初の幻想《The Phantasma》 (arts_id=661)
+    - description: 敵全体に超絶強力な48連ダメージ＆wave中、味方の攻撃力とﾓｰｼｮﾝ速度が30倍
+    - cost=4 / hit_count=48 / value=2.18 / additional_value=0.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - HitCount Addition +4.0 — 水属性の魔剣の1撃目2撃目3撃目のヒット数を+4する
+    - EnemyHit Multiply ×0.25 — 水属性の魔剣に攻撃が当たる確率を75%低下させる
+    - BlazeGauge Addition +150.0 — バトル開始時に、水属性魔剣の数に応じてブレイズゲージが上昇する(最大4.5ゲージ)
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`166201`](weapons.json#L269998) パドリングブレード
+  - base_name: パドリングブレード (costume: 魔装)
+  - element=水(2) / type=杖棒(4) / rarity=A(1) / cv=朝井彩加
+  - max stats: HP=3240 / ATK=1200 / DEF=1200 / SPD=28 / BREAK=410
+  - hit_counts=[3, 3, 8] (3段)  motion_speed=[2.4/2.2/1.2]  mp=100
+  - three_size=72/54/74 / initial_slot=1
+  - BD: 奥義･一刀波断 (arts_id=662)
+    - description: 敵全体に16連ダメージ＆5秒間攻撃力30%UP
+    - cost=2 / hit_count=16 / value=1.8 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.05 — 水属性の魔剣の攻撃力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`166202`](weapons.json#L270155) パドリングブレード【極】
+  - base_name: パドリングブレード (costume: 極魔装)
+  - element=水(2) / type=杖棒(4) / rarity=A(1) / cv=朝井彩加
+  - max stats: HP=4200 / ATK=1560 / DEF=1560 / SPD=28 / BREAK=530
+  - hit_counts=[4, 3, 11] (3段)  motion_speed=[2.4/2.2/1.2]  mp=100
+  - three_size=72/54/74 / initial_slot=1
+  - BD: 奥義･一刀波断 (arts_id=662)
+    - description: 敵全体に16連ダメージ＆5秒間攻撃力30%UP
+    - cost=2 / hit_count=16 / value=1.8 / additional_value=0.0
+  - innate skills (2):
+    - Attack Multiply ×1.05 — 水属性の魔剣の攻撃力が少しアップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`166401`](weapons.json#L270588) 辰王ヒメミズチ
+  - base_name: 辰王ヒメミズチ (costume: 魔装)
+  - element=水(2) / type=長剣(1) / rarity=SS(4) / cv=前田佳織里
+  - max stats: HP=7540 / ATK=17960 / DEF=7850 / SPD=55 / BREAK=1840
+  - hit_counts=[6, 4, 10] (3段)  motion_speed=[2.0/2.0/1.2]  mp=240
+  - three_size=70/55/66 / initial_slot=3
+  - BD: 辰の御神楽【焔水流転】 (arts_id=664)
+    - description: 敵全体に超強力な67連ダメージ＆1waveの間攻撃全体化
+    - cost=4 / hit_count=67 / value=1.35 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×1.74232 — 全属性の魔剣の攻撃力が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - Vitality_Attack Multiply ×2.25 — 残HPが多いほど攻撃力が絶大にアップ
+    - Vitality_MotionSpeed Multiply ×2.66 — 残HPが多いほどモーション速度が絶大に加速(最大2.66倍)
+    - DamageLimitBreak Addition +3200000000.0 — 自身のダメージ上限が32億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`166402`](weapons.json#L270802) 辰王ヒメミズチ【極】
+  - base_name: 辰王ヒメミズチ (costume: 極魔装)
+  - element=水(2) / type=長剣(1) / rarity=SS(4) / cv=前田佳織里
+  - max stats: HP=9790 / ATK=23340 / DEF=10200 / SPD=55 / BREAK=2380
+  - hit_counts=[7, 4, 13] (3段)  motion_speed=[2.0/2.0/1.2]  mp=240
+  - three_size=70/55/66 / initial_slot=4
+  - BD: 辰の御神楽【焔水流転】 (arts_id=664)
+    - description: 敵全体に超強力な67連ダメージ＆1waveの間攻撃全体化
+    - cost=4 / hit_count=67 / value=1.35 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×2.0 — 全属性の魔剣の攻撃力が超絶大アップ【熟度UPにつれてさらに効果値UP】
+    - Vitality_Attack Multiply ×2.55 — 残HPが多いほど攻撃力が超絶大にアップ
+    - Vitality_MotionSpeed Multiply ×2.66 — 残HPが多いほどモーション速度が絶大に加速(最大2.66倍)
+    - DamageLimitBreak Addition +3200000000.0 — 自身のダメージ上限が32億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`167101`](weapons.json#L273376) 原罪王イミティション=ロール
+  - base_name: 原罪王イミティション=ロール (costume: 魔装)
+  - element=闇(5) / type=魔典(11) / rarity=SS(4) / cv=加隈亜衣
+  - max stats: HP=13240 / ATK=17110 / DEF=14160 / SPD=37 / BREAK=220
+  - hit_counts=[5, 8, 10] (3段)  motion_speed=[1.5/1.8/1.2]  mp=1666
+  - three_size=無理やり測ってみれば？ / initial_slot=4
+  - BD: 大罪世界:PARADISE LOST (arts_id=671)
+    - description: 敵全体に消費ゲージ数に応じた77連ダメージ＆数秒間敵が跪く＆1wave攻撃力が7倍
+    - cost=1 / hit_count=77 / value=0.15 / additional_value=33.0
+  - innate skills (7):
+    - WeaponArtsCost Addition +0.0 — 自身のB.D.レベル上限が絶大に上昇
+    - Attack Multiply ×1.3 — 自身の攻撃力が30%UP
+    - HitCount Multiply ×2.5 — 魔典の魔剣のヒット数を2.5倍にする
+    - HitCount Multiply ×2.5 — 大鎌の魔剣のヒット数を2.5倍にする
+    - HitCount Multiply ×2.5 — 杖棒の魔剣のヒット数を2.5倍にする
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`167102`](weapons.json#L273640) 原罪王イミティション=ロール【極】
+  - base_name: 原罪王イミティション=ロール (costume: 極魔装)
+  - element=闇(5) / type=魔典(11) / rarity=SS(4) / cv=加隈亜衣
+  - max stats: HP=17200 / ATK=22240 / DEF=18400 / SPD=37 / BREAK=280
+  - hit_counts=[6, 8, 13] (3段)  motion_speed=[1.5/1.8/1.2]  mp=1666
+  - three_size=無理やり測ってみれば？ / initial_slot=5
+  - BD: 大罪世界:PARADISE LOST (arts_id=671)
+    - description: 敵全体に消費ゲージ数に応じた77連ダメージ＆数秒間敵が跪く＆1wave攻撃力が7倍
+    - cost=1 / hit_count=77 / value=0.15 / additional_value=33.0
+  - innate skills (7):
+    - WeaponArtsCost Addition +0.0 — 自身のB.D.レベル上限が絶大に上昇
+    - Attack Multiply ×1.3 — 自身の攻撃力が30%UP
+    - HitCount Multiply ×2.5 — 魔典の魔剣のヒット数を2.5倍にする
+    - HitCount Multiply ×2.5 — 大鎌の魔剣のヒット数を2.5倍にする
+    - HitCount Multiply ×2.5 — 杖棒の魔剣のヒット数を2.5倍にする
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`167701`](weapons.json#L276178) 巳王ヤト
+  - base_name: 巳王ヤト (costume: 魔装)
+  - element=風(3) / type=大剣(2) / rarity=SS(4) / cv=水野朔
+  - max stats: HP=13080 / ATK=19720 / DEF=3850 / SPD=55 / BREAK=5770
+  - hit_counts=[2, 4, 6] (3段)  motion_speed=[2.0/1.9/1.2]  mp=450
+  - three_size=111/77/99 / initial_slot=3
+  - BD: 遊びて踊れよ蛇のまにまに (arts_id=677)
+    - description: 敵全体に超絶強力な26連ダメージ＆一瞬だけブレイク26倍
+    - cost=7 / hit_count=26 / value=7.0 / additional_value=0.0
+  - innate skills (5):
+    - AllTarget Multiply ×2.0 — 風属性の魔剣の攻撃力が2倍になり、攻撃範囲が敵全体になる
+    - Enemy_BreakAttack Multiply ×3.5 — ブレイク時に風属性の魔剣の攻撃力が3.5倍アップ
+    - DamageLimitBreak Addition +1000000000.0 — 味方全体のダメージ上限が10億アップ
+    - GuardBreak Multiply ×1.5 — 風属性の魔剣が大幅にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`167702`](weapons.json#L276392) 巳王ヤト【極】
+  - base_name: 巳王ヤト (costume: 極魔装)
+  - element=風(3) / type=大剣(2) / rarity=SS(4) / cv=水野朔
+  - max stats: HP=17000 / ATK=25630 / DEF=5000 / SPD=55 / BREAK=7500
+  - hit_counts=[3, 4, 9] (3段)  motion_speed=[2.0/1.9/1.2]  mp=450
+  - three_size=111/77/99 / initial_slot=4
+  - BD: 遊びて踊れよ蛇のまにまに (arts_id=677)
+    - description: 敵全体に超絶強力な26連ダメージ＆一瞬だけブレイク26倍
+    - cost=7 / hit_count=26 / value=7.0 / additional_value=0.0
+  - innate skills (5):
+    - AllTarget Multiply ×2.0 — 風属性の魔剣の攻撃力が2倍になり、攻撃範囲が敵全体になる
+    - Enemy_BreakAttack Multiply ×3.5 — ブレイク時に風属性の魔剣の攻撃力が3.5倍アップ
+    - DamageLimitBreak Addition +1000000000.0 — 味方全体のダメージ上限が10億アップ
+    - GuardBreak Multiply ×1.75 — 風属性の魔剣が絶大にガードブレイクしやすく
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`167801`](weapons.json#L276606) ルーンブレード:Blaze
+  - base_name: ルーンブレード:Blaze (costume: 魔装)
+  - element=水(2) / type=長剣(1) / rarity=SS(4) / cv=山川琴美
+  - max stats: HP=13080 / ATK=38740 / DEF=8470 / SPD=42 / BREAK=8180
+  - hit_counts=[1, 2, 1] (3段)  motion_speed=[2.0/2.0/1.1]  mp=860
+  - three_size=78/56/76 / initial_slot=3
+  - BD: 蒼滅･レイドブルーブレイズ (arts_id=678)
+    - description: 敵全体に超絶強力な200連ダメージ＆13wave防御力13%UP
+    - cost=7 / hit_count=200 / value=1.2 / additional_value=0.0
+  - innate skills (7):
+    - WeaponArtsCost Addition +0.0 — 自身のB.D.レベル上限が絶大に上昇
+    - BlazeGaugePointRate Multiply ×0.5 — B.D.ｹﾞｰｼﾞの上昇効率2倍
+    - RemHP_Attack Multiply ×3.0 — 残HPが少ないほど攻撃力アップ(最大3倍)
+    - RemHP_Attack Multiply ×3.0 — さらに残HPが少ないほど攻撃力アップ(最大3倍)
+    - RemHP_Attack Multiply ×3.0 — もっと残HPが少ないほど攻撃力アップ(最大3倍)
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`167802`](weapons.json#L276858) ルーンブレード:Blaze【極】
+  - base_name: ルーンブレード:Blaze (costume: 極魔装)
+  - element=水(2) / type=長剣(1) / rarity=SS(4) / cv=山川琴美
+  - max stats: HP=17000 / ATK=50350 / DEF=11000 / SPD=42 / BREAK=10630
+  - hit_counts=[2, 2, 4] (3段)  motion_speed=[2.0/2.0/1.1]  mp=860
+  - three_size=78/56/76 / initial_slot=4
+  - BD: 蒼滅･レイドブルーブレイズ (arts_id=678)
+    - description: 敵全体に超絶強力な200連ダメージ＆13wave防御力13%UP
+    - cost=7 / hit_count=200 / value=1.2 / additional_value=0.0
+  - innate skills (7):
+    - WeaponArtsCost Addition +0.0 — 自身のB.D.レベル上限が絶大に上昇
+    - BlazeGaugePointRate Multiply ×0.5 — B.D.ｹﾞｰｼﾞの上昇効率2倍
+    - RemHP_Attack Multiply ×3.0 — 残HPが少ないほど攻撃力アップ(最大3倍)
+    - RemHP_Attack Multiply ×3.0 — さらに残HPが少ないほど攻撃力アップ(最大3倍)
+    - RemHP_Attack Multiply ×3.0 — もっと残HPが少ないほど攻撃力アップ(最大3倍)
+    - DamageLimitBreak Addition +2000000000.0 — 自身のダメージ上限が20億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`167901`](weapons.json#L277110) ロルリアンテイン
+  - base_name: ロルリアンテイン (costume: 魔装)
+  - element=火(1) / type=連弩(6) / rarity=SS(4) / cv=加隈亜衣
+  - max stats: HP=12000 / ATK=24280 / DEF=6000 / SPD=42 / BREAK=1480
+  - hit_counts=[2, 3, 4] (3段)  motion_speed=[2.0/2.0/1.2]  mp=513
+  - three_size=教えないわよ！バカ魔剣使い…！ / initial_slot=2
+  - BD: ファイナリティドリームワールド (arts_id=679)
+    - description: 敵全体に超強力な88連ダメージ＆決めポーズ中は敵の動きが止まる
+    - cost=7 / hit_count=88 / value=2.0 / additional_value=0.0
+  - innate skills (5):
+    - RemHP_Attack Multiply ×2.8 — 味方全体が、残HPが少ないほど攻撃力がアップ（最大2.8倍）
+    - RemHP_Sapphire Multiply ×2.8 — 味方全体が、残HPが少ないほどサファイア獲得量がアップ（最大2.8倍）
+    - RemHP_MotionSpeed Multiply ×2.8 — 味方全体が、残HPが少ないほどモーション速度がアップ（最大2.8倍）
+    - DamageLimitBreak Addition +1000000000.0 — 全属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`167902`](weapons.json#L277324) ロルリアンテイン【極】
+  - base_name: ロルリアンテイン (costume: 極魔装)
+  - element=火(1) / type=連弩(6) / rarity=SS(4) / cv=加隈亜衣
+  - max stats: HP=15600 / ATK=31560 / DEF=7800 / SPD=42 / BREAK=1920
+  - hit_counts=[3, 3, 7] (3段)  motion_speed=[2.0/2.0/1.2]  mp=513
+  - three_size=教えないわよ！バカ魔剣使い…！ / initial_slot=3
+  - BD: ファイナリティドリームワールド (arts_id=679)
+    - description: 敵全体に超強力な88連ダメージ＆決めポーズ中は敵の動きが止まる
+    - cost=7 / hit_count=88 / value=2.0 / additional_value=0.0
+  - innate skills (5):
+    - RemHP_Attack Multiply ×2.8 — 味方全体が、残HPが少ないほど攻撃力がアップ（最大2.8倍）
+    - RemHP_Sapphire Multiply ×2.8 — 味方全体が、残HPが少ないほどサファイア獲得量がアップ（最大2.8倍）
+    - RemHP_MotionSpeed Multiply ×2.8 — 味方全体が、残HPが少ないほどモーション速度がアップ（最大2.8倍）
+    - DamageLimitBreak Addition +1000000000.0 — 全属性の魔剣のダメージ上限が10億アップ
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`168101`](weapons.json#L277966) 煌征剣エクスカリバー≠ルカ
+  - base_name: 煌征剣エクスカリバー≠ルカ (costume: 魔装)
+  - element=火(1) / type=長剣(1) / rarity=SS(4) / cv=長縄まりあ
+  - max stats: HP=13080 / ATK=47120 / DEF=5540 / SPD=55 / BREAK=1070
+  - hit_counts=[1, 1, 2] (3段)  motion_speed=[2.0/2.0/1.2]  mp=1300
+  - three_size=81/54/75 / initial_slot=3
+  - BD: 灼滅なる焔:降誕せし煌征の剣 (arts_id=681)
+    - description: 敵全体に消費ゲージ数に応じた3連ダメージ＆13waveスピード狂化
+    - cost=6 / hit_count=3 / value=0.2 / additional_value=200.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - RemHP_Attack Multiply ×13.0 — 残HPが少ないほど攻撃力がアップ(最大13倍)
+    - DamageLimitBreak Addition +8000000000.0 — 自身のダメージ上限が80億アップ
+    - WeaponArtsCost Addition +-3.0 — 戦闘時に火属性魔剣のB.D.コストを-3
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`168102`](weapons.json#L278199) 煌征剣エクスカリバー≠ルカ【極】
+  - base_name: 煌征剣エクスカリバー≠ルカ (costume: 極魔装)
+  - element=火(1) / type=長剣(1) / rarity=SS(4) / cv=長縄まりあ
+  - max stats: HP=17000 / ATK=61250 / DEF=7200 / SPD=55 / BREAK=1380
+  - hit_counts=[2, 2, 4] (3段)  motion_speed=[2.0/2.0/1.2]  mp=1300
+  - three_size=81/54/75 / initial_slot=4
+  - BD: 灼滅なる焔:降誕せし煌征の剣 (arts_id=681)
+    - description: 敵全体に消費ゲージ数に応じた3連ダメージ＆13waveスピード狂化
+    - cost=6 / hit_count=3 / value=0.2 / additional_value=200.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - RemHP_Attack Multiply ×13.0 — 残HPが少ないほど攻撃力がアップ(最大13倍)
+    - DamageLimitBreak Addition +8000000000.0 — 自身のダメージ上限が80億アップ
+    - WeaponArtsCost Addition +-3.0 — 戦闘時に火属性魔剣のB.D.コストを-3
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`168701`](weapons.json#L280744) 天業剣クリーフォート
+  - base_name: 天業剣クリーフォート (costume: 魔装)
+  - element=風(3) / type=戦斧(7) / rarity=SS(4) / cv=藤井ゆきよ
+  - max stats: HP=10000 / ATK=13110 / DEF=7310 / SPD=27 / BREAK=1710
+  - hit_counts=[5, 5, 13] (3段)  motion_speed=[1.7/1.8/1.2]  mp=1300
+  - three_size=108/64/90 / initial_slot=3
+  - BD: 原初の支配《The Subjugation》 (arts_id=687)
+    - description: 敵全体に消費ゲージ数に応じた150連ダメージ＆60秒間、味方の攻撃力･ﾓｰｼｮﾝ速度･ｽﾋﾟｰﾄﾞが30倍(消費ゲージ数に応じて倍率上昇)＆60秒間、敵の動きを止める
+    - cost=7 / hit_count=150 / value=0.02 / additional_value=39.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - Speed Multiply ×1.75 — 風属性の魔剣の行動速度が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - RemHP_Attack Multiply ×3.0 — 風属性の味方全体が、残HPが少ないほど攻撃力がアップ(最大3倍)
+    - BlazeAttack Multiply ×50.0 — 自身のB.D.攻撃力が50倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`168702`](weapons.json#L281013) 天業剣クリーフォート【極】
+  - base_name: 天業剣クリーフォート (costume: 極魔装)
+  - element=風(3) / type=戦斧(7) / rarity=SS(4) / cv=藤井ゆきよ
+  - max stats: HP=13000 / ATK=17040 / DEF=9500 / SPD=27 / BREAK=2220
+  - hit_counts=[6, 5, 16] (3段)  motion_speed=[1.7/1.8/1.2]  mp=1300
+  - three_size=108/64/90 / initial_slot=4
+  - BD: 原初の支配《The Subjugation》 (arts_id=687)
+    - description: 敵全体に消費ゲージ数に応じた150連ダメージ＆60秒間、味方の攻撃力･ﾓｰｼｮﾝ速度･ｽﾋﾟｰﾄﾞが30倍(消費ゲージ数に応じて倍率上昇)＆60秒間、敵の動きを止める
+    - cost=7 / hit_count=150 / value=0.02 / additional_value=39.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - Speed Multiply ×1.75 — 風属性の魔剣の行動速度が絶大にアップ【熟度UPにつれてさらに効果値UP】
+    - RemHP_Attack Multiply ×3.0 — 風属性の味方全体が、残HPが少ないほど攻撃力がアップ(最大3倍)
+    - BlazeAttack Multiply ×50.0 — 自身のB.D.攻撃力が50倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`168801`](weapons.json#L281282) 午王ユニ
+  - base_name: 午王ユニ (costume: 魔装)
+  - element=水(2) / type=弓矢(5) / rarity=SS(4) / cv=花岩香奈
+  - max stats: HP=15910 / ATK=20390 / DEF=4770 / SPD=26 / BREAK=10000
+  - hit_counts=[1, 3, 8] (3段)  motion_speed=[2.0/1.8/1.2]  mp=777
+  - three_size=72/52/76 / initial_slot=3
+  - BD: 白馬絢爛ロイヤルストリーク (arts_id=688)
+    - description: 敵全体に超強力な26連ダメージ＆1waveブレイク力が13倍
+    - cost=3 / hit_count=26 / value=2.5 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×5.0 — 味方全体の攻撃力が5倍
+    - DamageLimitBreak Addition +1000000000.0 — 味方全体のダメージ上限が10億アップ【熟度UPにつれてさらに効果値がUP(最大約21億)】
+    - Attack Multiply ×2.0 — 水属性の魔剣の攻撃力が2倍
+    - Attack Multiply ×2.0 — 光属性の魔剣の攻撃力が2倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`168802`](weapons.json#L281496) 午王ユニ【極】
+  - base_name: 午王ユニ (costume: 極魔装)
+  - element=水(2) / type=弓矢(5) / rarity=SS(4) / cv=花岩香奈
+  - max stats: HP=20680 / ATK=26500 / DEF=6200 / SPD=26 / BREAK=13000
+  - hit_counts=[2, 3, 11] (3段)  motion_speed=[2.0/1.8/1.2]  mp=777
+  - three_size=72/52/76 / initial_slot=4
+  - BD: 白馬絢爛ロイヤルストリーク (arts_id=688)
+    - description: 敵全体に超強力な26連ダメージ＆1waveブレイク力が13倍
+    - cost=3 / hit_count=26 / value=2.5 / additional_value=0.0
+  - innate skills (5):
+    - Attack Multiply ×5.0 — 味方全体の攻撃力が5倍
+    - DamageLimitBreak Addition +1000000000.0 — 味方全体のダメージ上限が10億アップ【熟度UPにつれてさらに効果値がUP(最大約21億)】
+    - Attack Multiply ×2.0 — 水属性の魔剣の攻撃力が2倍
+    - Attack Multiply ×2.0 — 光属性の魔剣の攻撃力が2倍
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`168901`](weapons.json#L281710) 煌の鍵師アーダ
+  - base_name: 煌の鍵師アーダ (costume: 魔装)
+  - element=光(4) / type=魔典(11) / rarity=SS(4) / cv=佐倉綾音
+  - max stats: HP=13000 / ATK=42000 / DEF=3000 / SPD=20 / BREAK=1000
+  - hit_counts=[1, 1, 1] (3段)  motion_speed=[1.8/1.8/1.2]  mp=1080
+  - three_size=80/60/88 / initial_slot=3
+  - BD: 第XIII権限:永遠に煌け栄華の箱庭 (arts_id=689)
+    - description: 敵全体に消費ゲージ数に応じた3連ダメージ＆wave中、味方の攻撃力とﾓｰｼｮﾝ速度が4倍、ｽﾋﾟｰﾄﾞとﾌﾞﾚｲｸ力が50倍
+    - cost=4 / hit_count=3 / value=1.505 / additional_value=5.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - DamageLimitBreak Addition +8000000000.0 — 自身のダメージ上限が80億アップ
+    - Attack Multiply ×13.0 — 自身の攻撃力が13倍にアップ
+    - MotionSpeed Multiply ×13.0 — 自身のモーション速度が13倍に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+- [`168902`](weapons.json#L281979) 煌の鍵師アーダ【極】
+  - base_name: 煌の鍵師アーダ (costume: 極魔装)
+  - element=光(4) / type=魔典(11) / rarity=SS(4) / cv=佐倉綾音
+  - max stats: HP=16900 / ATK=55000 / DEF=3900 / SPD=20 / BREAK=1300
+  - hit_counts=[2, 1, 4] (3段)  motion_speed=[1.8/1.8/1.2]  mp=1080
+  - three_size=80/60/88 / initial_slot=4
+  - BD: 第XIII権限:永遠に煌け栄華の箱庭 (arts_id=689)
+    - description: 敵全体に消費ゲージ数に応じた3連ダメージ＆wave中、味方の攻撃力とﾓｰｼｮﾝ速度が4倍、ｽﾋﾟｰﾄﾞとﾌﾞﾚｲｸ力が50倍
+    - cost=4 / hit_count=3 / value=1.505 / additional_value=5.0
+  - innate skills (6):
+    - DamageLimitBreak Addition +1300000000.0 — 味方全体のダメージ上限が13億アップ【熟度UPにつれてさらに効果値がUP】
+    - BlazeGaugeMaxLevel Addition +13.0 — B.D.ゲージの最大値が13アップ
+    - DamageLimitBreak Addition +8000000000.0 — 自身のダメージ上限が80億アップ
+    - Attack Multiply ×13.0 — 自身の攻撃力が13倍にアップ
+    - MotionSpeed Multiply ×13.0 — 自身のモーション速度が13倍に加速
+    - **新增: EventDropRate Multiply ×2.0 — 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる**
+
+### 调整 (7,技能批量·按字段聚合)
+
+#### `weapon_skills` (7 个)
+**子项新增** (7 次):
+- id=`3000025` 【イベント限定】おしのびの子Lv5 — 在 7 个 id 里新增: [[`147901`](weapons.json#L199339), [`147902`](weapons.json#L199515), [`147903`](weapons.json#L199710), [`153801`](weapons.json#L223976), [`153802`](weapons.json#L224209), [`153901`](weapons.json#L224442), [`153902`](weapons.json#L224675)]
+  - description: 変装してマスターとお忍びデートした経験により完璧で究極のパパラッチ突破術が身につき、【大炎上!?カウントダウンライブ！】で「作戦貢献度」の取得数が上がる
+
+## materials
+
+### 新增 (3)
+
+- [`43010232`](materials.json#L16061) ラストステージ rarity=4
+  - 忘れられない幸せをあなたに。
+[同装備ｾｯﾄ火のスピードがUP][上限値:普]
+- [`56010069`](materials.json#L24811) アイドルファイアー rarity=5
+  - ステージの上で燃えあがるよ♪
+[火杖棒][ｻﾌｧｲｱ量がUP][上限値:超高]
+- [`131010030`](materials.json#L30047) お忍びの心得 rarity=3
+  - 忍びながらも忍ばない…！
+[作戦貢献度の獲得量UP][上限値:高]
+
+## items
+
+### 新增 (2)
+
+- [`91289`](items.json#L131077) 作戦貢献度
+  - 「大炎上!?カウントダウンライブ！｣ 作戦に貢献した証。
+- [`2500054`](items.json#L166855) カガミもちっ♪
+  - 命もやして幸せお届けした証
+
+## jobs
+
+### 新增 (1)
+
+- [`1581`](jobs.json#L203167) プロモーター rarity=4
+  - rarity=4 / max_level=40
+  - job_abilities (18):
+    - WeaponType 長剣(1): pos=1.7 / neg=1.105 (rank=s 超得意)
+    - WeaponType 大剣(2): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 太刀(3): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 杖棒(4): pos=1.7 / neg=1.105 (rank=s 超得意)
+    - WeaponType 弓矢(5): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 連弩(6): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 戦斧(7): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 騎槍(8): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 投擲(9): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 拳闘(10): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 魔典(11): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - WeaponType 大鎌(12): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - Element 火(1): pos=1.7 / neg=1.105 (rank=s 超得意)
+    - Element 水(2): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - Element 風(3): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - Element 光(4): pos=1.7 / neg=1.105 (rank=s 超得意)
+    - Element 闇(5): pos=0.3 / neg=0.3 (rank=d 超苦手)
+    - Element 無(6): pos=0.3 / neg=0.3 (rank=d 超苦手)
+  - job_skills (9):
+    - Speed Multiply ×1.2 — 世界を守り抜く証。装備セット全ての速度が大アップ
+    - MotionSpeed Multiply ×1.4 — 火か光属性装備でモーション速度40%UP
+    - DamageLimitBreak Addition +700000000.0 — 火か光属性装備で同装備セット全体のﾀﾞﾒｰｼﾞ上限7億UP
+    - SapphireDrop Multiply ×1.45 — 長剣か杖棒装備でサファイア獲得量45%UP
+    - GuardBreak Multiply ×1.2 — 長剣か杖棒装備で同装備セット全体のブレイク力20%UP
+    - MotionSpeed Multiply ×1.4 — 光属性装備でモーション速度40%UP
+    - DamageLimitBreak Addition +700000000.0 — 光属性装備で同装備セット全体のﾀﾞﾒｰｼﾞ上限7億UP
+    - SapphireDrop Multiply ×1.45 — 杖棒装備でサファイア獲得量45%UP
+    - GuardBreak Multiply ×1.2 — 杖棒装備で同装備セット全体のブレイク力20%UP
+
+## pictures
+
+### 新增 (1)
+
+- [`9089`](pictures.json#L21374) 12回目の生放送FD
+  - skill: 攻撃力が1%UP
+
+## scenarios
+
+### 新增 (8)
+
+- [`328901`](scenarios.json#L10713) アイドル未王カガミ！
+- [`328902`](scenarios.json#L10723) アイドル炎上
+- [`328903`](scenarios.json#L10733) 迫りくるパパラッチ
+- [`328904`](scenarios.json#L10743) 二人だけの秘密
+- [`328905`](scenarios.json#L10753) 命が燃えつきるまで
+- [`328906`](scenarios.json#L10763) 衝撃のアナウンス
+- [`328907`](scenarios.json#L10773) 燃えよアイドル
+- [`328908`](scenarios.json#L10783) 大炎上!?カウントダウンライブ！
+
+---
+
+★ 跳过的 derived 表(非 local-master.dat 产物,需 server response 聚合):
+- `memory_slot_skills.json`
+- `npc_motions.json`
