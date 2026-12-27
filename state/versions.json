@@ -3274,5 +3274,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4913": {
+    "slug": "c_new_year_20270101",
+    "canonical": "04913_20261227.html",
+    "versions": [
+      {
+        "ts": "2026/12/27 16:00:00",
+        "file": "04913_20261227.html",
+        "hash": "8577afad16ae4bfd85101ffcd47a8d75b9ea88c60ba25f26c003c1cfc54f9576",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
