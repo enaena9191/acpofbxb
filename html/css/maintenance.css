@@ -1,0 +1,89 @@
+﻿
+.screen-wrapper{
+	position: fixed;bottom:0;right:0;
+	min-width: 100%; min-height: 100%;
+	width: auto; height: auto;
+}
+
+.img-responsive-overwrite{
+	margin: 0 auto;
+}
+
+/*
+.maintenance{
+    background-color        : #ffffff;
+    background-image        : url('../img/bg_info.png');
+    background-repeat       : no-repeat;
+    background-size         : contain;
+    background-position     : 50% 50%;
+    padding:36px 20px 56px 20px;
+    color:#411c1c;
+}
+*/
+
+.maintenance{
+    background-color: #fff5e3;
+    border: #b59557 2px solid;
+    border-radius: 8px;
+    box-shadow: 2px 4px 4px 2px rgba(70, 24, 0, 0.8);
+    padding:24px 12px 24px 12px;
+    color:#411c1c;
+    margin-bottom:30px;
+    margin-top:30px;
+}
+
+.red{color:#ff0000;font-weight:bold}
+
+.btn_maintenance{
+	margin:30px auto;
+	display: block
+}
+
+h2{
+	margin-bottom:20px;
+}
+h2 > img{
+	max-height:78px !important;
+}
+
+
+.btn_maintenance:hover,
+.btn_maintenance:focus,
+.btn_maintenance:active,
+.btn_maintenance.active {
+  opacity: 0.8;
+}
+
+
+/* Footer */
+footer {
+  	padding: 10px 0;
+  	background:#404040;
+  	position: fixed;
+	bottom:0;
+	width: 100%;
+	color: #ffffff;
+	font-size: 8px;
+}
+
+footer .logo{
+	position:absolute;
+	bottom:0;right:0;
+}
+
+footer a,footer a:active,footer a:hover,footer a:focus{
+	color:#ffffff;
+}
+
+.close{
+	color:#ffffff;
+	opacity: 0.8;
+	font-size:24px;
+    font-size: 80px;
+    margin:-20px 0 0 0;
+}
+
+
+
+@media (max-width: 768px) {
+}
