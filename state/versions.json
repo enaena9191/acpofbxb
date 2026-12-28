@@ -3466,5 +3466,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4914": {
+    "slug": "maintenance_20270104",
+    "canonical": "04914_20261228.html",
+    "versions": [
+      {
+        "ts": "2026/12/28 15:00:00",
+        "file": "04914_20261228.html",
+        "hash": "1da0b5917d9f9e03e286a26f195b87614f4fe6f0ecf07774cb5f5f903ceb6d32",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
