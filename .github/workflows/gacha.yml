@@ -136,7 +136,7 @@ jobs:
         run: |
           B="s3://${{ vars.R2_ACCOUNTS_BUCKET }}"; E="${{ secrets.R2_ENDPOINT }}"
           JST=$(TZ=Asia/Tokyo date +%F)
-          [ -f "results-${{ matrix.shard }}.csv" ] && aws s3 cp "results-${{ matrix.shard }}.csv" "$B/results/gacha/shard-${{ matrix.shard }}.csv" --endpoint-url "$E" || true
+          [ -f "results-${{ matrix.shard }}.csv" ] && aws s3 cp "results-${{ matrix.shard }}.csv" "$B/accounts/yuu/results/gacha/shard-${{ matrix.shard }}.csv" --endpoint-url "$E" || true
           aws s3 cp "shard-${{ matrix.shard }}.log" "$B/accounts/yuu/logs/${JST}/gacha-shard${{ matrix.shard }}.log" --endpoint-url "$E" || true
 
   aggregate:
@@ -168,7 +168,7 @@ jobs:
           B="s3://${{ vars.R2_ACCOUNTS_BUCKET }}"; E="${{ secrets.R2_ENDPOINT }}"
           aws s3 cp "$B/accounts/yuu/accounts.csv" accounts.csv --endpoint-url "$E"
           mkdir -p merged_results
-          aws s3 cp "$B/results/gacha/" merged_results/ --recursive --endpoint-url "$E" || true
+          aws s3 cp "$B/accounts/yuu/results/gacha/" merged_results/ --recursive --endpoint-url "$E" || true
       - name: Merge rarity4 (union) + diamond (replace) into accounts.csv
         run: |
           python -m daily.writeback --base accounts.csv --results-dir merged_results \
@@ -188,7 +188,7 @@ jobs:
           JST_DATE=$(TZ=Asia/Tokyo date +%Y%m%d)
           aws s3 cp accounts.csv "$B/accounts/yuu/accounts-${JST_DATE}-gacha.csv" --endpoint-url "$E"
           aws s3 cp accounts.new.csv "$B/accounts/yuu/accounts.csv" --endpoint-url "$E"
-          aws s3 rm "$B/results/gacha/" --recursive --endpoint-url "$E" || true
+          aws s3 rm "$B/accounts/yuu/results/gacha/" --recursive --endpoint-url "$E" || true
 
   cleanup-old-runs:
     runs-on: ubuntu-latest

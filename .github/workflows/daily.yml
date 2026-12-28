@@ -140,7 +140,7 @@ jobs:
         run: |
           B="s3://${{ vars.R2_ACCOUNTS_BUCKET }}"; E="${{ secrets.R2_ENDPOINT }}"
           JST="${{ needs.prepare.outputs.jst }}"
-          [ -f "results-${{ matrix.shard }}.csv" ] && aws s3 cp "results-${{ matrix.shard }}.csv" "$B/results/tp${{ inputs.time_point }}/shard-${{ matrix.shard }}.csv" --endpoint-url "$E" || true
+          [ -f "results-${{ matrix.shard }}.csv" ] && aws s3 cp "results-${{ matrix.shard }}.csv" "$B/accounts/yuu/results/tp${{ inputs.time_point }}/shard-${{ matrix.shard }}.csv" --endpoint-url "$E" || true
           aws s3 cp "shard-${{ matrix.shard }}.log" "$B/accounts/yuu/logs/${JST}/tp${{ inputs.time_point }}-shard${{ matrix.shard }}.log" --endpoint-url "$E" || true
 
   aggregate:
@@ -172,7 +172,7 @@ jobs:
           B="s3://${{ vars.R2_ACCOUNTS_BUCKET }}"; E="${{ secrets.R2_ENDPOINT }}"
           JST="${{ needs.prepare.outputs.jst }}"
           mkdir -p merged_results
-          aws s3 cp "$B/results/tp${{ inputs.time_point }}/" merged_results/ --recursive --endpoint-url "$E" || true
+          aws s3 cp "$B/accounts/yuu/results/tp${{ inputs.time_point }}/" merged_results/ --recursive --endpoint-url "$E" || true
           aws s3 cp "$B/accounts/yuu/accounts.csv" accounts.csv --endpoint-url "$E"
           aws s3 cp "$B/accounts/yuu/runstate/${JST}/daily-${{ inputs.time_point }}.csv" prior.csv --endpoint-url "$E" 2>/dev/null || true
       - name: Build outcome (merge prior + this run) and write to R2 runstate
@@ -220,7 +220,7 @@ jobs:
           AWS_DEFAULT_REGION: auto
         run: |
           B="s3://${{ vars.R2_ACCOUNTS_BUCKET }}"; E="${{ secrets.R2_ENDPOINT }}"
-          aws s3 rm "$B/results/tp${{ inputs.time_point }}/" --recursive --endpoint-url "$E" || true
+          aws s3 rm "$B/accounts/yuu/results/tp${{ inputs.time_point }}/" --recursive --endpoint-url "$E" || true
 
   cleanup-old-runs:
     runs-on: ubuntu-latest
