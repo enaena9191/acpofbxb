@@ -4946,6 +4946,13 @@ bxb-assets/images/topics/events/1289/leaflet_11289_5.jpg
 bxb-assets/images/topics/events/1289/leaflet_11289_6.jpg
 bxb-assets/images/topics/events/1289/leaflet_11289_7.jpg
 bxb-assets/images/topics/events/1289/title.jpg
+bxb-assets/images/topics/events/1290/leaflet_11290_1.jpg
+bxb-assets/images/topics/events/1290/leaflet_11290_2.jpg
+bxb-assets/images/topics/events/1290/leaflet_11290_3.jpg
+bxb-assets/images/topics/events/1290/leaflet_11290_4.jpg
+bxb-assets/images/topics/events/1290/leaflet_11290_5.jpg
+bxb-assets/images/topics/events/1290/leaflet_11290_6.jpg
+bxb-assets/images/topics/events/1290/title_1290.jpg
 bxb-assets/images/topics/events/1291/leaflet_11291_1.jpg
 bxb-assets/images/topics/events/1291/leaflet_11291_2.jpg
 bxb-assets/images/topics/events/1291/leaflet_11291_3.jpg

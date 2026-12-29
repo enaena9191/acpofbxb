@@ -3478,5 +3478,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4917": {
+    "slug": "event_1290_main",
+    "canonical": "04917_20261229.html",
+    "versions": [
+      {
+        "ts": "2026/12/29 10:30:00",
+        "file": "04917_20261229.html",
+        "hash": "6611b3c3fb1a6116c0866181f8e76aa52e67a5d04cf676f1ed64c54c5e2c5d7d",
+        "ts_source": "rss"
+      }
+    ]
   }
 }
