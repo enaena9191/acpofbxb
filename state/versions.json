@@ -3490,5 +3490,41 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4920": {
+    "slug": "fes_2027_akeome",
+    "canonical": "04920_20261229.html",
+    "versions": [
+      {
+        "ts": "2026/12/29 18:00:00",
+        "file": "04920_20261229.html",
+        "hash": "f236d3d12097013d36cc9dc7c02b3abf13cbd2a561509dc8325ce81970154e3f",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4923": {
+    "slug": null,
+    "canonical": "04923_20261229.html",
+    "versions": [
+      {
+        "ts": "2026/12/29 18:00:00",
+        "file": "04923_20261229.html",
+        "hash": "6ed7c7d534fe08841bbcc491992b859d5f5712e89ea37ca57bc5cdc128c33b02",
+        "ts_source": "page_time"
+      }
+    ]
+  },
+  "4925": {
+    "slug": null,
+    "canonical": "04925_20261229.html",
+    "versions": [
+      {
+        "ts": "2026/12/29 18:00:00",
+        "file": "04925_20261229.html",
+        "hash": "7d3b9b270e3a74832cd38020f2b3d730c47b081e7afdb1527697a67441036d32",
+        "ts_source": "page_time"
+      }
+    ]
   }
 }

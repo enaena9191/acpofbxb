@@ -1937,6 +1937,8 @@ bxb-assets/images/topics/4koma/comic_605_gsejthaio.png
 bxb-assets/images/topics/4koma/comic_605_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_606_piergabetr.png
 bxb-assets/images/topics/4koma/comic_606_tn_280_open.png
+bxb-assets/images/topics/4koma/comic_607_tn_280_soon.png
+bxb-assets/images/topics/4koma/comic_608_tn_280_soon.png
 bxb-assets/images/topics/4koma/comic_60_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_61_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_62_tn_280_open.png
@@ -2415,6 +2417,11 @@ bxb-assets/images/topics/campaign/1288/title_1288_03.jpg
 bxb-assets/images/topics/campaign/1288/title_1288_04.jpg
 bxb-assets/images/topics/campaign/1288/title_1288_05.jpg
 bxb-assets/images/topics/campaign/1288/title_1288_06.jpg
+bxb-assets/images/topics/campaign/1292/1.jpg
+bxb-assets/images/topics/campaign/1292/2.jpg
+bxb-assets/images/topics/campaign/1292/3.jpg
+bxb-assets/images/topics/campaign/1292/4.jpg
+bxb-assets/images/topics/campaign/1292/akeome_20270101.jpg
 bxb-assets/images/topics/campaign/1292/title.jpg
 bxb-assets/images/topics/campaign/1292/title_1292_01.jpg
 bxb-assets/images/topics/campaign/1292/title_1292_02.jpg
@@ -9223,6 +9230,20 @@ bxb-assets/images/topics/gachas/861/title_861_1.jpg
 bxb-assets/images/topics/gachas/861/title_861_2.jpg
 bxb-assets/images/topics/gachas/861/title_861_3.jpg
 bxb-assets/images/topics/gachas/861/title_861_4.jpg
+bxb-assets/images/topics/gachas/863/title_863_1.jpg
+bxb-assets/images/topics/gachas/863/title_863_2.jpg
+bxb-assets/images/topics/gachas/863/title_863_3.jpg
+bxb-assets/images/topics/gachas/863/title_863_4.jpg
+bxb-assets/images/topics/gachas/863/title_863_5.jpg
+bxb-assets/images/topics/gachas/863/title_863_6.jpg
+bxb-assets/images/topics/gachas/866/title_866_1.jpg
+bxb-assets/images/topics/gachas/866/title_866_2.jpg
+bxb-assets/images/topics/gachas/867/title_867_1.jpg
+bxb-assets/images/topics/gachas/867/title_867_2.jpg
+bxb-assets/images/topics/gachas/867/title_867_3.jpg
+bxb-assets/images/topics/gachas/867/title_867_4.jpg
+bxb-assets/images/topics/gachas/867/title_867_5.jpg
+bxb-assets/images/topics/gachas/867/title_867_6.jpg
 bxb-assets/images/topics/goods/2021summer_goods/2021summer_goods_title.jpg
 bxb-assets/images/topics/goods/2021summer_goods/image_01.jpg
 bxb-assets/images/topics/goods/2021summer_goods/image_02.jpg
@@ -10735,6 +10756,7 @@ bxb-assets/images/topics/materials/53010223/large.png
 bxb-assets/images/topics/materials/53010228/large.png
 bxb-assets/images/topics/materials/53010229/large.png
 bxb-assets/images/topics/materials/53010230/large.png
+bxb-assets/images/topics/materials/53010231/large.png
 bxb-assets/images/topics/materials/530109/large.png
 bxb-assets/images/topics/materials/53020053/large.png
 bxb-assets/images/topics/materials/53020060/large.png
@@ -10773,6 +10795,7 @@ bxb-assets/images/topics/materials/53020283/large.png
 bxb-assets/images/topics/materials/53020292/large.png
 bxb-assets/images/topics/materials/53020303/large.png
 bxb-assets/images/topics/materials/53020306/large.png
+bxb-assets/images/topics/materials/53020309/large.png
 bxb-assets/images/topics/materials/53030026/large.png
 bxb-assets/images/topics/materials/53030027/large.png
 bxb-assets/images/topics/materials/53030028/large.png
@@ -10918,6 +10941,7 @@ bxb-assets/images/topics/materials/54150103/large.png
 bxb-assets/images/topics/materials/54150104/large.png
 bxb-assets/images/topics/materials/54150106/large.png
 bxb-assets/images/topics/materials/54150107/large.png
+bxb-assets/images/topics/materials/54150108/large.png
 bxb-assets/images/topics/materials/54160001/large.png
 bxb-assets/images/topics/materials/54160002/large.png
 bxb-assets/images/topics/materials/54160003/large.png
@@ -10948,6 +10972,7 @@ bxb-assets/images/topics/materials/56010063/large.png
 bxb-assets/images/topics/materials/56010064/large.png
 bxb-assets/images/topics/materials/56010069/large.png
 bxb-assets/images/topics/materials/560117/large.png
+bxb-assets/images/topics/materials/56020021/large.png
 bxb-assets/images/topics/materials/56040007/large.png
 bxb-assets/images/topics/materials/56040015/large.png
 bxb-assets/images/topics/materials/56040016/large.png
@@ -14010,6 +14035,9 @@ bxb-assets/images/topics/w_voice/1700-08.mp3
 bxb-assets/images/topics/w_voice/1702-03.mp3
 bxb-assets/images/topics/w_voice/1702-09.mp3
 bxb-assets/images/topics/w_voice/1702-10.mp3
+bxb-assets/images/topics/w_voice/1703-03.mp3
+bxb-assets/images/topics/w_voice/1703-04.mp3
+bxb-assets/images/topics/w_voice/1703-09.mp3
 bxb-assets/images/topics/w_voice/3601-89.mp3
 bxb-assets/images/topics/weapons/100101.jpg
 bxb-assets/images/topics/weapons/1001011.jpg
@@ -15894,6 +15922,8 @@ bxb-assets/images/topics/weapons/170001.jpg
 bxb-assets/images/topics/weapons/170002.jpg
 bxb-assets/images/topics/weapons/170201.jpg
 bxb-assets/images/topics/weapons/170202.jpg
+bxb-assets/images/topics/weapons/170301.jpg
+bxb-assets/images/topics/weapons/170302.jpg
 bxb-assets/images/vote/chara_ranking_l2020_01.png
 bxb-assets/images/vote/chara_ranking_l2020_02.png
 bxb-assets/images/vote/chara_ranking_l2020_03.png
