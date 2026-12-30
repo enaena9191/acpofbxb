@@ -3515,9 +3515,15 @@
     "versions": [
       {
         "ts": "2026/12/29 18:00:00",
-        "file": "04923_20261229.html",
+        "file": "04923_20261229_v20261229180000.html",
         "hash": "6ed7c7d534fe08841bbcc491992b859d5f5712e89ea37ca57bc5cdc128c33b02",
         "ts_source": "page_time"
+      },
+      {
+        "ts": "2026/12/30 19:04:29",
+        "file": "04923_20261229.html",
+        "hash": "ac7dfa3c87e19d7f7e4c5a35977a853529eaf9463cc1726c5ba53728664a00fe",
+        "ts_source": "detected"
       }
     ]
   },
@@ -3530,6 +3536,18 @@
         "file": "04925_20261229.html",
         "hash": "7d3b9b270e3a74832cd38020f2b3d730c47b081e7afdb1527697a67441036d32",
         "ts_source": "page_time"
+      }
+    ]
+  },
+  "4922": {
+    "slug": "info_4koma_607",
+    "canonical": "04922_20261230.html",
+    "versions": [
+      {
+        "ts": "2026/12/30 19:00:00",
+        "file": "04922_20261230.html",
+        "hash": "e02aa66b45d33f3b3b8e95c4b4e0a06069e81474620cc48b25584a3f02364761",
+        "ts_source": "rss"
       }
     ]
   }
