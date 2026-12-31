@@ -1940,6 +1940,8 @@ bxb-assets/images/topics/4koma/comic_606_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_607_sffsrkjyae.png
 bxb-assets/images/topics/4koma/comic_607_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_607_tn_280_soon.png
+bxb-assets/images/topics/4koma/comic_608_frakseha.png
+bxb-assets/images/topics/4koma/comic_608_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_608_tn_280_soon.png
 bxb-assets/images/topics/4koma/comic_60_tn_280_open.png
 bxb-assets/images/topics/4koma/comic_61_tn_280_open.png
@@ -2437,6 +2439,7 @@ bxb-assets/images/topics/campaign/1292/title_1292_09.jpg
 bxb-assets/images/topics/campaign/1292/title_1292_10.jpg
 bxb-assets/images/topics/campaign/1292/title_1292_11.jpg
 bxb-assets/images/topics/campaign/1292/title_1292_12.jpg
+bxb-assets/images/topics/campaign/1292/title_makara_2027.jpg
 bxb-assets/images/topics/campaign/20200214_info/title_v_01.jpg
 bxb-assets/images/topics/campaign/20200214_info/title_v_02.jpg
 bxb-assets/images/topics/campaign/20200214_info/title_v_03.jpg
@@ -11725,6 +11728,7 @@ bxb-assets/images/topics/picture/9071_sample.jpg
 bxb-assets/images/topics/picture/9074_sample.jpg
 bxb-assets/images/topics/picture/9085_sample.jpg
 bxb-assets/images/topics/picture/9087_sample.jpg
+bxb-assets/images/topics/picture/9088_sample.jpg
 bxb-assets/images/topics/pvp/banner_info_30elementx.png
 bxb-assets/images/topics/pvp/banner_info_limitedbulletx2.png
 bxb-assets/images/topics/pvp/leaflet_30elementx_1.png

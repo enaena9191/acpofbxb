@@ -1,6 +1,6 @@
 {
   "latest_id": 4925,
-  "last_change_at": "2026-12-30T10:04:31+00:00",
+  "last_change_at": "2026-12-31T15:04:29+00:00",
   "rss": {
     "yokoku_MachinaHeartBeating": {
       "pubDate": "Wed, 10 Jun 2026 18:00:00 +0900",
@@ -765,6 +765,26 @@
     "info_4koma_607": {
       "pubDate": "Wed, 30 Dec 2026 19:00:00 +0900",
       "id": 4922
+    },
+    "g_867": {
+      "pubDate": "Fri, 01 Jan 2027 00:00:05 +0900",
+      "id": 4919
+    },
+    "akeome2027": {
+      "pubDate": "Fri, 01 Jan 2027 00:00:04 +0900",
+      "id": 4918
+    },
+    "info_4koma_608": {
+      "pubDate": "Fri, 01 Jan 2027 00:00:00 +0900",
+      "id": 4924
+    },
+    "makarakuji_2027": {
+      "pubDate": "Fri, 01 Jan 2027 00:00:00 +0900",
+      "id": 4921
+    },
+    "loginbonus_202701": {
+      "pubDate": "Fri, 01 Jan 2027 00:00:00 +0900",
+      "id": 4915
     }
   }
 }

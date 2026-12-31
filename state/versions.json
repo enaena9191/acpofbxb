@@ -3533,9 +3533,15 @@
     "versions": [
       {
         "ts": "2026/12/29 18:00:00",
-        "file": "04925_20261229.html",
+        "file": "04925_20261229_v20261229180000.html",
         "hash": "7d3b9b270e3a74832cd38020f2b3d730c47b081e7afdb1527697a67441036d32",
         "ts_source": "page_time"
+      },
+      {
+        "ts": "2027/01/01 00:04:26",
+        "file": "04925_20261229.html",
+        "hash": "88d1465ce342a59e9490a675da34db998bf218ec1d697dbbf9df060b3a46b54e",
+        "ts_source": "detected"
       }
     ]
   },
@@ -3547,6 +3553,66 @@
         "ts": "2026/12/30 19:00:00",
         "file": "04922_20261230.html",
         "hash": "e02aa66b45d33f3b3b8e95c4b4e0a06069e81474620cc48b25584a3f02364761",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4915": {
+    "slug": "loginbonus_202701",
+    "canonical": "04915_20270101.html",
+    "versions": [
+      {
+        "ts": "2027/01/01 00:00:00",
+        "file": "04915_20270101.html",
+        "hash": "3c0ce43e110aa233c5c18249df40033c1b1b344a210665fbf8e2495646e72778",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4918": {
+    "slug": "akeome2027",
+    "canonical": "04918_20270101.html",
+    "versions": [
+      {
+        "ts": "2027/01/01 00:00:04",
+        "file": "04918_20270101.html",
+        "hash": "41fe1256adc6e3c3b4b975836b11d711f0a75dbda0aeeecbf7caa0aee8236dbd",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4919": {
+    "slug": "g_867",
+    "canonical": "04919_20270101.html",
+    "versions": [
+      {
+        "ts": "2027/01/01 00:00:05",
+        "file": "04919_20270101.html",
+        "hash": "f605f0390e34b0853c6861d71bc0b3c173163077b88e606d873de41669fa0bac",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4921": {
+    "slug": "makarakuji_2027",
+    "canonical": "04921_20270101.html",
+    "versions": [
+      {
+        "ts": "2027/01/01 00:00:00",
+        "file": "04921_20270101.html",
+        "hash": "41b99b51469c17a844f2d84483e6584968e1c65e10bf1bd84fe5e085f13958a5",
+        "ts_source": "rss"
+      }
+    ]
+  },
+  "4924": {
+    "slug": "info_4koma_608",
+    "canonical": "04924_20270101.html",
+    "versions": [
+      {
+        "ts": "2027/01/01 00:00:00",
+        "file": "04924_20270101.html",
+        "hash": "eb7d49c7a3d360a8944c80beeb8aea76730660a44e237694327e2b3948d197f3",
         "ts_source": "rss"
       }
     ]
