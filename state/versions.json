@@ -3616,5 +3616,17 @@
         "ts_source": "rss"
       }
     ]
+  },
+  "4916": {
+    "slug": "advance_diapack_20270101",
+    "canonical": "04916_20270101.html",
+    "versions": [
+      {
+        "ts": "2027/01/01 16:00:00",
+        "file": "04916_20270101.html",
+        "hash": "cf3c4736bb86512c890a89081a6cfdb4e7e06dcde17535d5dbb22b248e9f4d2b",
+        "ts_source": "rss"
+      }
+    ]
   }
 }

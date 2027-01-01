@@ -11543,6 +11543,7 @@ bxb-assets/images/topics/picture/2048_sample.jpg
 bxb-assets/images/topics/picture/2049_sample.jpg
 bxb-assets/images/topics/picture/2050_sample.jpg
 bxb-assets/images/topics/picture/2051_sample.jpg
+bxb-assets/images/topics/picture/2052_sample.jpg
 bxb-assets/images/topics/picture/4009_sample.jpg
 bxb-assets/images/topics/picture/4010_sample.jpg
 bxb-assets/images/topics/picture/4013_sample.jpg
@@ -12101,6 +12102,7 @@ bxb-assets/images/topics/updates/premium/title_510104.jpg
 bxb-assets/images/topics/updates/premium/title_510105.jpg
 bxb-assets/images/topics/updates/premium/title_510106.jpg
 bxb-assets/images/topics/updates/premium/title_510107.jpg
+bxb-assets/images/topics/updates/premium/title_510108.jpg
 bxb-assets/images/topics/updates/premium/title_51027.jpg
 bxb-assets/images/topics/updates/premium/title_51029.jpg
 bxb-assets/images/topics/updates/premium/title_51030.jpg
